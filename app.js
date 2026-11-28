@@ -1,14 +1,18 @@
 /* Open World Ops site — no framework. */
 
 /* =====================================================================
-   CONFIG — the ONE place to plug in a form backend later.
-   FORM_ENDPOINT:
-     ""                      -> forms show a friendly "coming soon / DM us on TikTok" message (no fake success)
+   CONFIG — form backends (Formspree free plan).
+   FORM_ENDPOINTS.newsletter / .contract:
+     ""                      -> that form shows a coming-soon / DM us on TikTok message (no fake success)
      "mailto:you@example.com"-> opens the visitor's email app with the form filled in
-     "https://..."           -> POSTs JSON {form, ...fields} (Formspree / Supabase Edge Function / Buttondown proxy)
+     "https://..."           -> POSTs JSON {form, ...fields} with Accept: application/json
+   Success copy is shown only after a successful response. Errors fall back to TikTok DM.
    SHOW_REVIEW_FLAGS: true shows the yellow "Placeholder / TODO / Confirm" chips. Set false before launch.
    ===================================================================== */
-const FORM_ENDPOINT = "";
+const FORM_ENDPOINTS = {
+  newsletter: "https://formspree.io/f/mwlojogv",
+  contract:   "https://formspree.io/f/mrpqvqnp",
+};
 const SHOW_REVIEW_FLAGS = false;
 
 /* Cheat sheets — facts copied only from /workspace/gaming-channel/pilots/tipsNN/cheatsheet_spec.json */
@@ -104,14 +108,15 @@ document.addEventListener("DOMContentLoaded", () => {
     const btn = form.querySelector("button[type=submit]");
     btn.disabled = true;
     try {
-      if (!FORM_ENDPOINT) {
+      const endpoint = FORM_ENDPOINTS[data.form] || "";
+      if (!endpoint) {
         msg.classList.add("is-err");
         msg.textContent = data.form === "newsletter"
           ? "Sign-up is coming soon. DM us on TikTok @OpenWorldOps and we'll get you in."
           : "The contract form is coming soon. DM us on TikTok @OpenWorldOps and we'll take it from there.";
         return;
       }
-      await submitForm(data);
+      await submitForm(data, endpoint);
       msg.classList.add("is-ok");
       msg.textContent = data.form === "newsletter"
         ? "You're in the crew. 📸 Watch your inbox for the next cheat sheet."
@@ -124,17 +129,20 @@ document.addEventListener("DOMContentLoaded", () => {
   }));
 });
 
-async function submitForm(data) {
-  if (!FORM_ENDPOINT) { console.info("[OWO] FORM_ENDPOINT not set; no-op submit", data); return; }
-  if (FORM_ENDPOINT.startsWith("mailto:")) {
+async function submitForm(data, endpoint) {
+  if (!endpoint) throw new Error("NO_ENDPOINT");
+  if (endpoint.startsWith("mailto:")) {
     const subject = data.form === "newsletter" ? "Join the Crew" : "New contract: " + (data.promote || "");
     const body = Object.entries(data).map(([k, v]) => `${k}: ${v}`).join("\n");
-    window.location.href = `${FORM_ENDPOINT}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    window.location.href = `${endpoint}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
     return;
   }
-  const res = await fetch(FORM_ENDPOINT, {
-    method: "POST", headers: { "Content-Type": "application/json", "Accept": "application/json" },
+  const res = await fetch(endpoint, {
+    method: "POST",
+    headers: { "Content-Type": "application/json", "Accept": "application/json" },
     body: JSON.stringify(data),
   });
   if (!res.ok) throw new Error("HTTP " + res.status);
+  const payload = await res.json().catch(() => ({}));
+  if (payload && payload.ok === false) throw new Error("Form rejected");
 }

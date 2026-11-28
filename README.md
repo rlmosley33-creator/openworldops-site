@@ -10,7 +10,7 @@ Static HTML/CSS/JS. Preview: `cd /workspace/owo-site && python3 -m http.server 8
 - assets/ (web-size WebP art, favicons, og-image.jpg; cheatsheets/ = full-size JPGs for "Save")
 
 ## Still to do
-- app.js `FORM_ENDPOINT` is still "". Forms show a coming-soon / DM TikTok @OpenWorldOps message until a Formspree (or similar) endpoint is set.
+- Forms are wired to Formspree: newsletter `https://formspree.io/f/mwlojogv`, contract `https://formspree.io/f/mrpqvqnp`. Errors still offer a TikTok @OpenWorldOps DM fallback.
 - `SHOW_REVIEW_FLAGS` is already false for launch.
 - Contract package prices $25/$45/$99 and their contents are PLACEHOLDERS.
 - Gear Up affiliate links are `#todo-affiliate`.
