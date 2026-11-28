@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Open World Ops · GTA 6 Tips, Secrets, Safe Codes &amp; Cheat Sheets</title>
+<meta name="description" content="GTA 6 tutorials, secrets, safe codes and money methods, fast. Every clip ends with a cheat sheet you can screenshot. Join the crew for every cheat sheet free.">
+<meta name="theme-color" content="#050302">
+<meta property="og:title" content="Open World Ops · GTA 6 Cheat Sheets">
+<meta property="og:description" content="GTA 6 tips, secrets, safe codes and cheat sheets. Fast.">
+<meta property="og:image" content="assets/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;800;900&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/logo-34.webp">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- Loading screen + one-time scan sweep (echoes the channel's scan-overlay intro) -->
+<div class="loader" id="loader" aria-hidden="true">
+  <img src="assets/drone-icon.webp" alt="" class="loader__icon blend" width="160" height="160">
+  <div class="loader__label">LOADING OPEN WORLD<span class="dots"></span></div>
+  <div class="loader__bar"><span></span></div>
+  <div class="loader__tip">TIP: Every cheat sheet is made to be screenshotted 📸</div>
+</div>
+<div class="scan-sweep" aria-hidden="true"></div>
+<div class="scanlines" aria-hidden="true"></div>
+
+<header class="hud-bar">
+  <a href="#top" class="brand" aria-label="Open World Ops home">
+    <img src="assets/drone-icon.webp" alt="" class="blend" width="40" height="40">
+    <span>OPEN WORLD <b>OPS</b></span>
+  </a>
+  <nav class="nav" aria-label="Main">
+    <a href="#intel">Cheat Sheets</a>
+    <a href="#contracts">Contracts</a>
+    <a href="#gear">Gear</a>
+    <a href="#links">Links</a>
+  </nav>
+  <a href="#join" class="btn btn--sm">Join the Crew</a>
+</header>
+
+<main id="top">
+
+<!-- 1. HERO -->
+<section class="hero" id="join">
+  <div class="hero__bg" aria-hidden="true"></div>
+  <div class="hero__grid" aria-hidden="true"></div>
+  <div class="hero__inner">
+    <div class="hero__art">
+      <div class="reticle" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+      <img src="assets/logo-34.webp" alt="Open World Ops wireframe winged drone logo" class="blend hero__logo" width="1024" height="1024" fetchpriority="high">
+    </div>
+    <div class="hero__copy">
+      <p class="kicker"><span class="dot"></span> MISSION 01 · GTA 6 · <span class="ok">ACTIVE</span></p>
+      <h1>GTA 6 secrets, safe codes &amp; <span class="grad">cheat sheets.</span> Fast.</h1>
+      <p class="lede">Tutorials, secrets and money methods in about a minute. Every clip ends with a cheat sheet you can screenshot.</p>
+
+      <form class="signup panel" data-form="newsletter" novalidate>
+        <label for="nl-email" class="signup__title">Join the Crew <small>Get every GTA 6 cheat sheet free</small></label>
+        <div class="signup__row">
+          <input id="nl-email" name="email" type="email" inputmode="email" autocomplete="email" placeholder="you@email.com" required>
+          <button class="btn" type="submit">Join the Crew</button>
+        </div>
+        <input type="text" name="company" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <p class="fine">No spam. One email when new cheat sheets drop. Unsubscribe anytime.</p>
+        <div class="form-msg" role="status" aria-live="polite"></div>
+      </form>
+
+      <ul class="hud-stats" aria-label="Channel stats">
+        <li><b>4</b><span>Cheat sheets</span></li>
+        <li><b>~1 min</b><span>Per clip</span></li>
+        <li><b>Daily</b><span>New intel</span></li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Mission select: GTA 6 now, more open worlds later -->
+  <div class="missions" aria-label="Mission select">
+    <div class="mission mission--active">
+      <span class="mission__no">01</span>
+      <div><b>GTA VI</b><small>Leonida · Vice City</small></div>
+      <span class="tag tag--ok">Active</span>
+    </div>
+    <div class="mission mission--locked">
+      <span class="mission__no">02</span>
+      <div><b>Next open world</b><small>As the crew grows</small></div>
+      <span class="tag">🔒 Locked</span>
+    </div>
+    <div class="mission mission--locked">
+      <span class="mission__no">03</span>
+      <div><b>Classified</b><small>Vote in the comments</small></div>
+      <span class="tag">🔒 Locked</span>
+    </div>
+  </div>
+</section>
+
+<!-- 2. CHEAT SHEET LIBRARY (map with pins) -->
+<section class="section" id="intel">
+  <header class="section__head">
+    <p class="kicker">// INTEL</p>
+    <h2>Cheat Sheet Library</h2>
+    <p class="sub">Tap a pin to open the cheat sheet. Screenshot it or save it.</p>
+  </header>
+
+  <div class="map panel" id="map">
+    <img src="assets/scan-grid.webp" alt="" class="map__img" width="1200" height="675" loading="lazy">
+    <div class="map__scan" aria-hidden="true"></div>
+    <!-- Pins are stylized, not real map positions -->
+    <button class="pin" style="--x:30%;--y:30%" data-sheet="tips50"><span class="pin__dot"></span><span class="pin__label">Bowling Safe 0300</span></button>
+    <button class="pin" style="--x:68%;--y:22%" data-sheet="tips51"><span class="pin__dot"></span><span class="pin__label">Lucia's Gun</span></button>
+    <button class="pin" style="--x:27%;--y:74%" data-sheet="tips52"><span class="pin__dot"></span><span class="pin__label">Warehouse Safe 9256</span></button>
+    <button class="pin" style="--x:76%;--y:64%" data-sheet="tips53"><span class="pin__dot"></span><span class="pin__label">Druthers Bank</span></button>
+    <p class="map__note">Stylized map · pins not to scale</p>
+  </div>
+
+  <div class="sheets" id="sheets"><!-- filled by app.js from SHEETS --></div>
+</section>
+
+<!-- 3. SUBMIT A CONTRACT -->
+<section class="section" id="contracts">
+  <header class="section__head">
+    <p class="kicker">// CONTRACTS</p>
+    <h2>Submit a Contract</h2>
+    <p class="sub">Game devs, modders and creators: get featured in front of the Open World Ops crew on TikTok, Instagram and YouTube.</p>
+  </header>
+
+  <div class="packages">
+    <article class="pkg panel">
+      <span class="tag tag--warn todo">Placeholder pricing</span>
+      <h3>Side Mission</h3>
+      <p class="price">$25</p>
+      <ul><li>Shoutout + link in one clip caption</li><li>Mention in the next newsletter</li></ul>
+      <a href="#contract-form" class="btn btn--ghost" data-pkg="side">Choose</a>
+    </article>
+    <article class="pkg panel pkg--hot">
+      <span class="tag tag--warn todo">Placeholder pricing</span>
+      <h3>Main Mission</h3>
+      <p class="price">$45</p>
+      <ul><li>On-screen feature segment in one clip</li><li>Caption link on TikTok + Reels</li><li>Newsletter mention</li></ul>
+      <a href="#contract-form" class="btn" data-pkg="main">Choose</a>
+    </article>
+    <article class="pkg panel">
+      <span class="tag tag--warn todo">Placeholder pricing</span>
+      <h3>Heist</h3>
+      <p class="price">$99</p>
+      <ul><li>Dedicated clip about your game or product</li><li>Posted on TikTok, Reels + YouTube Shorts</li><li>Pinned link + newsletter feature</li></ul>
+      <a href="#contract-form" class="btn btn--ghost" data-pkg="heist">Choose</a>
+    </article>
+  </div>
+
+  <form class="contract panel" id="contract-form" data-form="contract" novalidate>
+    <div class="contract__head"><span class="tag tag--ok">New contract</span><span class="mono">BRIEF //</span></div>
+    <div class="grid2">
+      <label>Name<input name="name" autocomplete="name" required></label>
+      <label>Email<input name="email" type="email" autocomplete="email" required></label>
+    </div>
+    <label>Link <small>(game, store page, channel or product)</small><input name="link" type="url" inputmode="url" placeholder="https://" required></label>
+    <div class="grid2">
+      <label>What to promote
+        <select name="promote" required>
+          <option value="">Select…</option>
+          <option>Game / indie game</option>
+          <option>Mod or tool</option>
+          <option>Creator / channel</option>
+          <option>Product or gear</option>
+          <option>Other</option>
+        </select>
+      </label>
+      <label>Budget
+        <select name="budget" id="budget" required>
+          <option value="">Select…</option>
+          <option value="side">Side Mission · $25</option>
+          <option value="main">Main Mission · $45</option>
+          <option value="heist">Heist · $99</option>
+          <option value="custom">Custom / not sure yet</option>
+        </select>
+      </label>
+    </div>
+    <label>Message<textarea name="message" rows="4" placeholder="What should the crew know? Dates, links, anything off-limits." required></textarea></label>
+    <input type="text" name="company" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <button class="btn btn--wide" type="submit">Send contract</button>
+    <p class="fine">We reply within a few days. Submitting doesn't charge you anything.</p>
+    <div class="form-msg" role="status" aria-live="polite"></div>
+  </form>
+</section>
+
+<!-- 4. SHOP / GEAR UP -->
+<section class="section" id="gear">
+  <header class="section__head">
+    <p class="kicker">// LOADOUT</p>
+    <h2>Gear Up</h2>
+    <p class="sub">The gear we'd pick for a GTA 6 run.</p>
+  </header>
+  <div class="gear">
+    <!-- TODO(Rory): replace href="#todo-affiliate" with real affiliate links -->
+    <a class="gear__card panel" href="#todo-affiliate" data-todo>
+      <span class="gear__icon" aria-hidden="true">🎮</span>
+      <h3>Peripherals</h3><p>Controllers, headsets and capture cards.</p>
+      <span class="gear__cta">Browse <span class="tag tag--warn todo">TODO link</span></span>
+    </a>
+    <a class="gear__card panel" href="#todo-affiliate" data-todo>
+      <span class="gear__icon" aria-hidden="true">🧢</span>
+      <h3>Apparel</h3><p>Crew tees and hoodies. Wireframe drone merch.</p>
+      <span class="gear__cta">Browse <span class="tag tag--warn todo">TODO link</span></span>
+    </a>
+    <a class="gear__card panel" href="#todo-affiliate" data-todo>
+      <span class="gear__icon" aria-hidden="true">🎧</span>
+      <h3>Accessories</h3><p>Stands, grips, LED strips and desk setup.</p>
+      <span class="gear__cta">Browse <span class="tag tag--warn todo">TODO link</span></span>
+    </a>
+  </div>
+
+  <div class="member panel">
+    <img src="assets/drone-side.webp" alt="" class="blend member__art" width="800" height="800" loading="lazy">
+    <div class="member__copy">
+      <span class="tag tag--warn">Coming soon</span>
+      <h3>Join the Crew <span class="grad">$4.99/mo</span></h3>
+      <p>Early cheat sheets, request-a-guide votes and members-only drops.</p>
+      <button class="btn btn--ghost" type="button" disabled aria-disabled="true">Coming soon</button>
+      <a href="#join" class="link">Get notified: join the free list →</a>
+    </div>
+  </div>
+</section>
+
+<!-- 5. LINKS (Linktree replacement) -->
+<section class="section section--links" id="links">
+  <header class="section__head">
+    <img src="assets/logo-front.webp" alt="Open World Ops" class="blend links__logo" width="800" height="800" loading="lazy">
+    <p class="kicker">@OpenWorldOps</p>
+    <h2>Find the crew</h2>
+  </header>
+  <!-- TODO(Rory): confirm these three profile URLs before launch -->
+  <div class="links">
+    <a class="linkbtn" href="https://www.tiktok.com/@openworldops" target="_blank" rel="noopener"><span class="linkbtn__ico">♪</span>TikTok<small>@openworldops</small><span class="tag tag--warn todo">Confirm</span></a>
+    <a class="linkbtn" href="https://www.instagram.com/openworldops/" target="_blank" rel="noopener"><span class="linkbtn__ico">◎</span>Instagram Reels<small>@openworldops</small><span class="tag tag--warn todo">Confirm</span></a>
+    <a class="linkbtn" href="https://www.youtube.com/@OpenWorldOps" target="_blank" rel="noopener"><span class="linkbtn__ico">▶</span>YouTube<small>@OpenWorldOps</small><span class="tag tag--warn todo">Confirm</span></a>
+    <a class="linkbtn linkbtn--alt" href="#intel"><span class="linkbtn__ico">📸</span>Latest cheat sheets</a>
+    <a class="linkbtn linkbtn--alt" href="#contracts"><span class="linkbtn__ico">✉</span>Get featured</a>
+  </div>
+</section>
+
+</main>
+
+<!-- 6. FOOTER -->
+<footer class="footer">
+  <div class="footer__brand"><img src="assets/drone-icon.webp" alt="" class="blend" width="48" height="48" loading="lazy"><span>OPEN WORLD <b>OPS</b></span></div>
+  <p><strong>Not affiliated with Rockstar Games.</strong> Open World Ops is an independent fan channel. Grand Theft Auto and GTA are trademarks of their respective owners.</p>
+  <p class="credits">Cheat sheet footage is licensed CC BY: LunarGaming and DPJ. Edited &amp; narrated by Open World Ops.</p>
+  <p class="fine">© 2026 Open World Ops · <a href="#links">Links</a> · <a href="#contracts">Contact</a></p>
+</footer>
+
+<!-- Lightbox -->
+<dialog class="lightbox" id="lightbox">
+  <button class="lightbox__close" type="button" aria-label="Close">✕</button>
+  <img id="lightbox-img" alt="">
+  <div class="lightbox__bar"><span id="lightbox-title"></span><a id="lightbox-dl" class="btn btn--sm" download>Save image</a></div>
+</dialog>
+
+<script src="app.js" defer></script>
+</body>
+</html>
