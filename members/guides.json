@@ -2,6 +2,16 @@
   "updated": "2026-11-29",
   "guides": [
     {
+      "slug": "t55-vice-city-portal-part2",
+      "title": "VICE CITY PORTAL PART 2/3 \u00b7 THE 12 SWITCHES",
+      "pages": 7,
+      "cover": "assets/guides/t55-vice-city-portal-part2-cover.webp",
+      "preview": "assets/guides/t55-vice-city-portal-part2-inside.webp",
+      "storage_path": "t55-vice-city-portal-part2.pdf",
+      "added": "2026-11-29",
+      "sort": -2
+    },
+    {
       "slug": "t54-vice-city-portal-part1",
       "title": "VICE CITY PORTAL PART 1/3 \u00b7 THE RADIO TOWER",
       "pages": 7,
