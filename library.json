@@ -1,6 +1,22 @@
 {
- "count": 39,
+ "count": 40,
  "sheets": [
+  {
+   "id": "t55",
+   "num": 55,
+   "slug": "t55-vice-city-portal-part-2",
+   "title": "Vice City Portal · Part 2: 12 Switches",
+   "label": "Vice City Portal · Part 2: 12 Switches",
+   "where": "12 LPL Substations · Leonida",
+   "category": "quests",
+   "series": {
+    "name": "Vice City Portal",
+    "part": 2,
+    "of": 3
+   },
+   "sha": "4a50d233d8c6",
+   "added": "2026-11-29"
+  },
   {
    "id": "t54",
    "num": 54,
