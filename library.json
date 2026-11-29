@@ -1,6 +1,22 @@
 {
- "count": 38,
+ "count": 39,
  "sheets": [
+  {
+   "id": "t54",
+   "num": 54,
+   "slug": "t54-vice-city-portal-part-1",
+   "title": "Vice City Portal · Part 1: Radio Tower",
+   "label": "Vice City Portal · Part 1: Radio Tower",
+   "where": "Key Lento · Badger R&D Tower",
+   "category": "quests",
+   "series": {
+    "name": "Vice City Portal",
+    "part": 1,
+    "of": 3
+   },
+   "sha": "9b6821fa1c15",
+   "added": "2026-11-29"
+  },
   {
    "id": "t53",
    "num": 53,
