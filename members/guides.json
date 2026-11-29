@@ -2,6 +2,16 @@
   "updated": "2026-11-29",
   "guides": [
     {
+      "slug": "t54-vice-city-portal-part1",
+      "title": "VICE CITY PORTAL PART 1/3 \u00b7 THE RADIO TOWER",
+      "pages": 7,
+      "cover": "assets/guides/t54-vice-city-portal-part1-cover.webp",
+      "preview": "assets/guides/t54-vice-city-portal-part1-inside.webp",
+      "storage_path": "t54-vice-city-portal-part1.pdf",
+      "added": "2026-11-29",
+      "sort": -1
+    },
+    {
       "slug": "t48-royal-ruby-emerus",
       "title": "FREE HYPERCAR ROYAL RUBY EMERUS",
       "pages": 7,
