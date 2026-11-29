@@ -1,6 +1,22 @@
 {
- "count": 40,
+ "count": 41,
  "sheets": [
+  {
+   "id": "t56",
+   "num": 56,
+   "slug": "t56-vice-city-portal-part-3",
+   "title": "Vice City Portal · Part 3: Reactor 2",
+   "label": "Vice City Portal · Part 3: Reactor 2",
+   "where": "T.H. Power Station · East of Hamlet",
+   "category": "quests",
+   "series": {
+    "name": "Vice City Portal",
+    "part": 3,
+    "of": 3
+   },
+   "sha": "8a2608f85dfa",
+   "added": "2026-11-29"
+  },
   {
    "id": "t55",
    "num": 55,
