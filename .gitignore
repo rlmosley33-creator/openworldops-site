@@ -18,3 +18,7 @@ __pycache__/
 
 # Supabase CLI local cache / link metadata (do not commit)
 backend/supabase/.temp/
+
+# Never commit member PDFs or full-size cheat sheets (previews only: WebP under assets/sheets and assets/guides)
+*.pdf
+assets/cheatsheets/

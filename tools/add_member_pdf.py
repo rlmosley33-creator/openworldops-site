@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Add ONE new member field guide PDF to the Open World Ops paid library. Idempotent; local only.
+"""Add ONE new member field guide PDF to the Open World Ops paid library. Idempotent.
 
   python3 tools/add_member_pdf.py /workspace/gaming-channel/member_pdfs/pdfs/OWO_Member_Guide_t54_name.pdf
   python3 tools/add_member_pdf.py OWO_Member_Guide_t54_name.pdf            # a bare name is looked up in the pdfs folder
@@ -7,7 +7,8 @@
 What it does (nothing is uploaded or emailed unless you ask; --no-upload is the default)
   * cover + blurred sample-page preview WebPs -> assets/guides/<slug>-{cover,inside}.webp   (the PDF itself is NEVER copied into the repo)
   * members/guides.json (newest first; the members page lists it) + backend/supabase/seed_guides.sql (the catalog row)
-  * commits those files on the CURRENT local branch. Refuses main/master/detached HEAD. Never pushes. --no-commit to skip.
+  * commits those public files on the current branch, then pushes when the branch is main/master (so Render deploys).
+    --no-commit / --no-push to skip. Detached HEAD is refused. Other branches are committed locally and not pushed.
   * running it again with the same PDF changes nothing and makes no commit.
 
 Once the backend exists (needs OWO_SUPABASE_URL + OWO_SUPABASE_SERVICE_ROLE_KEY in the environment, never in git):
@@ -16,28 +17,19 @@ Once the backend exists (needs OWO_SUPABASE_URL + OWO_SUPABASE_SERVICE_ROLE_KEY 
                Needs OWO_CRON_SECRET (= the CRON_SECRET function secret). The send-drop-email function stays disabled until
                DROP_EMAILS_ENABLED=true, RESEND_API_KEY and EMAIL_FROM exist, and never emails anyone twice about the same PDF.
   --announce-dry   same, but only lists who would get which email (sends nothing, writes nothing)
+  --dry-run        print the plan only: no files written, no commit, no push, no upload, no email
 
 Options: --title "..." (default: the PDF's own title), --force (rebuild the preview images).
 """
-import argparse, json, os, subprocess, sys, urllib.request, urllib.error
+import argparse, json, os, sys, urllib.request, urllib.error
 from datetime import date
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import add_member_guides as G  # reuse the exact preview/slug/upload logic used for the first 51 guides
+import repo_guard as R
 
 ROOT = G.ROOT
-
-
-def git(*a):
-    return subprocess.run(["git", *a], cwd=ROOT, capture_output=True, text=True)
-
-
-def branch():
-    b = git("rev-parse", "--abbrev-ref", "HEAD").stdout.strip()
-    if b in ("main", "master", "HEAD", ""):
-        sys.exit(f"Refusing to run on '{b or 'detached HEAD'}'. Check out a feature branch (e.g. cheatsheets); publishing is a separate, manual step.")
-    return b
 
 
 def seed_sql(guides):
@@ -48,11 +40,29 @@ def seed_sql(guides):
             "  storage_path = excluded.storage_path, sort_order = excluded.sort_order, active = true;\n")
 
 
-def announce(dry):
+def announce_url(dry):
     url, secret = os.environ.get("OWO_SUPABASE_URL", "").rstrip("/"), os.environ.get("OWO_CRON_SECRET", "")
     if not url or not secret:
         sys.exit("--announce needs OWO_SUPABASE_URL and OWO_CRON_SECRET in the environment.")
     return url, secret
+
+
+def plan(status, slug, pages, n, cover, peek, a, br):
+    public = [str(G.MANIFEST.relative_to(ROOT)), str(G.SEED_SQL.relative_to(ROOT)),
+              f"assets/guides/{cover.name}", f"assets/guides/{peek.name}"]
+    print(f"dry-run  {status:9} {slug}  ({pages} pages) -> {n} guides in the paid library")
+    print(f"  branch: {br}")
+    print("  public files (previews/catalog only):")
+    for p in public:
+        print(f"    {p}")
+    print("  never written to the repo: the source PDF (stays in member_pdfs/; uploaded only to the private bucket)")
+    print(f"  would upload: {bool(a.upload)}  (private bucket member-guides/{slug}.pdf)")
+    print(f"  would announce: {bool(a.announce and not a.announce_dry)}  announce-dry: {bool(a.announce_dry)}")
+    will_commit = (not a.no_commit) and status != "unchanged"
+    will_push = will_commit and R.would_push(ROOT, enabled=not a.no_push)
+    print(f"  would commit: {will_commit}" + (f"  message: Add member guide {slug}" if will_commit else ""))
+    print(f"  would push origin/{br}: {will_push}")
+    print("  no files written, no git changes, no upload, no email")
 
 
 def main():
@@ -61,16 +71,21 @@ def main():
     ap.add_argument("--title")
     ap.add_argument("--force", action="store_true")
     ap.add_argument("--no-commit", action="store_true")
+    ap.add_argument("--no-push", action="store_true", help="commit locally but do not push (default is to push when on main)")
     ap.add_argument("--no-upload", action="store_true", help="default; accepted for clarity")
     ap.add_argument("--upload", action="store_true")
     ap.add_argument("--announce", action="store_true")
     ap.add_argument("--announce-dry", action="store_true")
+    ap.add_argument("--dry-run", action="store_true", help="print the plan only; make no public or private changes and send no email")
     a = ap.parse_args()
-    if (a.announce or a.announce_dry) and not a.upload and not a.announce_dry:
+    if a.announce and not a.upload and not a.announce_dry and not a.dry_run:
         sys.exit("--announce needs --upload (the PDF must be in the private bucket before anyone is emailed).")
     if a.upload and a.no_upload:
         sys.exit("--upload and --no-upload contradict each other.")
-    br = branch()
+    if not a.dry_run and not a.no_commit:
+        br = R.require_named_branch(ROOT)
+    else:
+        br = R.branch(ROOT) or "(detached?)"
 
     p = Path(a.pdf)
     if not p.exists():
@@ -83,50 +98,61 @@ def main():
     info = G.pdf_info(p)
     title = (a.title or info["title"]).strip()
 
-    G.IMG_DIR.mkdir(parents=True, exist_ok=True)
     cover, peek = G.IMG_DIR / f"{slug}-cover.webp", G.IMG_DIR / f"{slug}-inside.webp"
-    if a.force or not cover.exists() or not peek.exists() or cover.stat().st_mtime < p.stat().st_mtime:
-        G.render(p, 1, 520).save(cover, "WEBP", quality=78)
-        pg = min(2, info["pages"]) or 1
-        G.peek_image(G.render(p, pg, 900), 0.4).save(peek, "WEBP", quality=72)
-
     doc = json.loads(G.MANIFEST.read_text()) if G.MANIFEST.exists() else {"updated": "", "guides": []}
     guides = doc["guides"]
     entry = next((g for g in guides if g["slug"] == slug), None)
     fresh = {"slug": slug, "title": title, "pages": info["pages"], "cover": f"assets/guides/{cover.name}",
              "preview": f"assets/guides/{peek.name}", "storage_path": f"{slug}.pdf"}
     if entry is None:
-        guides.insert(0, {**fresh, "added": date.today().isoformat(), "sort": (min((g["sort"] for g in guides), default=1) - 1)})
+        new_sort = min((g["sort"] for g in guides), default=1) - 1
+        planned = [{**fresh, "added": date.today().isoformat(), "sort": new_sort}] + list(guides)
         status = "added"
     elif any(entry.get(k) != v for k, v in fresh.items()):
-        entry.update(fresh); status = "updated"
+        planned = guides
+        status = "updated"
     else:
+        planned = guides
         status = "unchanged"
+
+    if a.dry_run:
+        plan(status, slug, info["pages"], len(planned), cover, peek, a, br)
+        return
+
+    G.IMG_DIR.mkdir(parents=True, exist_ok=True)
+    if a.force or not cover.exists() or not peek.exists() or cover.stat().st_mtime < p.stat().st_mtime:
+        G.render(p, 1, 520).save(cover, "WEBP", quality=78)
+        pg = min(2, info["pages"]) or 1
+        G.peek_image(G.render(p, pg, 900), 0.4).save(peek, "WEBP", quality=72)
+
+    if status == "added":
+        guides.insert(0, {**fresh, "added": date.today().isoformat(), "sort": (min((g["sort"] for g in guides), default=1) - 1)})
+    elif status == "updated":
+        entry.update(fresh)
     if status != "unchanged":
         doc["updated"] = date.today().isoformat()
         G.MANIFEST.write_text(json.dumps(doc, indent=2) + "\n")
         G.SEED_SQL.write_text(seed_sql(guides))
     print(f"{status:9} {slug}  ({info['pages']} pages) -> {len(guides)} guides in the paid library")
 
+    committed = "nothing"
     if not a.no_commit:
         paths = [str(G.MANIFEST.relative_to(ROOT)), str(G.SEED_SQL.relative_to(ROOT)), f"assets/guides/{cover.name}", f"assets/guides/{peek.name}"]
-        git("add", *paths)
-        if git("diff", "--cached", "--quiet", "--", *paths).returncode != 0:
-            r = git("commit", "-m", f"Add member guide {slug}", "--", *paths)
-            print(f"committed on {br}" if r.returncode == 0 else r.stderr.strip())
-        else:
-            print("nothing to commit")
+        committed = R.commit_public(ROOT, paths, f"Add member guide {slug}")
 
     if a.upload:
         G.upload([({"slug": slug, "title": title, "storage_path": f"{slug}.pdf", "sort": next(g["sort"] for g in guides if g["slug"] == slug)}, p)])
     if a.announce or a.announce_dry:
-        url, secret = announce(a.announce_dry)
+        url, secret = announce_url(a.announce_dry)
         req = urllib.request.Request(f"{url}/functions/v1/send-drop-email?slug={slug}" + ("&dry=1" if a.announce_dry else ""), data=b"{}", method="POST",
                                      headers={"x-cron-secret": secret, "Content-Type": "application/json"})
         try:
             print("announce:", urllib.request.urlopen(req).read().decode())
         except urllib.error.HTTPError as e:
             sys.exit(f"announce failed: HTTP {e.code}")
+
+    if committed == "committed":
+        R.push_main(ROOT, enabled=not a.no_push)
 
 
 if __name__ == "__main__":

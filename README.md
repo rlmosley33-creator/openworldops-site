@@ -26,23 +26,30 @@ Static HTML/CSS/JS. Preview: `cd /workspace/owo-site && python3 -m http.server 8
     python3 tools/add_cheatsheet.py /path/to/tips54_name_cheatsheet.png \
         --slug t54-short-name --title "Name · Safe 1234" --where "Place · Area" --category safes
 Optional: `--label` (map pin text), `--series "Alien Quest" --part 2 --of 3` (multi-part quests are grouped in order),
-`--replaces t21-old-slug` (a newer in-depth version supersedes an older sheet), `--no-commit`, `--upload`.
-It writes the responsive WebP sizes into assets/sheets, keeps the full-size JPG private, updates library.json (newest first, home tiles,
-map pins, "N cheat sheets" counters, sitemap lastmod) and backend/supabase/seed_cheat_sheets.sql, then **commits on the current local branch**
-(it refuses `main`/`master` and never pushes). Running it again with the same PNG and details changes nothing. Bulk: `--manifest tools/cheatsheet_manifest.json`.
-`--upload` also pushes the private JPG to Supabase (needs `OWO_SUPABASE_URL` + `OWO_SUPABASE_SERVICE_ROLE_KEY` in the environment, never in git).
+`--replaces t21-old-slug` (a newer in-depth version supersedes an older sheet), `--no-commit`, `--no-push`, `--upload`, `--dry-run`.
+It writes the responsive WebP sizes into assets/sheets, keeps the full-size JPG private (`$OWO_PRIVATE_DIR/cheatsheets`, never the repo),
+updates library.json (newest first, home tiles, map pins, "N cheat sheets" counters, sitemap lastmod) and
+backend/supabase/seed_cheat_sheets.sql, then **commits those public files and, on `main`, pushes to origin** so Render deploys.
+Other branches are committed locally and not pushed. `--dry-run` prints the plan and changes nothing. Running it again with the
+same PNG and details changes nothing. Bulk: `--manifest tools/cheatsheet_manifest.json`.
+`--upload` also puts the private JPG in the Supabase `cheat-sheets-full` bucket (needs `OWO_SUPABASE_URL` + `OWO_SUPABASE_SERVICE_ROLE_KEY` in the environment, never in git).
 Guides: `python3 tools/add_member_guides.py` (members/guides.json + previews + seed SQL; `--upload` once the backend exists).
 
 ## Add ONE new member PDF (paid library) - `tools/add_member_pdf.py`
     python3 tools/add_member_pdf.py /workspace/gaming-channel/member_pdfs/pdfs/OWO_Member_Guide_t54_name.pdf
-Makes the cover + blurred preview, adds the guide to members/guides.json (newest first) and the seed SQL, and commits on the current local branch
-(refuses main/master, never pushes, idempotent). `--no-upload` is the default. Once the backend exists, add `--upload` (PDF -> private `member-guides` bucket)
-and `--announce` (the "new PDF just dropped" email; disabled until launch, never twice per PDF). `--announce-dry` only lists who would be emailed.
+Makes the cover + blurred preview, adds the guide to members/guides.json (newest first) and the seed SQL, and **commits those public
+files, then pushes when on `main`**. The PDF itself is never copied into the repo. Idempotent. `--no-upload` is the default; `--no-commit`
+/ `--no-push` skip git steps; `--dry-run` prints the plan and changes nothing (no email). Add `--upload` (PDF -> private `member-guides` bucket)
+and `--announce` (the "new PDF just dropped" email for this new PDF only; never the backlog, never twice per PDF). `--announce-dry` only lists who would be emailed.
+Needs `OWO_SUPABASE_URL`, `OWO_SUPABASE_SERVICE_ROLE_KEY` (for `--upload`), and `OWO_CRON_SECRET` (for `--announce`) in the environment, never in git.
 
-## Clip routine order
-1. Before posting the clip: `python3 tools/add_member_pdf.py <that clip's member PDF>`
-2. Right after posting: `python3 tools/add_cheatsheet.py <standalone cheat sheet PNG> --slug tNN-short-name --title "..." --where "..." --category ...`
-Both commit locally on a feature branch. Publishing (merge/push to `main`) stays a separate, manual step.
+## Clip routine order (run from `/workspace/owo-site` on `main`)
+Needs `OWO_SUPABASE_URL`, `OWO_SUPABASE_SERVICE_ROLE_KEY`, and (for step 1) `OWO_CRON_SECRET` in the environment. Never commit those.
+1. Before posting the clip:
+   `python3 tools/add_member_pdf.py /workspace/gaming-channel/member_pdfs/pdfs/OWO_Member_Guide_tNN_name.pdf --upload --announce`
+2. Right after posting:
+   `python3 tools/add_cheatsheet.py <standalone cheat sheet PNG> --slug tNN-short-name --title "..." --where "..." --category ... --upload`
+Both commit public previews/catalog only and push `main` so Render deploys. Do not use `--announce` for older/backlog PDFs. Do not push the stale `cheatsheets` branch.
 Brand images are resized by tools/build_site_images.py (run after replacing an original in assets/).
 Colors: sunset orange = site UI; pink/teal frame (`.frame`) = guide and cheat-sheet cards.
 
@@ -50,9 +57,9 @@ Colors: sunset orange = site UI; pink/teal frame (`.frame`) = guide and cheat-sh
 - Forms are wired to Formspree: newsletter `https://formspree.io/f/mwlojogv`, contract `https://formspree.io/f/mrpqvqnp`. Errors still offer a TikTok @OpenWorldOps DM fallback.
 - `SHOW_REVIEW_FLAGS` is already false for launch.
 - Contract request form is live. Sample package prices and the Gear Up affiliate shop are hidden until those are ready.
-- Accounts (branch `cheatsheets`, not merged): see "Who gets what". Backend in `backend/` (backend/README.md). The live config in
-  `assets/member-config.js` has `enabled` and `unlimitedCheckout` on; membership and full-size downloads are live.
-  **BLOCKER for the weekly + "new PDF" emails:** the Resend API key (`RESEND_API_KEY`); sending domain mail.openworldops.com is verified per Rory. Built and tested, disabled.
+- Accounts and membership are live on `main`. Backend in `backend/` (backend/README.md). The live config in
+  `assets/member-config.js` has `enabled` and `unlimitedCheckout` on. Weekly Monday emails and `--announce` drop emails are enabled
+  (`DROP_EMAILS_ENABLED=true`). The leftover local `cheatsheets` branch is stale (it still has full-size JPGs in history); leave it, do not push or delete it.
   Local click-through with a fake backend: http://127.0.0.1:8765/cheatsheets.html?mock=1 and /members.html?mock=1
   (members page shows a "Simulate Monday 8 AM email job" button in mock mode).
 - Social: tiktok.com/@openworldops, instagram.com/openworldops/, youtube.com/@OpenWorldOps

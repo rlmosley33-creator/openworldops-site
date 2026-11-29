@@ -14,7 +14,11 @@ What it does
   * library.json entry, sorted newest first. Home page = the newest 4 sheets + map pins + a "See all N cheat sheets" button
     (HOME_COUNT in this file); cheatsheets.html = the full gallery. Both are written as static HTML.
   * backend/supabase/seed_cheat_sheets.sql, the "N cheat sheets" counters, sitemap lastmod
-  * commits the public files on the CURRENT local branch (never main/master, never pushes). --no-commit to skip.
+  * commits the public files (library, WebP previews, seed SQL, sitemap, home/gallery HTML) on the current branch,
+    then pushes when the branch is main/master (so Render deploys). --no-commit / --no-push to skip. Detached HEAD is
+    refused. Other branches are committed locally and not pushed.
+  * the full-size JPG is written only to $OWO_PRIVATE_DIR/cheatsheets (never the repo). --dry-run prints the plan and
+    changes nothing.
 Running it again with the same PNG and the same details changes nothing and makes no commit.
 
 Options
@@ -30,6 +34,9 @@ Options
 import argparse, datetime, hashlib, json, os, re, subprocess, sys, urllib.request, urllib.error
 from pathlib import Path
 from PIL import Image
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import repo_guard as R
 
 ROOT = Path(__file__).resolve().parent.parent
 LIB = ROOT / "library.json"
@@ -244,18 +251,17 @@ def remove(lib, slug):
     print("removed older version", slug)
 
 
+PUBLIC_COMMIT_PATHS = [
+    "library.json", "assets/sheets", "backend/supabase/seed_cheat_sheets.sql",
+    "sitemap.xml", "index.html", "cheatsheets.html",
+]
+
+
 def commit(changed, msg):
-    br = sh("git", "rev-parse", "--abbrev-ref", "HEAD").stdout.strip()
-    if br in ("main", "master", "HEAD"):
-        print(f"Not committing: current branch is {br}. Switch to a feature branch first.")
-        return
-    paths = ["library.json", "assets/sheets", "backend/supabase/seed_cheat_sheets.sql", "sitemap.xml", "index.html", "cheatsheets.html"]
-    sh("git", "add", "-A", "--", *[p for p in paths if (ROOT / p).exists()])
-    if not sh("git", "diff", "--cached", "--name-only").stdout.strip():
-        print("Nothing to commit."); return
-    ident = [] if sh("git", "config", "user.name").stdout.strip() else ["-c", "user.name=Grok Bot", "-c", "user.email=bot@localhost"]
-    r = sh("git", *ident, "commit", "-q", "-m", msg)
-    print(("Committed on " + br + ": " + msg) if r.returncode == 0 else "commit failed: " + r.stderr)
+    # Stage only the public preview/catalog paths. git add of a directory is expanded
+    # and then re-checked so a stray JPG/PDF under assets/sheets cannot sneak in.
+    paths = [p for p in PUBLIC_COMMIT_PATHS if (ROOT / p).exists()]
+    return R.commit_public(ROOT, paths, msg)
 
 
 def main():
@@ -265,11 +271,12 @@ def main():
     ap.add_argument("--category"); ap.add_argument("--series"); ap.add_argument("--part"); ap.add_argument("--of")
     ap.add_argument("--manifest"); ap.add_argument("--replaces", action="append", default=[])
     ap.add_argument("--upload", action="store_true"); ap.add_argument("--no-commit", action="store_true")
+    ap.add_argument("--no-push", action="store_true", help="commit locally but do not push (default is to push when on main)")
+    ap.add_argument("--dry-run", action="store_true", help="print the plan only; make no public or private changes")
+    ap.add_argument("--force", action="store_true", help="rebuild preview and private files even if the entry looks unchanged")
     a = ap.parse_args()
-    if not a.no_commit:   # refuse BEFORE touching any file, so main never ends up with half-added sheets
-        b = sh("git", "rev-parse", "--abbrev-ref", "HEAD").stdout.strip()
-        if b in ("main", "master", "HEAD", ""):
-            sys.exit(f"Refusing to run on '{b or 'detached HEAD'}'. Check out a feature branch (e.g. cheatsheets); publishing is a separate, manual step.")
+    if not a.dry_run and not a.no_commit:
+        R.require_named_branch(ROOT)
     jobs = []
     if a.manifest:
         for m in json.loads(Path(a.manifest).read_text()):
@@ -282,10 +289,45 @@ def main():
         jobs.append((a.png, {k: v for k, v in vars(a).items() if k in ("slug", "title", "label", "where", "category", "series", "part", "of") and v}))
     lib = load_lib()
     results, touched = [], []
+    planned_remove = list(a.replaces)
+    planned_jobs = []
+    for png, meta in jobs:
+        e = build_entry(meta)
+        planned_jobs.append((png, e))
+    if a.dry_run:
+        br = R.branch(ROOT) or "(detached?)"
+        print(f"dry-run on branch {br}")
+        for slug in planned_remove:
+            print(f"  would remove older version {slug} (public WebPs + private JPG only; nothing from history is rewritten)")
+        for png, e in planned_jobs:
+            files_ok = all((SHEETS / f"{e['slug']}-{w}.webp").exists() for w in THUMBS + (PREVIEW,)) and (PRIVATE / f"{e['slug']}.jpg").exists()
+            old = next((s for s in lib["sheets"] if s["slug"] == e["slug"]), None)
+            sha = hashlib.sha256(Path(png).read_bytes()).hexdigest()[:12]
+            if old and old.get("sha") == sha and files_ok and not a.force:
+                status = "unchanged"
+            elif old:
+                status = "updated"
+            else:
+                status = "added"
+            print(f"  {status:9} {e['slug']}  title={e['title']!r}")
+            print(f"    public previews: assets/sheets/{e['slug']}-{{200,320,480,540}}.webp")
+            print(f"    private full-size (NOT in repo): {PRIVATE / (e['slug'] + '.jpg')}")
+            results.append((status, e["slug"]))
+            if status != "unchanged":
+                touched.append(e["slug"])
+        touched.extend(planned_remove)
+        print(f"  library would have {lib['count'] + sum(1 for r,_ in results if r=='added') - len(planned_remove)} cheat sheets (current {lib['count']})")
+        print(f"  would upload: {bool(a.upload)}  (private bucket cheat-sheets-full/<slug>.jpg)")
+        will_commit = (not a.no_commit) and bool(touched)
+        msg = f"Add cheat sheet {results[0][1]}" if len(results) == 1 else f"Add/update {len(set(touched))} cheat sheets"
+        print(f"  would commit: {will_commit}" + (f"  message: {msg}" if will_commit else ""))
+        print(f"  would push origin/{br}: {will_commit and R.would_push(ROOT, enabled=not a.no_push)}")
+        print("  no files written, no git changes, no upload")
+        return
     for slug in a.replaces:
         remove(lib, slug); touched.append(slug)
     for png, meta in jobs:
-        res, e = upsert(lib, build_entry(meta), png)
+        res, e = upsert(lib, build_entry(meta), png, force=a.force)
         results.append((res, e["slug"]))
         if res != "unchanged":
             touched.append(e["slug"])
@@ -296,9 +338,12 @@ def main():
     print(f"{lib['count']} cheat sheets on the site")
     if a.upload:
         upload([s for r, s in results if r != "unchanged"] or [s for _, s in results])
+    committed = "nothing"
     if not a.no_commit and touched:
         msg = f"Add cheat sheet {results[0][1]}" if len(results) == 1 else f"Add/update {len(touched)} cheat sheets"
-        commit(touched, msg)
+        committed = commit(touched, msg)
+    if committed == "committed":
+        R.push_main(ROOT, enabled=not a.no_push)
 
 
 if __name__ == "__main__":
