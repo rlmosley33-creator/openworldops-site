@@ -2,6 +2,16 @@
   "updated": "2026-11-29",
   "guides": [
     {
+      "slug": "t56-vice-city-portal-part3",
+      "title": "VICE CITY PORTAL PART 3/3 \u00b7 THE PORTAL",
+      "pages": 7,
+      "cover": "assets/guides/t56-vice-city-portal-part3-cover.webp",
+      "preview": "assets/guides/t56-vice-city-portal-part3-inside.webp",
+      "storage_path": "t56-vice-city-portal-part3.pdf",
+      "added": "2026-11-29",
+      "sort": -3
+    },
+    {
       "slug": "t55-vice-city-portal-part2",
       "title": "VICE CITY PORTAL PART 2/3 \u00b7 THE 12 SWITCHES",
       "pages": 7,
