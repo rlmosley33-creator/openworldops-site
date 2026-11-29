@@ -2,6 +2,16 @@
   "updated": "2026-11-29",
   "guides": [
     {
+      "slug": "t57-free-tank-trail-part1",
+      "title": "FREE TANK TRAIL PART 1/2 \u00b7 BUNKER + SAFE",
+      "pages": 9,
+      "cover": "assets/guides/t57-free-tank-trail-part1-cover.webp",
+      "preview": "assets/guides/t57-free-tank-trail-part1-inside.webp",
+      "storage_path": "t57-free-tank-trail-part1.pdf",
+      "added": "2026-11-29",
+      "sort": -4
+    },
+    {
       "slug": "t56-vice-city-portal-part3",
       "title": "VICE CITY PORTAL PART 3/3 \u00b7 THE PORTAL",
       "pages": 7,
