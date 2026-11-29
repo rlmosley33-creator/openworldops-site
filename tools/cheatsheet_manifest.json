@@ -1,0 +1,324 @@
+[
+ {
+  "png": "/workspace/gaming-channel/pilots/tips15/cheatsheet_codes.png",
+  "slug": "t15-russo-bunkers",
+  "title": "Russo's Secret Bunkers · 2 Guns",
+  "label": "Russo's Bunkers",
+  "where": "Sharktooth Island bunker · Vice City",
+  "category": "weapons"
+ },
+ {
+  "png": "/workspace/gaming-channel/pilots/tips17/cheatsheet.png",
+  "slug": "t17-swamp-bait-akulus-revolver",
+  "title": "Swamp Bait Akulus Revolver",
+  "label": "Akulus Revolver",
+  "where": "Pelican Valley marsh · SW of Hamlet",
+  "category": "weapons"
+ },
+ {
+  "png": "/workspace/gaming-channel/pilots/deliver_2026-11-21_1830/tips18_infernus_police_garage_cheatsheet.png",
+  "slug": "t18-infernus-police-garage",
+  "title": "Steal the Infernus from the Cops",
+  "label": "Police Garage Infernus",
+  "where": "Crosstown Police Garage · Vice City",
+  "category": "cars"
+ },
+ {
+  "png": "/workspace/gaming-channel/pilots/tips19/cheatsheet.png",
+  "slug": "t19-sawed-off-hamlet-storage",
+  "title": "Unique Sawed-Off · Hamlet Storage",
+  "label": "Hamlet Sawed-Off",
+  "where": "Hamlet Storage · Hamlet",
+  "category": "weapons"
+ },
+ {
+  "png": "/workspace/gaming-channel/pilots/tips20/cheatsheet.png",
+  "slug": "t20-vanessas-pink-growler",
+  "title": "Free Pink Growler · Vanessa's Car",
+  "label": "Pink Growler",
+  "where": "Del Rio Boulevard Garage · La Perle",
+  "category": "cars"
+ },
+ {
+  "png": "/workspace/gaming-channel/pilots/deliver_2026-11-22_extra/tips21_alien_rescue_cheatsheet_r4_part3_map.png",
+  "slug": "t21-alien-quest-part3-rescue",
+  "title": "Alien Quest · Part 3: Rescue the Alien",
+  "label": "Alien Quest 3/3",
+  "where": "South Point Airfield · south of Hamlet",
+  "category": "quests",
+  "series": "Alien Quest",
+  "part": 3,
+  "of": 3
+ },
+ {
+  "png": "/workspace/gaming-channel/pilots/deliver_2026-11-22_0700/tips22_kingfishers_w22_cheatsheet.png",
+  "slug": "t22-kingfishers-w22-rifle",
+  "title": "Kingfishers W-22 Rifle",
+  "label": "Kingfishers W-22",
+  "where": "Fishing Shacks · Wetman Bay",
+  "category": "weapons"
+ },
+ {
+  "png": "/workspace/gaming-channel/pilots/deliver_2026-11-22_0700/tips23_keep_your_money_cheatsheet.png",
+  "slug": "t23-keep-your-cash-safe",
+  "title": "Keep Your Cash Safe",
+  "label": "Keep Your Cash",
+  "where": "Money tip · anywhere in Leonida",
+  "category": "money"
+ },
+ {
+  "png": "/workspace/gaming-channel/pilots/deliver_2026-11-22_extra/tips24_alien_quest_pt1_abduction_cheatsheet_map.png",
+  "slug": "t24-alien-quest-part1-abduction",
+  "title": "Alien Quest · Part 1: Get Abducted",
+  "label": "Alien Quest 1/3",
+  "where": "Starlet Motel road · Kelly County",
+  "category": "quests",
+  "series": "Alien Quest",
+  "part": 1,
+  "of": 3
+ },
+ {
+  "png": "/workspace/gaming-channel/pilots/deliver_2026-11-22_extra/tips25_alien_quest_pt2_dream_cheatsheet_map.png",
+  "slug": "t25-alien-quest-part2-dream-code",
+  "title": "Alien Quest · Part 2: Dream Code",
+  "label": "Alien Quest 2/3",
+  "where": "South Point lab · south of Hamlet",
+  "category": "quests",
+  "series": "Alien Quest",
+  "part": 2,
+  "of": 3
+ },
+ {
+  "png": "/workspace/gaming-channel/pilots/deliver_2026-11-22_1400/tips26_free_supercar_emerus_cheatsheet.png",
+  "slug": "t26-purple-drank-emerus",
+  "title": "Free Purple Drank Emerus · Ch. 1",
+  "label": "Purple Drank Emerus",
+  "where": "Chatfield Storage · Waxman Island",
+  "category": "cars"
+ },
+ {
+  "png": "/workspace/gaming-channel/pilots/deliver_2026-11-22_1400/tips27_hellspawn_shotgun_cheatsheet.png",
+  "slug": "t27-hellspawn-comshot-12",
+  "title": "Hellspawn Comshot 12 · Free Shotgun",
+  "label": "Hellspawn Comshot 12",
+  "where": "Circles of Hell House · North Port Gellhorn",
+  "category": "weapons"
+ },
+ {
+  "png": "/workspace/gaming-channel/pilots/deliver_2026-11-22_1400/tips28_gun_nut_sniper_cheatsheet.png",
+  "slug": "t28-gun-nut-sms01",
+  "title": "Gun Nut SMS-01 Sniper",
+  "label": "Gun Nut SMS-01",
+  "where": "Beach house · SE Key Lento",
+  "category": "weapons"
+ },
+ {
+  "png": "/workspace/gaming-channel/pilots/deliver_2026-11-22_1830/tips29_steal_fighter_jet_cheatsheet.png",
+  "slug": "t29-fighter-jet-mile-zero",
+  "title": "Steal a Fighter Jet",
+  "label": "Fighter Jet",
+  "where": "Mile Zero Air Station · Goose Key",
+  "category": "cars"
+ },
+ {
+  "png": "/workspace/gaming-channel/pilots/deliver_2026-11-22_1830/tips30_free_drift_elegy_cheatsheet.png",
+  "slug": "t30-drifter-elegy-gellhorn",
+  "title": "Free Drift Car · Drifter Elegy",
+  "label": "Drifter Elegy",
+  "where": "Qwick-Fix Autocare · Gellhorn",
+  "category": "cars"
+ },
+ {
+  "png": "/workspace/gaming-channel/pilots/deliver_2026-11-22_1830/tips31_crabshack_smg_cheatsheet.png",
+  "slug": "t31-giant-crab-crabshack-smg",
+  "title": "Giant Crab · Crabshack VF5 SMG",
+  "label": "Crabshack SMG",
+  "where": "Pelican Valley Outpost · Gullet Marsh",
+  "category": "weapons"
+ },
+ {
+  "png": "/workspace/gaming-channel/pilots/deliver_2026-11-23_1400/tips32_black_eagle_kalinga_cheatsheet.png",
+  "slug": "t32-black-eagle-warehouse",
+  "title": "Black Eagle Warehouse · 2 Codes",
+  "label": "Black Eagle 2 Codes",
+  "where": "Black Eagle warehouse · Balsero",
+  "category": "safes"
+ },
+ {
+  "png": "/workspace/gaming-channel/pilots/deliver_2026-11-23_1400/tips33_doms_charger_cheatsheet.png",
+  "slug": "t33-doms-charger-grayson",
+  "title": "Dom's Charger · Driveshaft Gauntlet",
+  "label": "Dom's Charger",
+  "where": "Sid Thompson’s house · Grayson",
+  "category": "cars"
+ },
+ {
+  "png": "/workspace/gaming-channel/pilots/deliver_2026-11-23_1400/tips34_cursed_knife_cheatsheet.png",
+  "slug": "t34-cursed-knife-lighthouse",
+  "title": "Cursed Knife · Lighthouse Ghosts",
+  "label": "Cursed Knife",
+  "where": "St. Lucia Lighthouse · Little Hardin Island",
+  "category": "quests"
+ },
+ {
+  "png": "/workspace/gaming-channel/pilots/deliver_2026-11-23_1830/tips35_casa_guardia_cheatsheet_r2.png",
+  "slug": "t35-casa-guardia-safe-1965",
+  "title": "Casa Guardia · Safe 1965",
+  "label": "Casa Guardia 1965",
+  "where": "Casa Guardia · Little Cuba",
+  "category": "safes"
+ },
+ {
+  "png": "/workspace/gaming-channel/pilots/deliver_2026-11-23_1830/tips36_assassin_nipper_cheatsheet_r2.png",
+  "slug": "t36-assassin-nipper-38",
+  "title": "Assassin Nipper .38",
+  "label": "Assassin Nipper",
+  "where": "Beached spy vessel · SE islands",
+  "category": "weapons"
+ },
+ {
+  "png": "/workspace/gaming-channel/pilots/deliver_2026-11-23_1830/tips37_turbo_ruiner_cheatsheet_r2.png",
+  "slug": "t37-turbo-ruiner-key-lento",
+  "title": "Turbo Ruiner · Nitrous Car",
+  "label": "Turbo Ruiner",
+  "where": "Surfside Drive · Key Lento",
+  "category": "cars"
+ },
+ {
+  "png": "/workspace/gaming-channel/pilots/deliver_2026-11-23_1830_extra/tips38_island_manhunt_cheatsheet.png",
+  "slug": "t38-hyde-island-manhunt",
+  "title": "Hyde Island Manhunt",
+  "label": "Hyde Island Manhunt",
+  "where": "Hyde Island · Lummox County",
+  "category": "quests"
+ },
+ {
+  "png": "/workspace/gaming-channel/pilots/deliver_2026-11-23_1830_extra/tips39_sound4sound_windsor_cheatsheet.png",
+  "slug": "t39-gold-windsor-sound4sound",
+  "title": "Gold Windsor · Gang Studio",
+  "label": "Gold Windsor",
+  "where": "Sound4Sound Studio · Stockyard",
+  "category": "cars"
+ },
+ {
+  "png": "/workspace/gaming-channel/pilots/deliver_2026-11-23_1830_extra/tips40_farm_fix_meth_lab_cheatsheet.png",
+  "slug": "t40-farm-fix-meth-lab-safe-2121",
+  "title": "Farm Fix Meth Lab · Safe 2121",
+  "label": "Farm Fix 2121",
+  "where": "Farm Fix Meth Lab · Belville",
+  "category": "safes"
+ },
+ {
+  "png": "/workspace/gaming-channel/pilots/deliver_2026-11-24_0700/tips41_brooks_boatworks_cheatsheet.png",
+  "slug": "t41-brooks-boatworks-safe-6823",
+  "title": "Brooks Boatworks · Safe 6823",
+  "label": "Brooks Boatworks 6823",
+  "where": "Brooks Boatworks · North Port Gellhorn",
+  "category": "safes"
+ },
+ {
+  "png": "/workspace/gaming-channel/pilots/deliver_2026-11-24_0700/tips42_free_thrax_cheatsheet.png",
+  "slug": "t42-free-thrax-hq-8554013",
+  "title": "Free Thrax · HQ Code 8554013",
+  "label": "Thrax HQ 8554013",
+  "where": "No Flusher HQ · Ocean Beach",
+  "category": "cars"
+ },
+ {
+  "png": "/workspace/gaming-channel/pilots/deliver_2026-11-24_0700/tips43_skunk_ape_cheatsheet.png",
+  "slug": "t43-skunk-ape-part1",
+  "title": "Skunk Ape · Part 1",
+  "label": "Skunk Ape 1/3",
+  "where": "Cottonmouth Lake · Mariana County",
+  "category": "quests",
+  "series": "Skunk Ape",
+  "part": 1,
+  "of": 3
+ },
+ {
+  "png": "/workspace/gaming-channel/pilots/deliver_2026-11-24_1400/tips44_skunk_ape_p2_cheatsheet.png",
+  "slug": "t44-skunk-ape-part2",
+  "title": "Skunk Ape · Part 2",
+  "label": "Skunk Ape 2/3",
+  "where": "Kirk's marker · Pelican River",
+  "category": "quests",
+  "series": "Skunk Ape",
+  "part": 2,
+  "of": 3
+ },
+ {
+  "png": "/workspace/gaming-channel/pilots/deliver_2026-11-24_1400/tips45_charred_toros_cheatsheet.png",
+  "slug": "t45-free-urus-charred-toros",
+  "title": "Free Urus · Charred Toros",
+  "label": "Charred Toros",
+  "where": "San4San Trap House · La Perle",
+  "category": "cars"
+ },
+ {
+  "png": "/workspace/gaming-channel/pilots/deliver_2026-11-24_1400/tips46_la_cascara_cheatsheet.png",
+  "slug": "t46-la-cascara-safe-6969",
+  "title": "La Cascara Motel · Safe 6969",
+  "label": "La Cascara 6969",
+  "where": "La Cascara Motel · W Port Gellhorn",
+  "category": "safes"
+ },
+ {
+  "png": "/workspace/gaming-channel/pilots/deliver_2026-11-24_1830/tips47_skunk_ape_p3_cheatsheet.png",
+  "slug": "t47-skunk-ape-part3",
+  "title": "Skunk Ape · Part 3",
+  "label": "Skunk Ape 3/3",
+  "where": "Gullet Marsh · Cottonmouth Lake",
+  "category": "quests",
+  "series": "Skunk Ape",
+  "part": 3,
+  "of": 3
+ },
+ {
+  "png": "/workspace/gaming-channel/pilots/deliver_2026-11-24_1830/tips48_royal_ruby_emerus_cheatsheet.png",
+  "slug": "t48-royal-ruby-emerus",
+  "title": "Free Royal Ruby Emerus",
+  "label": "Royal Ruby Emerus",
+  "where": "Vespucci Mansion · Vespucci Island",
+  "category": "cars"
+ },
+ {
+  "png": "/workspace/gaming-channel/pilots/deliver_2026-11-24_1830/tips49_avery_pawn_cheatsheet.png",
+  "slug": "t49-avery-pawn-safe-code",
+  "title": "Avery Pawn · Safe Code",
+  "label": "Avery Pawn",
+  "where": "Avery Pawn · East Port Gellhorn",
+  "category": "safes"
+ },
+ {
+  "png": "/workspace/gaming-channel/pilots/deliver_2026-11-26_evening/tips50_kingpin_bowling_cheatsheet.png",
+  "slug": "t50-kingpin-bowling-safe-0300",
+  "title": "Kingpin Bowling · Safe 0300",
+  "label": "Bowling Safe 0300",
+  "where": "Kingpin Bowling · South Port Gellhorn",
+  "category": "safes"
+ },
+ {
+  "png": "/workspace/gaming-channel/pilots/deliver_2026-11-27_0600/tips51_lucia_prologue_gun_cheatsheet.png",
+  "slug": "t51-lucia-prologue-gun",
+  "title": "Lucia's Prologue Gun · Free",
+  "label": "Lucia's Gun",
+  "where": "Payday Loans roof · Little Cuba",
+  "category": "weapons"
+ },
+ {
+  "png": "/workspace/gaming-channel/pilots/deliver_2026-11-27_today/tips52_leonida_carrier_safe_9256_cheatsheet.png",
+  "slug": "t52-leonida-carrier-safe-9256",
+  "title": "Warehouse Safe · Code 9256",
+  "label": "Warehouse Safe 9256",
+  "where": "Leonida Carrier Warehouse · West Vice City",
+  "category": "safes"
+ },
+ {
+  "png": "/workspace/gaming-channel/pilots/deliver_2026-11-27_today/tips53_druthers_state_bank_cheatsheet.png",
+  "slug": "t53-druthers-state-bank",
+  "title": "Druthers State Bank · Up to $45K",
+  "label": "Druthers Bank",
+  "where": "Druthers State Bank · Belville",
+  "category": "safes"
+ }
+]

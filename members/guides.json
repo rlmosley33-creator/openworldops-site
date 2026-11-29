@@ -1,0 +1,515 @@
+{
+  "updated": "2026-11-29",
+  "guides": [
+    {
+      "slug": "t48-royal-ruby-emerus",
+      "title": "FREE HYPERCAR ROYAL RUBY EMERUS",
+      "pages": 7,
+      "cover": "assets/guides/t48-royal-ruby-emerus-cover.webp",
+      "preview": "assets/guides/t48-royal-ruby-emerus-inside.webp",
+      "storage_path": "t48-royal-ruby-emerus.pdf",
+      "added": "2026-11-29",
+      "sort": 0
+    },
+    {
+      "slug": "t40-farm-fix-meth-lab-safe-2121",
+      "title": "FARM FIX SAFE CODE 2121",
+      "pages": 8,
+      "cover": "assets/guides/t40-farm-fix-meth-lab-safe-2121-cover.webp",
+      "preview": "assets/guides/t40-farm-fix-meth-lab-safe-2121-inside.webp",
+      "storage_path": "t40-farm-fix-meth-lab-safe-2121.pdf",
+      "added": "2026-11-29",
+      "sort": 1
+    },
+    {
+      "slug": "t39-gold-windsor-sound4sound",
+      "title": "GOLD CONVERTIBLE IN A GANG STUDIO",
+      "pages": 7,
+      "cover": "assets/guides/t39-gold-windsor-sound4sound-cover.webp",
+      "preview": "assets/guides/t39-gold-windsor-sound4sound-inside.webp",
+      "storage_path": "t39-gold-windsor-sound4sound.pdf",
+      "added": "2026-11-29",
+      "sort": 2
+    },
+    {
+      "slug": "t38-hyde-island-manhunt",
+      "title": "SURVIVE THE HYDE ISLAND HUNT",
+      "pages": 7,
+      "cover": "assets/guides/t38-hyde-island-manhunt-cover.webp",
+      "preview": "assets/guides/t38-hyde-island-manhunt-inside.webp",
+      "storage_path": "t38-hyde-island-manhunt.pdf",
+      "added": "2026-11-29",
+      "sort": 3
+    },
+    {
+      "slug": "t37-turbo-ruiner-key-lento",
+      "title": "TURBO RUINER NITROUS CAR",
+      "pages": 7,
+      "cover": "assets/guides/t37-turbo-ruiner-key-lento-cover.webp",
+      "preview": "assets/guides/t37-turbo-ruiner-key-lento-inside.webp",
+      "storage_path": "t37-turbo-ruiner-key-lento.pdf",
+      "added": "2026-11-29",
+      "sort": 4
+    },
+    {
+      "slug": "t36-assassin-nipper-38",
+      "title": "ASSASSIN NIPPER .38",
+      "pages": 7,
+      "cover": "assets/guides/t36-assassin-nipper-38-cover.webp",
+      "preview": "assets/guides/t36-assassin-nipper-38-inside.webp",
+      "storage_path": "t36-assassin-nipper-38.pdf",
+      "added": "2026-11-29",
+      "sort": 5
+    },
+    {
+      "slug": "t34-cursed-knife-lighthouse",
+      "title": "CURSED KNIFE GHOST SHIP EGG",
+      "pages": 7,
+      "cover": "assets/guides/t34-cursed-knife-lighthouse-cover.webp",
+      "preview": "assets/guides/t34-cursed-knife-lighthouse-inside.webp",
+      "storage_path": "t34-cursed-knife-lighthouse.pdf",
+      "added": "2026-11-29",
+      "sort": 6
+    },
+    {
+      "slug": "t33-doms-charger-grayson",
+      "title": "DOM'S CHARGER DRIVESHAFT GAUNTLET",
+      "pages": 7,
+      "cover": "assets/guides/t33-doms-charger-grayson-cover.webp",
+      "preview": "assets/guides/t33-doms-charger-grayson-inside.webp",
+      "storage_path": "t33-doms-charger-grayson.pdf",
+      "added": "2026-11-29",
+      "sort": 7
+    },
+    {
+      "slug": "t31-giant-crab-crabshack-smg",
+      "title": "GIANT CRAB CRABSHACK VF5 SMG",
+      "pages": 8,
+      "cover": "assets/guides/t31-giant-crab-crabshack-smg-cover.webp",
+      "preview": "assets/guides/t31-giant-crab-crabshack-smg-inside.webp",
+      "storage_path": "t31-giant-crab-crabshack-smg.pdf",
+      "added": "2026-11-29",
+      "sort": 8
+    },
+    {
+      "slug": "t30-drifter-elegy-gellhorn",
+      "title": "FREE DRIFT CAR DRIFTER ELEGY",
+      "pages": 7,
+      "cover": "assets/guides/t30-drifter-elegy-gellhorn-cover.webp",
+      "preview": "assets/guides/t30-drifter-elegy-gellhorn-inside.webp",
+      "storage_path": "t30-drifter-elegy-gellhorn.pdf",
+      "added": "2026-11-29",
+      "sort": 9
+    },
+    {
+      "slug": "t29-fighter-jet-mile-zero",
+      "title": "STEAL A FIGHTER JET",
+      "pages": 7,
+      "cover": "assets/guides/t29-fighter-jet-mile-zero-cover.webp",
+      "preview": "assets/guides/t29-fighter-jet-mile-zero-inside.webp",
+      "storage_path": "t29-fighter-jet-mile-zero.pdf",
+      "added": "2026-11-29",
+      "sort": 10
+    },
+    {
+      "slug": "t28-gun-nut-sms01",
+      "title": "GUN NUT SMS-01 SNIPER",
+      "pages": 7,
+      "cover": "assets/guides/t28-gun-nut-sms01-cover.webp",
+      "preview": "assets/guides/t28-gun-nut-sms01-inside.webp",
+      "storage_path": "t28-gun-nut-sms01.pdf",
+      "added": "2026-11-29",
+      "sort": 11
+    },
+    {
+      "slug": "t25-alien-quest-part2-dream-code",
+      "title": "YOUR ALIEN DREAM CODE",
+      "pages": 7,
+      "cover": "assets/guides/t25-alien-quest-part2-dream-code-cover.webp",
+      "preview": "assets/guides/t25-alien-quest-part2-dream-code-inside.webp",
+      "storage_path": "t25-alien-quest-part2-dream-code.pdf",
+      "added": "2026-11-29",
+      "sort": 12
+    },
+    {
+      "slug": "t24-alien-quest-part1-abduction",
+      "title": "GET ABDUCTED BY A UFO",
+      "pages": 7,
+      "cover": "assets/guides/t24-alien-quest-part1-abduction-cover.webp",
+      "preview": "assets/guides/t24-alien-quest-part1-abduction-inside.webp",
+      "storage_path": "t24-alien-quest-part1-abduction.pdf",
+      "added": "2026-11-29",
+      "sort": 13
+    },
+    {
+      "slug": "t23-keep-your-cash-safe",
+      "title": "STOP LOSING YOUR CASH",
+      "pages": 6,
+      "cover": "assets/guides/t23-keep-your-cash-safe-cover.webp",
+      "preview": "assets/guides/t23-keep-your-cash-safe-inside.webp",
+      "storage_path": "t23-keep-your-cash-safe.pdf",
+      "added": "2026-11-29",
+      "sort": 14
+    },
+    {
+      "slug": "t22-kingfishers-w22-swamp-island",
+      "title": "UNIQUE RIFLE ON A SWAMP ISLAND",
+      "pages": 7,
+      "cover": "assets/guides/t22-kingfishers-w22-swamp-island-cover.webp",
+      "preview": "assets/guides/t22-kingfishers-w22-swamp-island-inside.webp",
+      "storage_path": "t22-kingfishers-w22-swamp-island.pdf",
+      "added": "2026-11-29",
+      "sort": 15
+    },
+    {
+      "slug": "t21-alien-rescue-south-point",
+      "title": "RESCUE A REAL ALIEN",
+      "pages": 9,
+      "cover": "assets/guides/t21-alien-rescue-south-point-cover.webp",
+      "preview": "assets/guides/t21-alien-rescue-south-point-inside.webp",
+      "storage_path": "t21-alien-rescue-south-point.pdf",
+      "added": "2026-11-29",
+      "sort": 16
+    },
+    {
+      "slug": "t20-vanessas-pink-growler",
+      "title": "FREE PINK CAR BEHIND A PASSWORD",
+      "pages": 8,
+      "cover": "assets/guides/t20-vanessas-pink-growler-cover.webp",
+      "preview": "assets/guides/t20-vanessas-pink-growler-inside.webp",
+      "storage_path": "t20-vanessas-pink-growler.pdf",
+      "added": "2026-11-29",
+      "sort": 17
+    },
+    {
+      "slug": "t19-marabunta-grande-hobo-hamlet-storage",
+      "title": "UNIQUE SAWED-OFF AT HAMLET STORAGE",
+      "pages": 7,
+      "cover": "assets/guides/t19-marabunta-grande-hobo-hamlet-storage-cover.webp",
+      "preview": "assets/guides/t19-marabunta-grande-hobo-hamlet-storage-inside.webp",
+      "storage_path": "t19-marabunta-grande-hobo-hamlet-storage.pdf",
+      "added": "2026-11-29",
+      "sort": 18
+    },
+    {
+      "slug": "t18-infernus-crosstown-police-garage",
+      "title": "STEAL THE INFERNUS FROM THE COPS",
+      "pages": 8,
+      "cover": "assets/guides/t18-infernus-crosstown-police-garage-cover.webp",
+      "preview": "assets/guides/t18-infernus-crosstown-police-garage-inside.webp",
+      "storage_path": "t18-infernus-crosstown-police-garage.pdf",
+      "added": "2026-11-29",
+      "sort": 19
+    },
+    {
+      "slug": "t17-swamp-bait-akulus-revolver",
+      "title": "UNIQUE REVOLVER IN A SWAMP SHACK",
+      "pages": 7,
+      "cover": "assets/guides/t17-swamp-bait-akulus-revolver-cover.webp",
+      "preview": "assets/guides/t17-swamp-bait-akulus-revolver-inside.webp",
+      "storage_path": "t17-swamp-bait-akulus-revolver.pdf",
+      "added": "2026-11-29",
+      "sort": 20
+    },
+    {
+      "slug": "t16-container-hot-rod-caliente-picador",
+      "title": "HOT ROD LOCKED IN A SHIPPING CONTAINER",
+      "pages": 7,
+      "cover": "assets/guides/t16-container-hot-rod-caliente-picador-cover.webp",
+      "preview": "assets/guides/t16-container-hot-rod-caliente-picador-inside.webp",
+      "storage_path": "t16-container-hot-rod-caliente-picador.pdf",
+      "added": "2026-11-29",
+      "sort": 21
+    },
+    {
+      "slug": "t15-russo-bunkers-pistol-rifle-tank",
+      "title": "PRESIDENT RUSSO'S SECRET BUNKERS",
+      "pages": 8,
+      "cover": "assets/guides/t15-russo-bunkers-pistol-rifle-tank-cover.webp",
+      "preview": "assets/guides/t15-russo-bunkers-pistol-rifle-tank-inside.webp",
+      "storage_path": "t15-russo-bunkers-pistol-rifle-tank.pdf",
+      "added": "2026-11-29",
+      "sort": 22
+    },
+    {
+      "slug": "t14-free-helicopter-atlas",
+      "title": "FREE HELICOPTER ATLAS",
+      "pages": 7,
+      "cover": "assets/guides/t14-free-helicopter-atlas-cover.webp",
+      "preview": "assets/guides/t14-free-helicopter-atlas-inside.webp",
+      "storage_path": "t14-free-helicopter-atlas.pdf",
+      "added": "2026-11-29",
+      "sort": 23
+    },
+    {
+      "slug": "t13-wyman-classic-cars",
+      "title": "WYMAN'S 5 CLASSIC CARS FULL UNLOCK",
+      "pages": 7,
+      "cover": "assets/guides/t13-wyman-classic-cars-cover.webp",
+      "preview": "assets/guides/t13-wyman-classic-cars-inside.webp",
+      "storage_path": "t13-wyman-classic-cars.pdf",
+      "added": "2026-11-29",
+      "sort": 24
+    },
+    {
+      "slug": "t12-hamlet-warehouse-money-loop",
+      "title": "THE HAMLET WAREHOUSE MONEY LOOP",
+      "pages": 7,
+      "cover": "assets/guides/t12-hamlet-warehouse-money-loop-cover.webp",
+      "preview": "assets/guides/t12-hamlet-warehouse-money-loop-inside.webp",
+      "storage_path": "t12-hamlet-warehouse-money-loop.pdf",
+      "added": "2026-11-29",
+      "sort": 25
+    },
+    {
+      "slug": "t11-hamlet-warehouse-13k-loot",
+      "title": "THE HAMLET WAREHOUSE: $11K+ AND A RARE CARD",
+      "pages": 7,
+      "cover": "assets/guides/t11-hamlet-warehouse-13k-loot-cover.webp",
+      "preview": "assets/guides/t11-hamlet-warehouse-13k-loot-inside.webp",
+      "storage_path": "t11-hamlet-warehouse-13k-loot.pdf",
+      "added": "2026-11-29",
+      "sort": 26
+    },
+    {
+      "slug": "t10-laird-350-manatee-motel",
+      "title": "HIDDEN EARLY SNIPER LAIRD 350 AT THE MOTEL",
+      "pages": 7,
+      "cover": "assets/guides/t10-laird-350-manatee-motel-cover.webp",
+      "preview": "assets/guides/t10-laird-350-manatee-motel-inside.webp",
+      "storage_path": "t10-laird-350-manatee-motel.pdf",
+      "added": "2026-11-29",
+      "sort": 27
+    },
+    {
+      "slug": "t09-keep-any-car-trackers",
+      "title": "KEEP ANY CAR SLIM JIM TO SUPERCARS",
+      "pages": 6,
+      "cover": "assets/guides/t09-keep-any-car-trackers-cover.webp",
+      "preview": "assets/guides/t09-keep-any-car-trackers-inside.webp",
+      "storage_path": "t09-keep-any-car-trackers.pdf",
+      "added": "2026-11-29",
+      "sort": 28
+    },
+    {
+      "slug": "t07-donnies-revolver-hl38",
+      "title": "DONNIE'S REVOLVER H&amp;L .38 TRUNK PICKUP",
+      "pages": 6,
+      "cover": "assets/guides/t07-donnies-revolver-hl38-cover.webp",
+      "preview": "assets/guides/t07-donnies-revolver-hl38-inside.webp",
+      "storage_path": "t07-donnies-revolver-hl38.pdf",
+      "added": "2026-11-29",
+      "sort": 29
+    },
+    {
+      "slug": "t06-hat-rocket-launcher-bunker",
+      "title": "HIDDEN BUNKER H-AT ROCKET LAUNCHER",
+      "pages": 7,
+      "cover": "assets/guides/t06-hat-rocket-launcher-bunker-cover.webp",
+      "preview": "assets/guides/t06-hat-rocket-launcher-bunker-inside.webp",
+      "storage_path": "t06-hat-rocket-launcher-bunker.pdf",
+      "added": "2026-11-29",
+      "sort": 30
+    },
+    {
+      "slug": "t05-penumbra-ff-vespucci-garage",
+      "title": "GREEN STREET RACER PENUMBRA FF GARAGE",
+      "pages": 7,
+      "cover": "assets/guides/t05-penumbra-ff-vespucci-garage-cover.webp",
+      "preview": "assets/guides/t05-penumbra-ff-vespucci-garage-inside.webp",
+      "storage_path": "t05-penumbra-ff-vespucci-garage.pdf",
+      "added": "2026-11-29",
+      "sort": 31
+    },
+    {
+      "slug": "t04-vercetti-estate-early",
+      "title": "VERCETTI ESTATE EARLY VISIT",
+      "pages": 7,
+      "cover": "assets/guides/t04-vercetti-estate-early-cover.webp",
+      "preview": "assets/guides/t04-vercetti-estate-early-inside.webp",
+      "storage_path": "t04-vercetti-estate-early.pdf",
+      "added": "2026-11-29",
+      "sort": 32
+    },
+    {
+      "slug": "t03-hidden-hangar-pussycat-mammatus",
+      "title": "HIDDEN HANGAR PLANE PUSSYCAT MAMMATUS",
+      "pages": 7,
+      "cover": "assets/guides/t03-hidden-hangar-pussycat-mammatus-cover.webp",
+      "preview": "assets/guides/t03-hidden-hangar-pussycat-mammatus-inside.webp",
+      "storage_path": "t03-hidden-hangar-pussycat-mammatus.pdf",
+      "added": "2026-11-29",
+      "sort": 33
+    },
+    {
+      "slug": "t02-early-helicopter-maverick",
+      "title": "FREE HELICOPTER BUCKINGHAM MAVERICK",
+      "pages": 7,
+      "cover": "assets/guides/t02-early-helicopter-maverick-cover.webp",
+      "preview": "assets/guides/t02-early-helicopter-maverick-inside.webp",
+      "storage_path": "t02-early-helicopter-maverick.pdf",
+      "added": "2026-11-29",
+      "sort": 34
+    },
+    {
+      "slug": "t35-casa-guardia-safe-1965",
+      "title": "CASA GUARDIA SAFE 1965",
+      "pages": 8,
+      "cover": "assets/guides/t35-casa-guardia-safe-1965-cover.webp",
+      "preview": "assets/guides/t35-casa-guardia-safe-1965-inside.webp",
+      "storage_path": "t35-casa-guardia-safe-1965.pdf",
+      "added": "2026-11-28",
+      "sort": 35
+    },
+    {
+      "slug": "t32-black-eagle-warehouse",
+      "title": "BLACK EAGLE WAREHOUSE 2 CODES",
+      "pages": 8,
+      "cover": "assets/guides/t32-black-eagle-warehouse-cover.webp",
+      "preview": "assets/guides/t32-black-eagle-warehouse-inside.webp",
+      "storage_path": "t32-black-eagle-warehouse.pdf",
+      "added": "2026-11-28",
+      "sort": 36
+    },
+    {
+      "slug": "t27-hellspawn-comshot-12",
+      "title": "HELLSPAWN COMSHOT 12",
+      "pages": 7,
+      "cover": "assets/guides/t27-hellspawn-comshot-12-cover.webp",
+      "preview": "assets/guides/t27-hellspawn-comshot-12-inside.webp",
+      "storage_path": "t27-hellspawn-comshot-12.pdf",
+      "added": "2026-11-28",
+      "sort": 37
+    },
+    {
+      "slug": "t26-purple-drank-emerus",
+      "title": "FREE PURPLE DRANK EMERUS CH. 1",
+      "pages": 8,
+      "cover": "assets/guides/t26-purple-drank-emerus-cover.webp",
+      "preview": "assets/guides/t26-purple-drank-emerus-inside.webp",
+      "storage_path": "t26-purple-drank-emerus.pdf",
+      "added": "2026-11-28",
+      "sort": 38
+    },
+    {
+      "slug": "t49-avery-pawn-safe-code",
+      "title": "AVERY PAWN ROBBERY SAFE CODE: YOURS",
+      "pages": 7,
+      "cover": "assets/guides/t49-avery-pawn-safe-code-cover.webp",
+      "preview": "assets/guides/t49-avery-pawn-safe-code-inside.webp",
+      "storage_path": "t49-avery-pawn-safe-code.pdf",
+      "added": "2026-11-28",
+      "sort": 39
+    },
+    {
+      "slug": "t47-skunk-ape-part3",
+      "title": "SKUNK APE PART 3/3",
+      "pages": 7,
+      "cover": "assets/guides/t47-skunk-ape-part3-cover.webp",
+      "preview": "assets/guides/t47-skunk-ape-part3-inside.webp",
+      "storage_path": "t47-skunk-ape-part3.pdf",
+      "added": "2026-11-28",
+      "sort": 40
+    },
+    {
+      "slug": "t46-la-cascara-safe-6969",
+      "title": "LA CASCARA MOTEL SAFE CODE 6969",
+      "pages": 8,
+      "cover": "assets/guides/t46-la-cascara-safe-6969-cover.webp",
+      "preview": "assets/guides/t46-la-cascara-safe-6969-inside.webp",
+      "storage_path": "t46-la-cascara-safe-6969.pdf",
+      "added": "2026-11-28",
+      "sort": 41
+    },
+    {
+      "slug": "t45-free-urus-charred-toros",
+      "title": "FREE LAMBO URUS CHARRED TOROS",
+      "pages": 7,
+      "cover": "assets/guides/t45-free-urus-charred-toros-cover.webp",
+      "preview": "assets/guides/t45-free-urus-charred-toros-inside.webp",
+      "storage_path": "t45-free-urus-charred-toros.pdf",
+      "added": "2026-11-28",
+      "sort": 42
+    },
+    {
+      "slug": "t44-skunk-ape-part2",
+      "title": "SKUNK APE PART 2/3",
+      "pages": 7,
+      "cover": "assets/guides/t44-skunk-ape-part2-cover.webp",
+      "preview": "assets/guides/t44-skunk-ape-part2-inside.webp",
+      "storage_path": "t44-skunk-ape-part2.pdf",
+      "added": "2026-11-28",
+      "sort": 43
+    },
+    {
+      "slug": "t41-brooks-boatworks-safe-6823",
+      "title": "BROOKS BOATWORKS SAFE CODE 6823",
+      "pages": 8,
+      "cover": "assets/guides/t41-brooks-boatworks-safe-6823-cover.webp",
+      "preview": "assets/guides/t41-brooks-boatworks-safe-6823-inside.webp",
+      "storage_path": "t41-brooks-boatworks-safe-6823.pdf",
+      "added": "2026-11-28",
+      "sort": 44
+    },
+    {
+      "slug": "t53-druthers-state-bank",
+      "title": "DRUTHERS STATE BANK UP TO $45K",
+      "pages": 7,
+      "cover": "assets/guides/t53-druthers-state-bank-cover.webp",
+      "preview": "assets/guides/t53-druthers-state-bank-inside.webp",
+      "storage_path": "t53-druthers-state-bank.pdf",
+      "added": "2026-11-28",
+      "sort": 45
+    },
+    {
+      "slug": "t52-leonida-carrier-safe-9256",
+      "title": "WAREHOUSE SAFE CODE 9256",
+      "pages": 9,
+      "cover": "assets/guides/t52-leonida-carrier-safe-9256-cover.webp",
+      "preview": "assets/guides/t52-leonida-carrier-safe-9256-inside.webp",
+      "storage_path": "t52-leonida-carrier-safe-9256.pdf",
+      "added": "2026-11-28",
+      "sort": 46
+    },
+    {
+      "slug": "t51-lucia-prologue-gun",
+      "title": "LUCIA'S PROLOGUE GUN FREE + UNIQUE",
+      "pages": 7,
+      "cover": "assets/guides/t51-lucia-prologue-gun-cover.webp",
+      "preview": "assets/guides/t51-lucia-prologue-gun-inside.webp",
+      "storage_path": "t51-lucia-prologue-gun.pdf",
+      "added": "2026-11-28",
+      "sort": 47
+    },
+    {
+      "slug": "t50-kingpin-bowling-safe-0300",
+      "title": "KINGPIN BOWLING SAFE CODE 0300",
+      "pages": 8,
+      "cover": "assets/guides/t50-kingpin-bowling-safe-0300-cover.webp",
+      "preview": "assets/guides/t50-kingpin-bowling-safe-0300-inside.webp",
+      "storage_path": "t50-kingpin-bowling-safe-0300.pdf",
+      "added": "2026-11-28",
+      "sort": 48
+    },
+    {
+      "slug": "t43-skunk-ape-part1",
+      "title": "SKUNK APE PART 1/3",
+      "pages": 7,
+      "cover": "assets/guides/t43-skunk-ape-part1-cover.webp",
+      "preview": "assets/guides/t43-skunk-ape-part1-inside.webp",
+      "storage_path": "t43-skunk-ape-part1.pdf",
+      "added": "2026-11-28",
+      "sort": 49
+    },
+    {
+      "slug": "t42-free-thrax-hq-8554013",
+      "title": "FREE THRAX HQ CODE 8554013",
+      "pages": 8,
+      "cover": "assets/guides/t42-free-thrax-hq-8554013-cover.webp",
+      "preview": "assets/guides/t42-free-thrax-hq-8554013-inside.webp",
+      "storage_path": "t42-free-thrax-hq-8554013.pdf",
+      "added": "2026-11-28",
+      "sort": 50
+    }
+  ]
+}

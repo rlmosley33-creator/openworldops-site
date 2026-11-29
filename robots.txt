@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /backend/
+Disallow: /tools/
+Disallow: /assets/dev/
+
+Sitemap: https://openworldops.com/sitemap.xml

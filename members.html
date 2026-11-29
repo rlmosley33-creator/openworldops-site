@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Members · GTA 6 Field Guides (PDF) · Open World Ops</title>
+<meta name="description" content="In-depth GTA 6 field guide PDFs: exact map pins, step-by-step walkthroughs, codes and the full cheat sheet. Free accounts get one guide emailed every week; members download any guide for $4.99/mo.">
+<link rel="canonical" href="https://openworldops.com/members.html">
+<meta name="theme-color" content="#050302">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Open World Ops">
+<meta property="og:url" content="https://openworldops.com/members.html">
+<meta property="og:title" content="Members · GTA 6 Field Guides (PDF) · Open World Ops">
+<meta property="og:description" content="In-depth GTA 6 field guide PDFs: exact map pins, step-by-step walkthroughs, codes and the full cheat sheet. Free accounts get one guide emailed every week; members download any guide for $4.99/mo.">
+<meta property="og:image" content="https://openworldops.com/assets/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="preload" href="/assets/fonts/orbitron-var-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/rajdhani-500.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/rajdhani-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/assets/members.css">
+</head>
+<body class="ready members-page">
+<div class="scanlines" aria-hidden="true"></div>
+
+<header class="hud-bar">
+  <a href="/" class="brand" aria-label="Open World Ops home">
+    <img src="/assets/drone-icon-96.webp" alt="" class="blend" width="40" height="40">
+    <span>OPEN WORLD <b>OPS</b></span>
+  </a>
+  <nav class="nav" id="site-nav" aria-label="Main">
+    <a href="/cheatsheets.html">Cheat Sheets</a>
+    <a href="/members.html" aria-current="page">Field Guides</a>
+    <a href="/#contracts">Contracts</a>
+    <a href="/#links">Links</a>
+    <a href="/#join" class="nav__cta">Get free cheat sheets</a>
+  </nav>
+  <div class="acct" id="acct"><!-- filled by members.js --></div>
+  <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu"><span></span><span></span><span></span></button>
+</header>
+
+<main>
+<section class="section mhero">
+  <p class="kicker">// MEMBERS · FIELD GUIDES</p>
+  <h1>GTA 6 <span class="grad">Field Guides</span></h1>
+  <p class="lede">Every clip, the deep version, as a PDF: exact map pins, every step with screenshots, codes, loot, risks and the full cheat sheet. A free account gets <b>one guide emailed to you every week</b>. Members download <b>any guide, any time</b>, for $4.99 a month.</p>
+
+  <div class="tiers">
+    <div class="tier panel">
+      <span class="tag">Free account</span>
+      <h2>1 guide <small>emailed weekly</small></h2>
+      <ul><li>One field guide PDF in your inbox every Monday</li><li>Pick it, or get the newest you haven't had</li><li>Full-size cheat sheet downloads</li><li>No card needed · unsubscribe in one click</li></ul>
+      <button class="btn btn--ghost btn--wide" type="button" data-action="signup">Sign up free</button>
+    </div>
+    <div class="tier tier--hot panel">
+      <span class="tag tag--ok">Members</span>
+      <h2>$4.99 <small>/ month</small></h2>
+      <ul><li>Download any field guide, as many as you like</li><li>New guides as each topic drops</li><li>Everything in Free, too</li><li>Tax included · cancel anytime</li></ul>
+      <button class="btn btn--wide" type="button" data-action="unlimited">Become a member</button>
+    </div>
+  </div>
+
+  <div class="status panel" id="status" hidden></div>
+  <p class="notice" id="notice" role="status" aria-live="polite" hidden></p>
+</section>
+
+<section class="section" id="guides">
+  <header class="section__head">
+    <p class="kicker">// LIBRARY</p>
+    <h2>All field guides</h2>
+    <p class="sub" id="guide-count">Loading…</p>
+  </header>
+  <div class="guides" id="guide-grid"></div>
+</section>
+<!-- Dev only (localhost ?mock=1): simulate the Monday email job -->
+<div class="mocktools panel" id="mock-tools" hidden>
+  <b>Local mock</b> · <button class="btn btn--sm btn--ghost" type="button" data-action="mock-weekly">Simulate Monday 8 AM email job</button> <button class="btn btn--sm btn--ghost" type="button" data-action="mock-drop">Simulate “new PDF dropped” email</button>
+</div>
+</main>
+
+<footer class="footer">
+  <div class="footer__brand"><img src="/assets/drone-icon-96.webp" alt="" class="blend" width="48" height="48" loading="lazy" decoding="async"><span>OPEN WORLD <b>OPS</b></span></div>
+  <p><strong>Not affiliated with Rockstar Games.</strong> Open World Ops is an independent fan channel. Grand Theft Auto and GTA are trademarks of their respective owners.</p>
+  <p class="credits">Cheat sheets carry their own CC BY attribution line. Edited &amp; narrated by Open World Ops.</p>
+  <nav class="footer__links" aria-label="Footer">
+    <a href="/terms.html">Terms</a><a href="/privacy.html">Privacy</a><a href="/cheatsheets.html">Cheat Sheets</a><a href="/members.html">Field Guides</a><a href="/#links">Links</a><a href="/#contracts">Contact</a>
+  </nav>
+  <p class="fine">© 2026 Open World Ops</p>
+</footer>
+
+<!-- Preview -->
+<dialog class="mdialog mdialog--wide" id="peek">
+  <button class="mdialog__x" type="button" data-close aria-label="Close">✕</button>
+  <h3 id="peek-title"></h3>
+  <div class="peek__pages"><img id="peek-cover" alt=""><img id="peek-inside" alt=""></div>
+  <div class="mdialog__row"><button class="btn" type="button" id="peek-dl">Download PDF</button></div>
+  <p class="fine" id="peek-members" hidden><a href="#" data-action="unlimited">Members can download any guide now · $4.99/mo</a></p>
+</dialog>
+
+<!-- Sign up -->
+<dialog class="mdialog" id="dlg-signup">
+  <button class="mdialog__x" type="button" data-close aria-label="Close">✕</button>
+  <h3>Create your free account</h3>
+  <p class="sub" id="signup-why">Free: full-size cheat sheets + one field guide emailed every week.</p>
+  <form id="form-signup" novalidate>
+    <div class="two"><label>First name<input name="first_name" autocomplete="given-name" required maxlength="60"></label>
+    <label>Last name<input name="last_name" autocomplete="family-name" required maxlength="60"></label></div>
+    <label>Email<input name="email" type="email" autocomplete="email" inputmode="email" required></label>
+    <label>Password<input name="password" type="password" autocomplete="new-password" minlength="8" required placeholder="At least 8 characters"></label>
+    <label class="check"><input type="checkbox" name="terms" required> I agree to the <a href="/terms.html" target="_blank">Terms</a></label>
+    <label class="check"><input type="checkbox" name="newsletter" checked> Email me my free weekly guide + new PDF and cheat sheet alerts</label>
+    <button class="btn btn--wide" type="submit">Create account</button>
+    <p class="form-msg" role="status" aria-live="polite"></p>
+  </form>
+  <p class="fine">Unsubscribe from the weekly email any time. Already have an account? <a href="#" data-action="login">Log in</a></p>
+</dialog>
+
+<!-- Log in -->
+<dialog class="mdialog" id="dlg-login">
+  <button class="mdialog__x" type="button" data-close aria-label="Close">✕</button>
+  <h3>Log in</h3>
+  <form id="form-login" novalidate>
+    <label>Email<input name="email" type="email" autocomplete="email" inputmode="email" required></label>
+    <label>Password<input name="password" type="password" autocomplete="current-password" required></label>
+    <button class="btn btn--wide" type="submit">Log in</button>
+    <p class="form-msg" role="status" aria-live="polite"></p>
+  </form>
+  <p class="fine"><a href="#" id="forgot">Forgot password?</a> · New here? <a href="#" data-action="signup">Sign up free</a></p>
+</dialog>
+
+<!-- Members only -->
+<dialog class="mdialog" id="dlg-members">
+  <button class="mdialog__x" type="button" data-close aria-label="Close">✕</button>
+  <h3>Downloads are for members</h3>
+  <p>Field guide PDFs on the site are for members. Free accounts get <b>one guide emailed every week</b>.</p>
+  <div class="mdialog__row"><button class="btn" type="button" data-action="unlimited">Become a member · $4.99/mo</button></div>
+  <div class="mdialog__row"><button class="btn btn--ghost" type="button" id="members-pick" data-action="pick-instead">Email me this one instead</button></div>
+</dialog>
+
+<script src="/assets/member-config.js"></script>
+<script src="/assets/vendor/supabase.js"></script>
+<script src="/assets/nav.js" defer></script>
+<script src="/assets/owo-auth.js" defer></script>
+<script src="/assets/members.js" defer></script>
+</body>
+</html>

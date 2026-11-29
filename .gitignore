@@ -5,3 +5,16 @@ Thumbs.db
 .vscode/
 .env
 .env.*
+node_modules/
+node_modules
+backend/stripe_ids.*.json
+*.secret
+.env*
+__pycache__/
+
+# Full-size cheat sheets live OUTSIDE the public repo (private Supabase bucket). .private is a local-preview symlink only.
+.private
+.private/
+
+# Supabase CLI local cache / link metadata (do not commit)
+backend/supabase/.temp/
