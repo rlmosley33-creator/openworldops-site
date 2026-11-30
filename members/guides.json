@@ -2,6 +2,16 @@
   "updated": "2026-11-29",
   "guides": [
     {
+      "slug": "t58-free-tank-trail-part2",
+      "title": "FREE TANK TRAIL PART 2/2 \u00b7 IAA HATCH + TANK",
+      "pages": 9,
+      "cover": "assets/guides/t58-free-tank-trail-part2-cover.webp",
+      "preview": "assets/guides/t58-free-tank-trail-part2-inside.webp",
+      "storage_path": "t58-free-tank-trail-part2.pdf",
+      "added": "2026-11-29",
+      "sort": -5
+    },
+    {
       "slug": "t57-free-tank-trail-part1",
       "title": "FREE TANK TRAIL PART 1/2 \u00b7 BUNKER + SAFE",
       "pages": 9,
