@@ -1,6 +1,16 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "guides": [
+    {
+      "slug": "t59-lombank-downtown-safe-part1",
+      "title": "LOMBANK DOWNTOWN PART 1/2 \u00b7 THE SAFE",
+      "pages": 7,
+      "cover": "assets/guides/t59-lombank-downtown-safe-part1-cover.webp",
+      "preview": "assets/guides/t59-lombank-downtown-safe-part1-inside.webp",
+      "storage_path": "t59-lombank-downtown-safe-part1.pdf",
+      "added": "2026-11-30",
+      "sort": -6
+    },
     {
       "slug": "t58-free-tank-trail-part2",
       "title": "FREE TANK TRAIL PART 2/2 \u00b7 IAA HATCH + TANK",
