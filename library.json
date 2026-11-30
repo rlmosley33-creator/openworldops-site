@@ -1,6 +1,22 @@
 {
- "count": 41,
+ "count": 42,
  "sheets": [
+  {
+   "id": "t57",
+   "num": 57,
+   "slug": "t57-free-tank-trail-part-1",
+   "title": "Free Tank Trail · Part 1: Bunker + Safe",
+   "label": "Free Tank Trail · Part 1: Bunker + Safe",
+   "where": "Sharktooth Island · N of Waning Sands",
+   "category": "quests",
+   "series": {
+    "name": "Free Tank Trail",
+    "part": 1,
+    "of": 2
+   },
+   "sha": "4fe439e9efe2",
+   "added": "2026-11-29"
+  },
   {
    "id": "t56",
    "num": 56,
