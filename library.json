@@ -1,6 +1,22 @@
 {
- "count": 43,
+ "count": 44,
  "sheets": [
+  {
+   "id": "t59",
+   "num": 59,
+   "slug": "t59-lombank-downtown-safe-part-1",
+   "title": "Lombank Downtown · Part 1: The Safe",
+   "label": "Lombank Safe",
+   "where": "Lombank Downtown · Downtown Vice City",
+   "category": "safes",
+   "series": {
+    "name": "Lombank Downtown",
+    "part": 1,
+    "of": 2
+   },
+   "sha": "ce517abc4189",
+   "added": "2026-11-30"
+  },
   {
    "id": "t58",
    "num": 58,
