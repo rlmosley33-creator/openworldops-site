@@ -1,6 +1,22 @@
 {
- "count": 42,
+ "count": 43,
  "sheets": [
+  {
+   "id": "t58",
+   "num": 58,
+   "slug": "t58-free-tank-trail-part-2",
+   "title": "Free Tank Trail · Part 2: Hatch + Ridgway",
+   "label": "Free Tank Trail · Part 2: Hatch + Ridgway",
+   "where": "IAA black site · W of Big Pine, Grassrivers",
+   "category": "quests",
+   "series": {
+    "name": "Free Tank Trail",
+    "part": 2,
+    "of": 2
+   },
+   "sha": "016d9363217e",
+   "added": "2026-11-29"
+  },
   {
    "id": "t57",
    "num": 57,
