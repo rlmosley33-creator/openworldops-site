@@ -2,6 +2,16 @@
   "updated": "2026-11-30",
   "guides": [
     {
+      "slug": "t60-lombank-downtown-vault-part2",
+      "title": "LOMBANK DOWNTOWN PART 2/2 \u00b7 THE VAULT",
+      "pages": 7,
+      "cover": "assets/guides/t60-lombank-downtown-vault-part2-cover.webp",
+      "preview": "assets/guides/t60-lombank-downtown-vault-part2-inside.webp",
+      "storage_path": "t60-lombank-downtown-vault-part2.pdf",
+      "added": "2026-11-30",
+      "sort": -7
+    },
+    {
       "slug": "t59-lombank-downtown-safe-part1",
       "title": "LOMBANK DOWNTOWN PART 1/2 \u00b7 THE SAFE",
       "pages": 7,
