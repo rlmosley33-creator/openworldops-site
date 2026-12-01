@@ -20,8 +20,18 @@
     if (!msg) { n.hidden = true; return; }
     n.className = "notice " + kind; n.textContent = msg; n.hidden = false;
   };
-  A.open = (id) => { const d = $(id); if (d && !d.open) d.showModal(); };
-  A.closeAll = () => $$("dialog[open]").forEach((d) => d.close());
+  A.syncLock = () => {
+    const on = $$("dialog[open]").length > 0;
+    document.documentElement.classList.toggle("owo-modal-open", on);
+    document.body.classList.toggle("owo-modal-open", on);
+  };
+  A.open = (id) => {
+    const d = $(id);
+    if (!d || d.open) return;
+    d.showModal();
+    A.syncLock();
+  };
+  A.closeAll = () => { $$("dialog[open]").forEach((d) => d.close()); A.syncLock(); };
   A.on = (fn) => A.listeners.push(fn);
   A.signedIn = () => !!(A.session && A.status?.ok);
 
@@ -101,6 +111,11 @@
   };
 
   A.init = async () => {
+    if (A._init) return A._init;
+    A._init = A._doInit();
+    return A._init;
+  };
+  A._doInit = async () => {
     if (isLocal && params.get("mock") === "1") {
       await new Promise((ok) => { const s = document.createElement("script"); s.src = "/assets/dev/members-mock.js"; s.onload = ok; document.head.append(s); });
       A.sb = window.OWO_MOCK_CLIENT; C.enabled = true; C.unlimitedCheckout = true; A.mock = true;
@@ -155,5 +170,9 @@
       msg.textContent = "If that email has an account, a reset link is on its way."; msg.className = "form-msg ok";
     });
     $$("dialog.mdialog").forEach((d) => d.addEventListener("click", (e) => { if (e.target === d) d.close(); }));
-  }
+    $$("dialog").forEach((d) => d.addEventListener("close", () => A.syncLock()));
+  };
+
+  // Start on every page that loads this file so homepage vote/download can open the same modal.
+  A.init();
 })();

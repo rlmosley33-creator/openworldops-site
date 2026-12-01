@@ -30,11 +30,15 @@
 .guide__body .mono{margin:0}
 .guide__row{display:flex;gap:8px;margin-top:auto;flex-wrap:wrap}
 .guide__got{align-self:flex-start}
-.mdialog{background:#0c0604;color:var(--text);border:1px solid var(--line);border-radius:16px;padding:22px;width:min(460px,92vw);position:relative}
+.mdialog{background:#0c0604;color:var(--text);border:1px solid var(--line);border-radius:16px;padding:22px;width:min(460px,92vw);
+  position:fixed;top:50%;left:50%;transform:translate(-50%,-50%);margin:0;
+  max-height:min(90vh,calc(100dvh - 24px));overflow:auto;overscroll-behavior:contain}
 .mdialog::backdrop{background:rgba(0,0,0,.75)}
 .mdialog--wide{width:min(980px,96vw)}
 .mdialog h3{font-size:1.2rem;padding-right:28px}
 .mdialog__x{position:absolute;top:6px;right:6px;width:44px;height:44px;background:none;border:0;color:var(--muted);font-size:1.2rem;cursor:pointer}
+html.owo-modal-open,body.owo-modal-open{overflow:hidden}
+.notice--toast:not([hidden]){position:fixed;left:50%;bottom:20px;transform:translateX(-50%);z-index:90;width:min(820px,calc(100vw - 32px));margin:0;box-shadow:0 12px 40px rgba(0,0,0,.45)}
 .mdialog__row{display:flex;gap:10px;justify-content:center;margin-top:14px}
 .mdialog form{display:grid;gap:10px}
 .mdialog label{display:grid;gap:4px;font-weight:700;font-size:.95rem}

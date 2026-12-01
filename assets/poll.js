@@ -72,7 +72,7 @@
         ? `<p class="poll__cta">Your vote is in. You can change it any time while the poll is open.</p>`
         : `<p class="poll__cta">Tap a game to cast your vote. One vote per account.</p>`;
     } else {
-      cta = `<p class="poll__cta">Results are live. <a href="${voteHref()}">Sign in with a free account to vote</a> — one vote per account. Paid members can vote too.</p>`;
+      cta = `<p class="poll__cta">Results are live. <a href="${voteHref()}" data-action="signup">Sign in with a free account to vote</a> — one vote per account. Paid members can vote too.</p>`;
     }
     const status = `<p class="poll__meta">${total} vote${total === 1 ? "" : "s"} so far · GTA 6 stays the current mission</p>`;
     const live = msg ? `<p class="poll__msg ${esc(msgKind)}" role="status" aria-live="polite">${esc(msg)}</p>` : `<p class="poll__msg" role="status" aria-live="polite"></p>`;
@@ -154,6 +154,8 @@
     if (!el) return;
     // members.js mounts this after OWOAuth.init() so the same client/session is reused.
     if (document.body.classList.contains("members-page")) return;
-    mount(el);
+    const start = () => mount(el);
+    if (window.OWOAuth?.init) window.OWOAuth.init().then(start, start);
+    else start();
   });
 })();

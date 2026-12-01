@@ -28,6 +28,7 @@
 <link rel="preload" href="/assets/fonts/rajdhani-500.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" as="image" href="/assets/logo-34-480.webp" imagesrcset="/assets/logo-34-320.webp 320w, /assets/logo-34-480.webp 480w, /assets/logo-34-768.webp 768w" imagesizes="(min-width:960px) 560px, 210px" fetchpriority="high">
 <link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/assets/members.css">
 </head>
 <body data-sheets="home">
 
@@ -231,6 +232,40 @@
 </footer>
 <!--/FOOTER-->
 
+<!-- Account notices stay on screen wherever the visitor is looking -->
+<p class="notice notice--toast" id="notice" role="status" aria-live="polite" hidden></p>
+
+<!-- Sign up -->
+<dialog class="mdialog" id="dlg-signup">
+  <button class="mdialog__x" type="button" data-close aria-label="Close">✕</button>
+  <h3>Create your free account</h3>
+  <p class="sub" id="signup-why">Free: full-size cheat sheets + one field guide emailed every week.</p>
+  <form id="form-signup" novalidate>
+    <div class="two"><label>First name<input name="first_name" autocomplete="given-name" required maxlength="60"></label>
+    <label>Last name<input name="last_name" autocomplete="family-name" required maxlength="60"></label></div>
+    <label>Email<input name="email" type="email" autocomplete="email" inputmode="email" required></label>
+    <label>Password<input name="password" type="password" autocomplete="new-password" minlength="8" required placeholder="At least 8 characters"></label>
+    <label class="check"><input type="checkbox" name="terms" required> I agree to the <a href="/terms.html" target="_blank">Terms</a></label>
+    <label class="check"><input type="checkbox" name="newsletter" checked> Email me my free weekly guide + new PDF and cheat sheet alerts</label>
+    <button class="btn btn--wide" type="submit">Create account</button>
+    <p class="form-msg" role="status" aria-live="polite"></p>
+  </form>
+  <p class="fine">Unsubscribe from the weekly email any time. Already have an account? <a href="#" data-action="login">Log in</a></p>
+</dialog>
+
+<!-- Log in -->
+<dialog class="mdialog" id="dlg-login">
+  <button class="mdialog__x" type="button" data-close aria-label="Close">✕</button>
+  <h3>Log in</h3>
+  <form id="form-login" novalidate>
+    <label>Email<input name="email" type="email" autocomplete="email" inputmode="email" required></label>
+    <label>Password<input name="password" type="password" autocomplete="current-password" required></label>
+    <button class="btn btn--wide" type="submit">Log in</button>
+    <p class="form-msg" role="status" aria-live="polite"></p>
+  </form>
+  <p class="fine"><a href="#" id="forgot">Forgot password?</a> · New here? <a href="#" data-action="signup">Sign up free</a></p>
+</dialog>
+
 <!-- Lightbox: public 540px preview. Full size = free account, served from private storage. -->
 <dialog class="lightbox" id="lightbox" aria-label="Cheat sheet viewer">
   <button class="lightbox__close" type="button" aria-label="Close">✕</button>
@@ -245,6 +280,7 @@
 <script src="/assets/member-config.js"></script>
 <script src="/assets/vendor/supabase.js" defer></script>
 <script src="/assets/nav.js" defer></script>
+<script src="/assets/owo-auth.js" defer></script>
 <script src="/assets/sheets.js" defer></script>
 <script src="/app.js" defer></script>
 <script src="/assets/poll.js" defer></script>

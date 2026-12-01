@@ -48,7 +48,9 @@
     if (i >= 0) show(i);
   }
   async function downloadFull() {
-    const a = A(), slug = $("#lightbox-dl").dataset.slug, s = SHEETS.find((x) => x.slug === slug);
+    const slug = $("#lightbox-dl").dataset.slug, s = SHEETS.find((x) => x.slug === slug);
+    const a = A();
+    if (a?.init) await a.init();
     if (!a) { location.href = `/cheatsheets.html?save=${encodeURIComponent(slug)}`; return; }
     if (!a.configured()) return;
     const go = async () => {

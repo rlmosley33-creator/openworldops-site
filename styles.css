@@ -257,7 +257,9 @@ a.mission:hover{border-color:var(--orange);opacity:1;box-shadow:0 0 24px rgba(25
 .footer__links a{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;margin:0;color:var(--amber);font-weight:700}
 
 /* Lightbox */
-.lightbox{border:1px solid var(--pink);background:#0b0509;padding:12px;border-radius:14px;max-width:min(94vw,520px);color:var(--text)}
+.lightbox{border:1px solid var(--pink);background:#0b0509;padding:12px;border-radius:14px;max-width:min(94vw,520px);color:var(--text);
+  position:fixed;top:50%;left:50%;transform:translate(-50%,-50%);margin:0;
+  max-height:min(90vh,calc(100dvh - 24px));overflow:auto;overscroll-behavior:contain}
 .lightbox::backdrop{background:rgba(0,0,0,.85)}
 .lightbox img{max-height:72vh;width:auto;height:auto;max-width:100%;margin:0 auto;border-radius:8px;display:block}
 .lightbox__stage{display:flex;align-items:center;justify-content:center;gap:6px}
