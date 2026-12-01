@@ -1,6 +1,22 @@
 {
- "count": 47,
+ "count": 48,
  "sheets": [
+  {
+   "id": "t63",
+   "num": 63,
+   "slug": "t63-jewelry-store-heist-part-2",
+   "title": "Pawn & Jewelry Hits · Part 2: Jewelry Store Heist",
+   "label": "Blanc & Giroux Heist",
+   "where": "Blanc & Giroux · Decor District",
+   "category": "safes",
+   "series": {
+    "name": "Pawn & Jewelry Hits",
+    "part": 2,
+    "of": 2
+   },
+   "sha": "596794cbcd88",
+   "added": "2026-12-01"
+  },
   {
    "id": "t62",
    "num": 62,
