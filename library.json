@@ -1,6 +1,18 @@
 {
- "count": 45,
+ "count": 46,
  "sheets": [
+  {
+   "id": "t61",
+   "num": 61,
+   "slug": "t61-atm-theft",
+   "title": "ATM Theft · Free Winch Truck",
+   "label": "ATM Theft · Free Winch Truck",
+   "where": "Yasmani's shop · Little Cuba",
+   "category": "money",
+   "series": null,
+   "sha": "7612ead291d5",
+   "added": "2026-11-30"
+  },
   {
    "id": "t60",
    "num": 60,
