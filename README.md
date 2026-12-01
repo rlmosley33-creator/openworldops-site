@@ -22,6 +22,9 @@ Static HTML/CSS/JS. Preview: `cd /workspace/owo-site && python3 -m http.server 8
 | Free account | full-size download | **one guide emailed every Monday** (their pick, else newest they haven't had) |
 | Member ($4.99/mo) | full-size download | unlimited downloads on the site |
 
+## Next-game poll
+Members (free or paid accounts) vote on which game is featured next on the channel. GTA 6 stays the current mission. Results are public on the home page (`/#next-game`) and the members page (`/members.html#next-game`); one vote per confirmed account, changeable while the poll is open. Schema + RPCs: `backend/supabase/migrations/003_next_game_poll.sql` (`get_next_game_poll`, `cast_next_game_vote`). There is no vote-count threshold.
+
 ## Add a new cheat sheet (one command per clip)
     python3 tools/add_cheatsheet.py /path/to/tips54_name_cheatsheet.png \
         --slug t54-short-name --title "Name · Safe 1234" --where "Place · Area" --category safes

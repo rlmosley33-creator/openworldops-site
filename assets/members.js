@@ -173,6 +173,7 @@
 
   async function main() {
     await A.init();
+    if (window.OWOPoll && $("#next-game-poll")) window.OWOPoll.mount($("#next-game-poll"));
     await loadGuides();
     A.on(renderStatus);
     renderStatus();

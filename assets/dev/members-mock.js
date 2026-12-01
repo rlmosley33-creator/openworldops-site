@@ -40,10 +40,32 @@
       async resend() { return {}; }, async resetPasswordForEmail() { return {}; }, async updateUser() { return {}; },
     },
     async rpc(name, args = {}) {
-      const d = load(); const u = me(d); if (!u) return { error: { message: "auth" } };
+      const d = load(); const u = me(d);
+      const pollOptions = [
+        { id: "rdr2", label: "Red Dead Redemption 2", subtitle: "New Hanover · The Heartlands", sort_order: 1 },
+        { id: "gtav", label: "Grand Theft Auto V", subtitle: "Los Santos · San Andreas", sort_order: 2 },
+        { id: "cyberpunk", label: "Cyberpunk 2077", subtitle: "Night City", sort_order: 3 },
+        { id: "spiderman2", label: "Marvel's Spider-Man 2", subtitle: "New York", sort_order: 4 },
+        { id: "ghostsushima", label: "Ghost of Tsushima", subtitle: "Izuhara · Tsushima", sort_order: 5 },
+        { id: "totk", label: "Zelda: Tears of the Kingdom", subtitle: "Hyrule · The Depths", sort_order: 6 },
+      ];
+      const pollSnapshot = () => {
+        d.pollVotes = d.pollVotes || {};
+        const counts = {};
+        Object.values(d.pollVotes).forEach((id) => { counts[id] = (counts[id] || 0) + 1; });
+        return { ok: true, id: "next-featured-game", question: "Which game should Open World Ops feature next?",
+          status: "open", total_votes: Object.keys(d.pollVotes).length, my_vote: u ? (d.pollVotes[u.id] || null) : null,
+          options: pollOptions.map((o) => ({ ...o, votes: counts[o.id] || 0 })) };
+      };
+      if (name === "get_next_game_poll") return { data: pollSnapshot() };
+      if (!u) return { error: { message: "auth" } };
       if (name === "get_download_status") return { data: status(d, u) };
       if (name === "set_weekly_pick") { u.pick = args.p_slug || null; save(d); return { data: { ok: true, weekly_pick: u.pick } }; }
       if (name === "set_newsletter_opt_in") { u.optIn = !!args.p_opt_in; save(d); return { data: null }; }
+      if (name === "cast_next_game_vote") {
+        if (!pollOptions.some((o) => o.id === args.p_option_id)) return { data: { ok: false, code: "bad_option", message: "That isn't a valid choice." } };
+        d.pollVotes = d.pollVotes || {}; d.pollVotes[u.id] = args.p_option_id; save(d); return { data: pollSnapshot() };
+      }
       return { error: { message: "unknown rpc " + name } };
     },
     // Simulates the Monday 08:00 PT edge function for the signed-in free member (what plan_weekly_sends + send-weekly-pdf do).

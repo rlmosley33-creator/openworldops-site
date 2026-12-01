@@ -99,20 +99,32 @@
       <div><b>GTA VI</b><small>Leonida · Vice City</small></div>
       <span class="tag tag--ok">Active</span>
     </div>
-    <div class="mission mission--locked">
+    <a class="mission" href="#next-game">
       <span class="mission__no">02</span>
-      <div><b>Next open world</b><small>As the crew grows</small></div>
-      <span class="tag">🔒 Locked</span>
-    </div>
+      <div><b>Next open world</b><small>Members are voting now</small></div>
+      <span class="tag tag--ok">Vote</span>
+    </a>
     <div class="mission mission--locked">
       <span class="mission__no">03</span>
-      <div><b>Classified</b><small>Vote in the comments</small></div>
+      <div><b>Classified</b><small>After the next mission locks in</small></div>
       <span class="tag">🔒 Locked</span>
     </div>
   </div>
 </section>
 
-<!-- 2. CHEAT SHEET LIBRARY (map with pins on larger screens, card list everywhere) -->
+<!-- 2. NEXT GAME POLL (members vote; results are public) -->
+<section class="section" id="next-game">
+  <header class="section__head">
+    <p class="kicker">// MISSION SELECT</p>
+    <h2>Vote on the <span class="grad">next game</span></h2>
+    <p class="sub">GTA 6 is the current mission. Site members pick what we feature next on the channel — one vote per account, results live below. You can change your vote while the poll is open.</p>
+  </header>
+  <div class="poll panel" id="next-game-poll">
+    <p class="poll__meta">Loading the poll…</p>
+  </div>
+</section>
+
+<!-- 3. CHEAT SHEET LIBRARY (map with pins on larger screens, card list everywhere) -->
 <section class="section" id="intel">
   <header class="section__head">
     <p class="kicker">// INTEL</p>
@@ -131,7 +143,7 @@
   <p class="sheets__more"><a class="btn" href="/cheatsheets.html" id="sheets-more">See all <!--count-->46<!--/count--> cheat sheets →</a></p>
 </section>
 
-<!-- 3. CONTRACTS (request form) -->
+<!-- 4. CONTRACTS (request form) -->
 <section class="section" id="contracts">
   <header class="section__head">
     <p class="kicker">// CONTRACTS</p>
@@ -175,7 +187,7 @@
   </form>
 </section>
 
-<!-- 4. FIELD GUIDES CTA (Gear Up / affiliate shop hidden until links are live) -->
+<!-- 5. FIELD GUIDES CTA (Gear Up / affiliate shop hidden until links are live) -->
 <section class="section" id="guides-cta">
   <div class="member panel">
     <img src="/assets/drone-side-520.webp" alt="" class="blend member__art" width="520" height="520" loading="lazy" decoding="async">
@@ -188,7 +200,7 @@
   </div>
 </section>
 
-<!-- 5. LINKS (Linktree replacement) -->
+<!-- 6. LINKS (Linktree replacement) -->
 <section class="section section--links" id="links">
   <header class="section__head">
     <img src="/assets/logo-front-480.webp" alt="Open World Ops" class="blend links__logo" width="480" height="480" loading="lazy" decoding="async">
@@ -213,7 +225,7 @@
   <p><strong>Not affiliated with Rockstar Games.</strong> Open World Ops is an independent fan channel. Grand Theft Auto and GTA are trademarks of their respective owners.</p>
   <p class="credits">Cheat sheets carry their own CC BY attribution line. Edited &amp; narrated by Open World Ops.</p>
   <nav class="footer__links" aria-label="Footer">
-    <a href="/terms.html">Terms</a><a href="/privacy.html">Privacy</a><a href="/cheatsheets.html">Cheat Sheets</a><a href="/members.html">Field Guides</a><a href="/#links">Links</a><a href="/#contracts">Contact</a>
+    <a href="/terms.html">Terms</a><a href="/privacy.html">Privacy</a><a href="/cheatsheets.html">Cheat Sheets</a><a href="/members.html">Field Guides</a><a href="/#next-game">Next game</a><a href="/#links">Links</a><a href="/#contracts">Contact</a>
   </nav>
   <p class="fine">© 2026 Open World Ops</p>
 </footer>
@@ -230,8 +242,11 @@
   <div class="lightbox__bar"><span><span id="lightbox-title"></span><small id="lightbox-where"></small></span><span class="lightbox__acts"><a id="lightbox-guide" class="btn btn--sm btn--ghost" href="/members.html">Field guide</a><button id="lightbox-dl" class="btn btn--sm" type="button">Free download</button></span></div>
 </dialog>
 
+<script src="/assets/member-config.js"></script>
+<script src="/assets/vendor/supabase.js" defer></script>
 <script src="/assets/nav.js" defer></script>
 <script src="/assets/sheets.js" defer></script>
 <script src="/app.js" defer></script>
+<script src="/assets/poll.js" defer></script>
 </body>
 </html>
