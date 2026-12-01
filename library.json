@@ -1,6 +1,22 @@
 {
- "count": 46,
+ "count": 47,
  "sheets": [
+  {
+   "id": "t62",
+   "num": 62,
+   "slug": "t62-pawn-shop-robbery-part-1",
+   "title": "Pawn & Jewelry Hits · Part 1: Pawn Shop Safe Code",
+   "label": "Pawn Shop Safe Code",
+   "where": "Avery Pawn · Port Gellhorn",
+   "category": "safes",
+   "series": {
+    "name": "Pawn & Jewelry Hits",
+    "part": 1,
+    "of": 2
+   },
+   "sha": "a39999aaf29b",
+   "added": "2026-12-01"
+  },
   {
    "id": "t61",
    "num": 61,
