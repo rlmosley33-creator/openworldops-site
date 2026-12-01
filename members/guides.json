@@ -2,6 +2,16 @@
   "updated": "2026-12-01",
   "guides": [
     {
+      "slug": "t63-jewelry-store-part2",
+      "title": "JEWELRY STORE HEIST PART 2/2: BLANC &amp; GIROUX",
+      "pages": 8,
+      "cover": "assets/guides/t63-jewelry-store-part2-cover.webp",
+      "preview": "assets/guides/t63-jewelry-store-part2-inside.webp",
+      "storage_path": "t63-jewelry-store-part2.pdf",
+      "added": "2026-12-01",
+      "sort": -10
+    },
+    {
       "slug": "t62-pawn-robbery-part1",
       "title": "PAWN SHOP ROBBERY PART 1/2: YOUR SAFE CODE",
       "pages": 7,
