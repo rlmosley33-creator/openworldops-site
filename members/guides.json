@@ -2,6 +2,16 @@
   "updated": "2026-11-30",
   "guides": [
     {
+      "slug": "t61-atm-theft",
+      "title": "ATM THEFT FREE WINCH TRUCK \u00b7 CHAPTER 3+",
+      "pages": 7,
+      "cover": "assets/guides/t61-atm-theft-cover.webp",
+      "preview": "assets/guides/t61-atm-theft-inside.webp",
+      "storage_path": "t61-atm-theft.pdf",
+      "added": "2026-11-30",
+      "sort": -8
+    },
+    {
       "slug": "t60-lombank-downtown-vault-part2",
       "title": "LOMBANK DOWNTOWN PART 2/2 \u00b7 THE VAULT",
       "pages": 7,
