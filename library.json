@@ -1,6 +1,18 @@
 {
- "count": 48,
+ "count": 49,
  "sheets": [
+  {
+   "id": "t64",
+   "num": 64,
+   "slug": "t64-gold-blammer",
+   "title": "Steal the Gold Blammer · Yasmani Ch.3",
+   "label": "Steal the Gold Blammer · Yasmani Ch.3",
+   "where": "Rockridge · Vice City",
+   "category": "quests",
+   "series": null,
+   "sha": "a66144b75c64",
+   "added": "2026-12-01"
+  },
   {
    "id": "t63",
    "num": 63,
