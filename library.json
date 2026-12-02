@@ -1,6 +1,18 @@
 {
- "count": 49,
+ "count": 50,
  "sheets": [
+  {
+   "id": "t65",
+   "num": 65,
+   "slug": "t65-free-silenced-sniper",
+   "title": "Free Silenced Sniper · Internal Affairs FF-SR",
+   "label": "Free Silenced Sniper · Internal Affairs FF-SR",
+   "where": "Washington Beach · Crimson Palms roof",
+   "category": "weapons",
+   "series": null,
+   "sha": "32c47ac76714",
+   "added": "2026-12-02"
+  },
   {
    "id": "t64",
    "num": 64,
