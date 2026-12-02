@@ -56,6 +56,11 @@ Both commit public previews/catalog only and push `main` so Render deploys. Do n
 Brand images are resized by tools/build_site_images.py (run after replacing an original in assets/).
 Colors: sunset orange = site UI; pink/teal frame (`.frame`) = guide and cheat-sheet cards.
 
+## Visitor counter (anonymous, no cookies)
+`assets/analytics.js` (on every public page) logs one row per page load through the `log_page_view` RPC into `public.page_views`
+(path, referrer host, mobile/desktop, UTM tags; no ID, IP or cookie; skips Do Not Track, localhost, bots). Schema: `backend/supabase/migrations/004_page_views.sql`.
+Read the numbers: `python3 tools/traffic_report.py [--days 7]` (needs `SUPABASE_ACCESS_TOKEN_OWO` in the environment; read only).
+
 ## Still to do
 - Forms are wired to Formspree: newsletter `https://formspree.io/f/mwlojogv`, contract `https://formspree.io/f/mrpqvqnp`. Errors still offer a TikTok @OpenWorldOps DM fallback.
 - `SHOW_REVIEW_FLAGS` is already false for launch.
