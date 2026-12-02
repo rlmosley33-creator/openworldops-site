@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "guides": [
+    {
+      "slug": "t65-free-silenced-sniper",
+      "title": "FREE SILENCED SNIPER RIFLE",
+      "pages": 8,
+      "cover": "assets/guides/t65-free-silenced-sniper-cover.webp",
+      "preview": "assets/guides/t65-free-silenced-sniper-inside.webp",
+      "storage_path": "t65-free-silenced-sniper.pdf",
+      "added": "2026-12-02",
+      "sort": -12
+    },
     {
       "slug": "t64-gold-blammer",
       "title": "STEAL THE GOLD BLAMMER",
