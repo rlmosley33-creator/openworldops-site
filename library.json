@@ -1,6 +1,22 @@
 {
- "count": 51,
+ "count": 52,
  "sheets": [
+  {
+   "id": "t67",
+   "num": 67,
+   "slug": "t67-free-pink-porsche-p2",
+   "title": "Free Pink Porsche P2 · Garage Code 92665",
+   "label": "Free Pink Porsche P2 · Garage Code 92665",
+   "where": "Auntie's Place · La Perle",
+   "category": "cars",
+   "series": {
+    "name": "Free Pink Porsche",
+    "part": 2,
+    "of": 2
+   },
+   "sha": "03bd68863a11",
+   "added": "2026-12-02"
+  },
   {
    "id": "t66",
    "num": 66,
