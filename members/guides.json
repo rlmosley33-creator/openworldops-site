@@ -2,6 +2,16 @@
   "updated": "2026-12-01",
   "guides": [
     {
+      "slug": "t64-gold-blammer",
+      "title": "STEAL THE GOLD BLAMMER",
+      "pages": 8,
+      "cover": "assets/guides/t64-gold-blammer-cover.webp",
+      "preview": "assets/guides/t64-gold-blammer-inside.webp",
+      "storage_path": "t64-gold-blammer.pdf",
+      "added": "2026-12-01",
+      "sort": -11
+    },
+    {
       "slug": "t63-jewelry-store-part2",
       "title": "JEWELRY STORE HEIST PART 2/2: BLANC &amp; GIROUX",
       "pages": 8,
