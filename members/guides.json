@@ -2,6 +2,16 @@
   "updated": "2026-12-02",
   "guides": [
     {
+      "slug": "t66-free-pink-porsche-part1",
+      "title": "FREE PINK PORSCHE \u00b7 PART 1",
+      "pages": 7,
+      "cover": "assets/guides/t66-free-pink-porsche-part1-cover.webp",
+      "preview": "assets/guides/t66-free-pink-porsche-part1-inside.webp",
+      "storage_path": "t66-free-pink-porsche-part1.pdf",
+      "added": "2026-12-02",
+      "sort": -13
+    },
+    {
       "slug": "t65-free-silenced-sniper",
       "title": "FREE SILENCED SNIPER RIFLE",
       "pages": 8,
