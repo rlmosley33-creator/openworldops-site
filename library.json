@@ -1,6 +1,22 @@
 {
- "count": 56,
+ "count": 57,
  "sheets": [
+  {
+   "id": "t72",
+   "num": 72,
+   "slug": "t72-cartel-heist-p3",
+   "title": "Perfect Cartel Heist · Part 3: The Vault",
+   "label": "Perfect Cartel Heist · Part 3: The Vault",
+   "where": "Sinfrontera National Bank · Tequesta",
+   "category": "money",
+   "series": {
+    "name": "Perfect Cartel Heist",
+    "part": 3,
+    "of": 3
+   },
+   "sha": "467d6c473186",
+   "added": "2026-12-03"
+  },
   {
    "id": "t71",
    "num": 71,
