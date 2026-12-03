@@ -1,6 +1,22 @@
 {
- "count": 53,
+ "count": 54,
  "sheets": [
+  {
+   "id": "t69",
+   "num": 69,
+   "slug": "t69-free-thrax-p2",
+   "title": "Free Thrax P2 · HQ Code 8554013",
+   "label": "Free Thrax P2 · HQ Code 8554013",
+   "where": "No Flusher HQ · Ocean Beach",
+   "category": "cars",
+   "series": {
+    "name": "Free Bugatti Thrax",
+    "part": 2,
+    "of": 2
+   },
+   "sha": "4430492e8111",
+   "added": "2026-12-02"
+  },
   {
    "id": "t68",
    "num": 68,
