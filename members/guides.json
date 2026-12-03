@@ -2,6 +2,16 @@
   "updated": "2026-12-03",
   "guides": [
     {
+      "slug": "t72-cartel-heist-part3-vault",
+      "title": "PERFECT CARTEL HEIST THE VAULT",
+      "pages": 7,
+      "cover": "assets/guides/t72-cartel-heist-part3-vault-cover.webp",
+      "preview": "assets/guides/t72-cartel-heist-part3-vault-inside.webp",
+      "storage_path": "t72-cartel-heist-part3-vault.pdf",
+      "added": "2026-12-03",
+      "sort": -18
+    },
+    {
       "slug": "t71-cartel-heist-part2-bank",
       "title": "PERFECT CARTEL HEIST THE BANK",
       "pages": 7,
