@@ -1,6 +1,22 @@
 {
- "count": 54,
+ "count": 55,
  "sheets": [
+  {
+   "id": "t70",
+   "num": 70,
+   "slug": "t70-cartel-heist-p1",
+   "title": "Perfect Cartel Heist · Part 1: 4 Setups",
+   "label": "Perfect Cartel Heist · Part 1: 4 Setups",
+   "where": "Sinfrontera National Bank · Tequesta",
+   "category": "money",
+   "series": {
+    "name": "Perfect Cartel Heist",
+    "part": 1,
+    "of": 3
+   },
+   "sha": "ab2384741111",
+   "added": "2026-12-03"
+  },
   {
    "id": "t69",
    "num": 69,
