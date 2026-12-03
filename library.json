@@ -1,6 +1,22 @@
 {
- "count": 55,
+ "count": 56,
  "sheets": [
+  {
+   "id": "t71",
+   "num": 71,
+   "slug": "t71-cartel-heist-p2",
+   "title": "Perfect Cartel Heist · Part 2: The Bank",
+   "label": "Perfect Cartel Heist · Part 2: The Bank",
+   "where": "Sinfrontera National Bank · Tequesta",
+   "category": "money",
+   "series": {
+    "name": "Perfect Cartel Heist",
+    "part": 2,
+    "of": 3
+   },
+   "sha": "a7a37ec40caa",
+   "added": "2026-12-03"
+  },
   {
    "id": "t70",
    "num": 70,
