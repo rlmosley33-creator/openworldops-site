@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "guides": [
+    {
+      "slug": "t70-cartel-heist-part1-setups",
+      "title": "PERFECT CARTEL HEIST 4 SETUPS",
+      "pages": 7,
+      "cover": "assets/guides/t70-cartel-heist-part1-setups-cover.webp",
+      "preview": "assets/guides/t70-cartel-heist-part1-setups-inside.webp",
+      "storage_path": "t70-cartel-heist-part1-setups.pdf",
+      "added": "2026-12-03",
+      "sort": -16
+    },
     {
       "slug": "t68-free-thrax-part1-tags",
       "title": "FREE THRAX SCAN 10 TAGS",
