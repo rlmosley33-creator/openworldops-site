@@ -1,6 +1,22 @@
 {
- "count": 52,
+ "count": 53,
  "sheets": [
+  {
+   "id": "t68",
+   "num": 68,
+   "slug": "t68-free-thrax-p1",
+   "title": "Free Thrax P1 · Scan 10 Tags",
+   "label": "Free Thrax P1 · Scan 10 Tags",
+   "where": "Vice Beach · No Flusher tags",
+   "category": "cars",
+   "series": {
+    "name": "Free Bugatti Thrax",
+    "part": 1,
+    "of": 2
+   },
+   "sha": "821786a6c142",
+   "added": "2026-12-02"
+  },
   {
    "id": "t67",
    "num": 67,
