@@ -2,6 +2,16 @@
   "updated": "2026-12-03",
   "guides": [
     {
+      "slug": "t71-cartel-heist-part2-bank",
+      "title": "PERFECT CARTEL HEIST THE BANK",
+      "pages": 7,
+      "cover": "assets/guides/t71-cartel-heist-part2-bank-cover.webp",
+      "preview": "assets/guides/t71-cartel-heist-part2-bank-inside.webp",
+      "storage_path": "t71-cartel-heist-part2-bank.pdf",
+      "added": "2026-12-03",
+      "sort": -17
+    },
+    {
       "slug": "t70-cartel-heist-part1-setups",
       "title": "PERFECT CARTEL HEIST 4 SETUPS",
       "pages": 7,
