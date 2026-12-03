@@ -2,6 +2,16 @@
   "updated": "2026-12-02",
   "guides": [
     {
+      "slug": "t68-free-thrax-part1-tags",
+      "title": "FREE THRAX SCAN 10 TAGS",
+      "pages": 7,
+      "cover": "assets/guides/t68-free-thrax-part1-tags-cover.webp",
+      "preview": "assets/guides/t68-free-thrax-part1-tags-inside.webp",
+      "storage_path": "t68-free-thrax-part1-tags.pdf",
+      "added": "2026-12-02",
+      "sort": -15
+    },
+    {
       "slug": "t67-free-pink-porsche-part2",
       "title": "FREE PINK PORSCHE \u00b7 PART 2",
       "pages": 9,
