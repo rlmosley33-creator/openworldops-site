@@ -1,6 +1,18 @@
 {
- "count": 57,
+ "count": 58,
  "sheets": [
+  {
+   "id": "t73",
+   "num": 73,
+   "slug": "t73-covgari-plate-chain",
+   "title": "Steal the Covgari Plate Chain · No code",
+   "label": "Steal the Covgari Plate Chain · No code",
+   "where": "Shoreline Market · Downtown Vice City",
+   "category": "quests",
+   "series": null,
+   "sha": "5b83dff8d67e",
+   "added": "2026-12-03"
+  },
   {
    "id": "t72",
    "num": 72,
