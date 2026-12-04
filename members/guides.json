@@ -2,6 +2,16 @@
   "updated": "2026-12-03",
   "guides": [
     {
+      "slug": "t74-piccia-furia",
+      "title": "STEAL THE PICCIA FURIA",
+      "pages": 7,
+      "cover": "assets/guides/t74-piccia-furia-cover.webp",
+      "preview": "assets/guides/t74-piccia-furia-inside.webp",
+      "storage_path": "t74-piccia-furia.pdf",
+      "added": "2026-12-03",
+      "sort": -20
+    },
+    {
       "slug": "t73-covgari-plate-chain",
       "title": "STEAL THE COVGARI PLATE CHAIN",
       "pages": 8,
