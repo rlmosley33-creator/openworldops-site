@@ -2,6 +2,16 @@
   "updated": "2026-12-04",
   "guides": [
     {
+      "slug": "t76-pegassi-vitello",
+      "title": "STEAL THE PEGASSI VITELLO",
+      "pages": 7,
+      "cover": "assets/guides/t76-pegassi-vitello-cover.webp",
+      "preview": "assets/guides/t76-pegassi-vitello-inside.webp",
+      "storage_path": "t76-pegassi-vitello.pdf",
+      "added": "2026-12-04",
+      "sort": -22
+    },
+    {
       "slug": "t75-mamba-gt",
       "title": "STEAL THE MAMBA GT",
       "pages": 7,
