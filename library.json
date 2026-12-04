@@ -1,6 +1,18 @@
 {
- "count": 60,
+ "count": 61,
  "sheets": [
+  {
+   "id": "t76",
+   "num": 76,
+   "slug": "t76-pegassi-vitello",
+   "title": "Pegassi Vitello · Randy's Wish List",
+   "label": "Pegassi Vitello · Randy's Wish List",
+   "where": "Flamingo Parkway · Waning Sands",
+   "category": "cars",
+   "series": null,
+   "sha": "cbeec08d11d6",
+   "added": "2026-12-04"
+  },
   {
    "id": "t75",
    "num": 75,
