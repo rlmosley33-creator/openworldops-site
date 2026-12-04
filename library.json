@@ -1,6 +1,18 @@
 {
- "count": 58,
+ "count": 59,
  "sheets": [
+  {
+   "id": "t74",
+   "num": 74,
+   "slug": "t74-piccia-furia",
+   "title": "Steal the Piccia Furia · Randy's Wish List",
+   "label": "Steal the Piccia Furia · Randy's Wish List",
+   "where": "Peacock Estates · Peacock Bay",
+   "category": "cars",
+   "series": null,
+   "sha": "135ec835a6f9",
+   "added": "2026-12-03"
+  },
   {
    "id": "t73",
    "num": 73,
