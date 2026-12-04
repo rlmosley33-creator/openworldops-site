@@ -1,6 +1,18 @@
 {
- "count": 59,
+ "count": 60,
  "sheets": [
+  {
+   "id": "t75",
+   "num": 75,
+   "slug": "t75-mamba-gt",
+   "title": "Steal the Mamba GT · Randy's Extra Job",
+   "label": "Steal the Mamba GT · Randy's Extra Job",
+   "where": "Delamore Dr · Leaf Links",
+   "category": "cars",
+   "series": null,
+   "sha": "1e9afd6a0997",
+   "added": "2026-12-04"
+  },
   {
    "id": "t74",
    "num": 74,
