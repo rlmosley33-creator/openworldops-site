@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "guides": [
+    {
+      "slug": "t75-mamba-gt",
+      "title": "STEAL THE MAMBA GT",
+      "pages": 7,
+      "cover": "assets/guides/t75-mamba-gt-cover.webp",
+      "preview": "assets/guides/t75-mamba-gt-inside.webp",
+      "storage_path": "t75-mamba-gt.pdf",
+      "added": "2026-12-04",
+      "sort": -21
+    },
     {
       "slug": "t74-piccia-furia",
       "title": "STEAL THE PICCIA FURIA",
