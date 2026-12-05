@@ -2,6 +2,16 @@
   "updated": "2026-12-04",
   "guides": [
     {
+      "slug": "t77-ocelot-jugular",
+      "title": "STEAL THE OCELOT JUGULAR",
+      "pages": 7,
+      "cover": "assets/guides/t77-ocelot-jugular-cover.webp",
+      "preview": "assets/guides/t77-ocelot-jugular-inside.webp",
+      "storage_path": "t77-ocelot-jugular.pdf",
+      "added": "2026-12-04",
+      "sort": -23
+    },
+    {
       "slug": "t76-pegassi-vitello",
       "title": "STEAL THE PEGASSI VITELLO",
       "pages": 7,
