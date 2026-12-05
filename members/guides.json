@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "guides": [
+    {
+      "slug": "t78-fleeca-tequesta",
+      "title": "ROB FLEECA TEQUESTA",
+      "pages": 7,
+      "cover": "assets/guides/t78-fleeca-tequesta-cover.webp",
+      "preview": "assets/guides/t78-fleeca-tequesta-inside.webp",
+      "storage_path": "t78-fleeca-tequesta.pdf",
+      "added": "2026-12-05",
+      "sort": -24
+    },
     {
       "slug": "t77-ocelot-jugular",
       "title": "STEAL THE OCELOT JUGULAR",
