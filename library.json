@@ -1,6 +1,18 @@
 {
- "count": 61,
+ "count": 62,
  "sheets": [
+  {
+   "id": "t77",
+   "num": 77,
+   "slug": "t77-ocelot-jugular",
+   "title": "Steal the Ocelot Jugular · Randy's Wish List",
+   "label": "Steal the Ocelot Jugular · Randy's Wish List",
+   "where": "Chastity Ave · North Belville",
+   "category": "cars",
+   "series": null,
+   "sha": "b114b580e67a",
+   "added": "2026-12-04"
+  },
   {
    "id": "t76",
    "num": 76,
