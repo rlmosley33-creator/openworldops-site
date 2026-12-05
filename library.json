@@ -1,6 +1,18 @@
 {
- "count": 62,
+ "count": 63,
  "sheets": [
+  {
+   "id": "t78",
+   "num": 78,
+   "slug": "t78-fleeca-tequesta",
+   "title": "Rob Fleeca Tequesta · Vault + Safe",
+   "label": "Rob Fleeca Tequesta · Vault + Safe",
+   "where": "Fleeca Tequesta · Vice City",
+   "category": "money",
+   "series": null,
+   "sha": "1588d4ff0e8c",
+   "added": "2026-12-05"
+  },
   {
    "id": "t77",
    "num": 77,
