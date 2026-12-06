@@ -14,7 +14,7 @@ What it does (nothing is uploaded or emailed unless you ask; --no-upload is the 
 Once the backend exists (needs OWO_SUPABASE_URL + OWO_SUPABASE_SERVICE_ROLE_KEY in the environment, never in git):
   --upload     put the PDF in the PRIVATE `member-guides` bucket (path <slug>.pdf) and upsert public.guides
   --announce   after --upload: trigger the "new PDF just dropped" emails (paid -> direct link, free -> notice + weekly-pick link).
-               Needs OWO_CRON_SECRET (= the CRON_SECRET function secret). The send-drop-email function stays disabled until
+               Needs OWO_CRON_SECRET (= the CRON_SECRET function secret), from the env or /home/box/agent-data/gaming-channel/secrets/owo_cron_secret.txt. The send-drop-email function stays disabled until
                DROP_EMAILS_ENABLED=true, RESEND_API_KEY and EMAIL_FROM exist, and never emails anyone twice about the same PDF.
   --announce-dry   same, but only lists who would get which email (sends nothing, writes nothing)
   --dry-run        print the plan only: no files written, no commit, no push, no upload, no email
@@ -40,10 +40,23 @@ def seed_sql(guides):
             "  storage_path = excluded.storage_path, sort_order = excluded.sort_order, active = true;\n")
 
 
+CRON_SECRET_FILE = Path("/home/box/agent-data/gaming-channel/secrets/owo_cron_secret.txt")
+
+
+def cron_secret():
+    s = (os.environ.get("OWO_CRON_SECRET") or "").strip()
+    if s:
+        return s
+    try:
+        return CRON_SECRET_FILE.read_text().strip()
+    except FileNotFoundError:
+        return ""
+
+
 def announce_url(dry):
-    url, secret = os.environ.get("OWO_SUPABASE_URL", "").rstrip("/"), os.environ.get("OWO_CRON_SECRET", "")
+    url, secret = os.environ.get("OWO_SUPABASE_URL", "").rstrip("/"), cron_secret()
     if not url or not secret:
-        sys.exit("--announce needs OWO_SUPABASE_URL and OWO_CRON_SECRET in the environment.")
+        sys.exit("--announce needs OWO_SUPABASE_URL and OWO_CRON_SECRET (env, or " + str(CRON_SECRET_FILE) + ").")
     return url, secret
 
 
