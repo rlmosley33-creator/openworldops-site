@@ -1,6 +1,18 @@
 {
- "count": 63,
+ "count": 64,
  "sheets": [
+  {
+   "id": "t80",
+   "num": 80,
+   "slug": "t80-fleeca-downtown",
+   "title": "Rob Fleeca Downtown · Safe + Vault",
+   "label": "Rob Fleeca Downtown · Safe + Vault",
+   "where": "Fleeca Downtown · Vice City",
+   "category": "money",
+   "series": null,
+   "sha": "d185cd79c866",
+   "added": "2026-12-06"
+  },
   {
    "id": "t78",
    "num": 78,
