@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "guides": [
+    {
+      "slug": "t80-fleeca-downtown",
+      "title": "ROB FLEECA DOWNTOWN",
+      "pages": 8,
+      "cover": "assets/guides/t80-fleeca-downtown-cover.webp",
+      "preview": "assets/guides/t80-fleeca-downtown-inside.webp",
+      "storage_path": "t80-fleeca-downtown.pdf",
+      "added": "2026-12-06",
+      "sort": -25
+    },
     {
       "slug": "t78-fleeca-tequesta",
       "title": "ROB FLEECA TEQUESTA",
