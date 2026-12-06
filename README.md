@@ -35,7 +35,7 @@ updates library.json (newest first, home tiles, map pins, "N cheat sheets" count
 backend/supabase/seed_cheat_sheets.sql, then **commits those public files and, on `main`, pushes to origin** so Render deploys.
 Other branches are committed locally and not pushed. `--dry-run` prints the plan and changes nothing. Running it again with the
 same PNG and details changes nothing. Bulk: `--manifest tools/cheatsheet_manifest.json`.
-`--upload` also puts the private JPG in the Supabase `cheat-sheets-full` bucket (needs `OWO_SUPABASE_URL` + `OWO_SUPABASE_SERVICE_ROLE_KEY` in the environment, never in git).
+`--upload` also puts the private JPG in the Supabase `cheat-sheets-full` bucket and upserts the live `public.cheat_sheets` row, then checks that the row exists (the seed SQL in the repo is not applied by itself). Credentials: `OWO_SUPABASE_URL` (optional; defaults to the OWO project) and `OWO_SUPABASE_SERVICE_ROLE_KEY`, or `SUPABASE_ACCESS_TOKEN_OWO` which fetches the service role key from the Management API. Never print or commit those.
 Guides: `python3 tools/add_member_guides.py` (members/guides.json + previews + seed SQL; `--upload` once the backend exists).
 
 ## Add ONE new member PDF (paid library) - `tools/add_member_pdf.py`
@@ -44,10 +44,10 @@ Makes the cover + blurred preview, adds the guide to members/guides.json (newest
 files, then pushes when on `main`**. The PDF itself is never copied into the repo. Idempotent. `--no-upload` is the default; `--no-commit`
 / `--no-push` skip git steps; `--dry-run` prints the plan and changes nothing (no email). Add `--upload` (PDF -> private `member-guides` bucket)
 and `--announce` (the "new PDF just dropped" email for this new PDF only; never the backlog, never twice per PDF). `--announce-dry` only lists who would be emailed.
-Needs `OWO_SUPABASE_URL`, `OWO_SUPABASE_SERVICE_ROLE_KEY` (for `--upload`), and `OWO_CRON_SECRET` (for `--announce`) in the environment, never in git.
+`--upload` upserts the live `public.guides` row and checks that it exists. Credentials: `OWO_SUPABASE_URL` + `OWO_SUPABASE_SERVICE_ROLE_KEY`, or `SUPABASE_ACCESS_TOKEN_OWO` (fetches the service role key; never printed). `OWO_CRON_SECRET` is still required for `--announce`. Never commit those.
 
 ## Clip routine order (run from `/workspace/owo-site` on `main`)
-Needs `OWO_SUPABASE_URL`, `OWO_SUPABASE_SERVICE_ROLE_KEY`, and (for step 1) `OWO_CRON_SECRET` in the environment. Never commit those.
+Needs `OWO_SUPABASE_URL` + `OWO_SUPABASE_SERVICE_ROLE_KEY`, or `SUPABASE_ACCESS_TOKEN_OWO` (fetches the service role key; never printed), and (for step 1) `OWO_CRON_SECRET`. Never commit those.
 1. Before posting the clip:
    `python3 tools/add_member_pdf.py /workspace/gaming-channel/member_pdfs/pdfs/OWO_Member_Guide_tNN_name.pdf --upload --announce`
 2. Right after posting:

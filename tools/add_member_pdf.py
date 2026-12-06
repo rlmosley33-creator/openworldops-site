@@ -11,8 +11,10 @@ What it does (nothing is uploaded or emailed unless you ask; --no-upload is the 
     --no-commit / --no-push to skip. Detached HEAD is refused. Other branches are committed locally and not pushed.
   * running it again with the same PDF changes nothing and makes no commit.
 
-Once the backend exists (needs OWO_SUPABASE_URL + OWO_SUPABASE_SERVICE_ROLE_KEY in the environment, never in git):
-  --upload     put the PDF in the PRIVATE `member-guides` bucket (path <slug>.pdf) and upsert public.guides
+Once the backend exists (needs credentials in the environment, never in git or printed):
+  --upload     put the PDF in the PRIVATE `member-guides` bucket (path <slug>.pdf), upsert public.guides,
+               and check that the live row exists. Uses OWO_SUPABASE_URL + OWO_SUPABASE_SERVICE_ROLE_KEY,
+               or SUPABASE_ACCESS_TOKEN_OWO to fetch the service role key.
   --announce   after --upload: trigger the "new PDF just dropped" emails (paid -> direct link, free -> notice + weekly-pick link).
                Needs OWO_CRON_SECRET (= the CRON_SECRET function secret), from the env or /home/box/agent-data/gaming-channel/secrets/owo_cron_secret.txt. The send-drop-email function stays disabled until
                DROP_EMAILS_ENABLED=true, RESEND_API_KEY and EMAIL_FROM exist, and never emails anyone twice about the same PDF.
@@ -28,6 +30,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import add_member_guides as G  # reuse the exact preview/slug/upload logic used for the first 51 guides
 import repo_guard as R
+import owo_supabase as S
 
 ROOT = G.ROOT
 
@@ -70,6 +73,7 @@ def plan(status, slug, pages, n, cover, peek, a, br):
         print(f"    {p}")
     print("  never written to the repo: the source PDF (stays in member_pdfs/; uploaded only to the private bucket)")
     print(f"  would upload: {bool(a.upload)}  (private bucket member-guides/{slug}.pdf)")
+    print(f"  would upsert and verify live public.guides row: {bool(a.upload)}")
     print(f"  would announce: {bool(a.announce and not a.announce_dry)}  announce-dry: {bool(a.announce_dry)}")
     will_commit = (not a.no_commit) and status != "unchanged"
     will_push = will_commit and R.would_push(ROOT, enabled=not a.no_push)
@@ -154,7 +158,12 @@ def main():
         committed = R.commit_public(ROOT, paths, f"Add member guide {slug}")
 
     if a.upload:
-        G.upload([({"slug": slug, "title": title, "storage_path": f"{slug}.pdf", "sort": next(g["sort"] for g in guides if g["slug"] == slug)}, p)])
+        row = {"slug": slug, "title": title, "storage_path": f"{slug}.pdf",
+               "sort": next(g["sort"] for g in guides if g["slug"] == slug)}
+        G.upload([(row, p)])
+        # G.upload already upserts; check the live row here too so a missing catalog cannot slip through.
+        S.verify_rows("guides", [{"slug": slug, "title": title, "storage_path": f"{slug}.pdf",
+                                  "sort_order": row["sort"], "active": True}])
     if a.announce or a.announce_dry:
         url, secret = announce_url(a.announce_dry)
         req = urllib.request.Request(f"{url}/functions/v1/send-drop-email?slug={slug}" + ("&dry=1" if a.announce_dry else ""), data=b"{}", method="POST",

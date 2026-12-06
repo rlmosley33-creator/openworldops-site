@@ -9,8 +9,10 @@ What it does
     (everyone can see these; the preview is deliberately smaller than the delivered file)
   * PRIVATE full-size: $OWO_PRIVATE_DIR/cheatsheets/<slug>.jpg (default /workspace/owo-private). It is NOT inside the
     repo and never published by Render. It is served to signed-in (free) members through the get-cheatsheet-url Supabase
-    edge function. Add --upload to push it to the private Supabase bucket (needs OWO_SUPABASE_URL and
-    OWO_SUPABASE_SERVICE_ROLE_KEY in the environment; never commit those).
+    edge function. Add --upload to push it to the private Supabase bucket AND upsert + verify the live
+    public.cheat_sheets row (seed SQL in the repo is not applied by itself). Credentials: OWO_SUPABASE_URL
+    (defaults to the OWO project) and OWO_SUPABASE_SERVICE_ROLE_KEY, or SUPABASE_ACCESS_TOKEN_OWO which
+    is used to fetch the service role key from the Management API. Never print or commit those.
   * library.json entry, sorted newest first. Home page = the newest 4 sheets + map pins + a "See all N cheat sheets" button
     (HOME_COUNT in this file); cheatsheets.html = the full gallery. Both are written as static HTML.
   * backend/supabase/seed_cheat_sheets.sql, the "N cheat sheets" counters, sitemap lastmod
@@ -37,6 +39,7 @@ from PIL import Image
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import repo_guard as R
+import owo_supabase as S
 
 ROOT = Path(__file__).resolve().parent.parent
 LIB = ROOT / "library.json"
@@ -230,17 +233,23 @@ def write_aux(lib):
             sm.write_text(t2)
 
 
-def upload(slugs):
-    url, key = os.environ.get("OWO_SUPABASE_URL", "").rstrip("/"), os.environ.get("OWO_SUPABASE_SERVICE_ROLE_KEY", "")
-    if not url or not key:
-        sys.exit("Set OWO_SUPABASE_URL and OWO_SUPABASE_SERVICE_ROLE_KEY (Open World Ops project) to upload.")
-    for s in slugs:
-        req = urllib.request.Request(f"{url}/storage/v1/object/cheat-sheets-full/{s}.jpg", data=(PRIVATE / f"{s}.jpg").read_bytes(), method="POST",
+def upload(entries):
+    """Upload full-size JPGs to the private bucket and upsert + verify live public.cheat_sheets rows."""
+    url, key = S.credentials()
+    for e in entries:
+        s = e["slug"]
+        jpg = PRIVATE / f"{s}.jpg"
+        if not jpg.exists():
+            sys.exit(f"private full-size file missing: {jpg}")
+        req = urllib.request.Request(f"{url}/storage/v1/object/cheat-sheets-full/{s}.jpg", data=jpg.read_bytes(), method="POST",
                                      headers={"Authorization": f"Bearer {key}", "apikey": key, "Content-Type": "image/jpeg", "x-upsert": "true"})
         try:
             urllib.request.urlopen(req).read(); print("uploaded", s)
         except urllib.error.HTTPError as ex:
             sys.exit(f"upload failed for {s}: HTTP {ex.code}")
+    rows = [{"slug": e["slug"], "title": e["title"], "storage_path": f"{e['slug']}.jpg",
+             "sort_order": e["num"], "active": True} for e in entries]
+    S.upsert_and_verify("cheat_sheets", rows)
 
 
 def remove(lib, slug):
@@ -318,11 +327,12 @@ def main():
         touched.extend(planned_remove)
         print(f"  library would have {lib['count'] + sum(1 for r,_ in results if r=='added') - len(planned_remove)} cheat sheets (current {lib['count']})")
         print(f"  would upload: {bool(a.upload)}  (private bucket cheat-sheets-full/<slug>.jpg)")
+        print(f"  would upsert and verify live public.cheat_sheets row: {bool(a.upload)}")
         will_commit = (not a.no_commit) and bool(touched)
         msg = f"Add cheat sheet {results[0][1]}" if len(results) == 1 else f"Add/update {len(set(touched))} cheat sheets"
         print(f"  would commit: {will_commit}" + (f"  message: {msg}" if will_commit else ""))
         print(f"  would push origin/{br}: {will_commit and R.would_push(ROOT, enabled=not a.no_push)}")
-        print("  no files written, no git changes, no upload")
+        print("  no files written, no git changes, no upload, no catalog write")
         return
     for slug in a.replaces:
         remove(lib, slug); touched.append(slug)
@@ -337,7 +347,12 @@ def main():
         print(f"{r:9s} {s}")
     print(f"{lib['count']} cheat sheets on the site")
     if a.upload:
-        upload([s for r, s in results if r != "unchanged"] or [s for _, s in results])
+        slugs = [s for r, s in results if r != "unchanged"] or [s for _, s in results]
+        entries = [s for s in lib["sheets"] if s["slug"] in slugs]
+        missing = [s for s in slugs if s not in {e["slug"] for e in entries}]
+        if missing:
+            sys.exit("library.json is missing entries for: " + ", ".join(missing))
+        upload(entries)
     committed = "nothing"
     if not a.no_commit and touched:
         msg = f"Add cheat sheet {results[0][1]}" if len(results) == 1 else f"Add/update {len(touched)} cheat sheets"

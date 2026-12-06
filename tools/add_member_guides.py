@@ -8,14 +8,18 @@
 The PDF files are NEVER copied into the website folder. Only small cover/preview images are.
 *_print.pdf files are skipped. Re-running is safe (idempotent); new PDFs are appended in order.
 
---upload needs, in the environment (never commit or print these):
-  OWO_SUPABASE_URL               https://<ref>.supabase.co  (the Open World Ops project ONLY)
-  OWO_SUPABASE_SERVICE_ROLE_KEY  service role / secret key for that project
+--upload needs credentials (never commit or print these):
+  OWO_SUPABASE_URL               optional; defaults to the Open World Ops project
+  OWO_SUPABASE_SERVICE_ROLE_KEY  or SUPABASE_ACCESS_TOKEN_OWO (fetches the service role key; never printed)
+It uploads PDFs to the private bucket, upserts public.guides, and checks that each row exists.
 """
 import argparse, json, os, re, subprocess, sys, tempfile, urllib.request, urllib.error
 from datetime import date
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import owo_supabase as S
 
 ROOT = Path(__file__).resolve().parent.parent
 PDF_DIR = Path("/workspace/gaming-channel/member_pdfs/pdfs")
@@ -117,12 +121,7 @@ def sql_lit(v):
 
 
 def upload(items):
-    url = os.environ.get("OWO_SUPABASE_URL", "").rstrip("/")
-    key = os.environ.get("OWO_SUPABASE_SERVICE_ROLE_KEY", "")
-    if not url or not key:
-        sys.exit("Set OWO_SUPABASE_URL and OWO_SUPABASE_SERVICE_ROLE_KEY (Open World Ops project) to upload.")
-    if any(r in url for r in FORBIDDEN_REFS):
-        sys.exit("Refusing: that URL is a Before They Crash project. Use the Open World Ops project.")
+    url, key = S.credentials()
     h = {"Authorization": f"Bearer {key}", "apikey": key}
     for g, path in items:
         req = urllib.request.Request(f"{url}/storage/v1/object/{BUCKET}/{g['storage_path']}", data=path.read_bytes(), method="POST",
@@ -131,12 +130,9 @@ def upload(items):
             urllib.request.urlopen(req).read(); print("uploaded", g["storage_path"])
         except urllib.error.HTTPError as e:
             sys.exit(f"upload failed for {g['slug']}: HTTP {e.code}")
-    body = json.dumps([{"slug": g["slug"], "title": g["title"], "storage_path": g["storage_path"], "sort_order": g["sort"], "active": True}
-                       for g, _ in items]).encode()
-    req = urllib.request.Request(f"{url}/rest/v1/guides?on_conflict=slug", data=body, method="POST",
-                                 headers={**h, "Content-Type": "application/json", "Prefer": "resolution=merge-duplicates"})
-    urllib.request.urlopen(req).read()
-    print(f"upserted {len(items)} rows into public.guides")
+    rows = [{"slug": g["slug"], "title": g["title"], "storage_path": g["storage_path"], "sort_order": g["sort"], "active": True}
+            for g, _ in items]
+    S.upsert_and_verify("guides", rows)
 
 
 if __name__ == "__main__":
