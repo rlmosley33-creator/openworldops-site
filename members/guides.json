@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "guides": [
+    {
+      "slug": "t82-bunny-pajamas",
+      "title": "BUNNY PAJAMAS",
+      "pages": 8,
+      "cover": "assets/guides/t82-bunny-pajamas-cover.webp",
+      "preview": "assets/guides/t82-bunny-pajamas-inside.webp",
+      "storage_path": "t82-bunny-pajamas.pdf",
+      "added": "2026-12-07",
+      "sort": -27
+    },
     {
       "slug": "t81-gloves-glitch",
       "title": "GET GLOVES",
