@@ -2,6 +2,16 @@
   "updated": "2026-12-06",
   "guides": [
     {
+      "slug": "t81-gloves-glitch",
+      "title": "GET GLOVES",
+      "pages": 8,
+      "cover": "assets/guides/t81-gloves-glitch-cover.webp",
+      "preview": "assets/guides/t81-gloves-glitch-inside.webp",
+      "storage_path": "t81-gloves-glitch.pdf",
+      "added": "2026-12-06",
+      "sort": -26
+    },
+    {
       "slug": "t80-fleeca-downtown",
       "title": "ROB FLEECA DOWNTOWN",
       "pages": 8,
