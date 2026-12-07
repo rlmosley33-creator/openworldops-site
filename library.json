@@ -1,6 +1,18 @@
 {
- "count": 65,
+ "count": 66,
  "sheets": [
+  {
+   "id": "t82",
+   "num": 82,
+   "slug": "t82-bunny-pajamas",
+   "title": "Lucia's Bunny Pajamas · Freddie's Bunker",
+   "label": "Lucia's Bunny Pajamas · Freddie's Bunker",
+   "where": "Freddie's Compound · Lake Leonida",
+   "category": "quests",
+   "series": null,
+   "sha": "a2a93c70c12a",
+   "added": "2026-12-07"
+  },
   {
    "id": "t81",
    "num": 81,
