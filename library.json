@@ -1,6 +1,18 @@
 {
- "count": 64,
+ "count": 65,
  "sheets": [
+  {
+   "id": "t81",
+   "num": 81,
+   "slug": "t81-gloves-glitch",
+   "title": "Get Gloves · Outfit Glitch",
+   "label": "Get Gloves · Outfit Glitch",
+   "where": "NOLA Store · Ocean Beach",
+   "category": "quests",
+   "series": null,
+   "sha": "b3e4377e2862",
+   "added": "2026-12-06"
+  },
   {
    "id": "t80",
    "num": 80,
