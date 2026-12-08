@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "guides": [
+    {
+      "slug": "t84-legendary-jewelry",
+      "title": "LEGENDARY JEWELRY HEIST",
+      "pages": 8,
+      "cover": "assets/guides/t84-legendary-jewelry-cover.webp",
+      "preview": "assets/guides/t84-legendary-jewelry-inside.webp",
+      "storage_path": "t84-legendary-jewelry.pdf",
+      "added": "2026-12-08",
+      "sort": -29
+    },
     {
       "slug": "t83-jason-stuff-back",
       "title": "JASON'S STUFF BACK",
