@@ -2,6 +2,16 @@
   "updated": "2026-12-07",
   "guides": [
     {
+      "slug": "t83-jason-stuff-back",
+      "title": "JASON'S STUFF BACK",
+      "pages": 8,
+      "cover": "assets/guides/t83-jason-stuff-back-cover.webp",
+      "preview": "assets/guides/t83-jason-stuff-back-inside.webp",
+      "storage_path": "t83-jason-stuff-back.pdf",
+      "added": "2026-12-07",
+      "sort": -28
+    },
+    {
       "slug": "t82-bunny-pajamas",
       "title": "BUNNY PAJAMAS",
       "pages": 8,
