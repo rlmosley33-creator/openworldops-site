@@ -1,6 +1,18 @@
 {
- "count": 66,
+ "count": 67,
  "sheets": [
+  {
+   "id": "t83",
+   "num": 83,
+   "slug": "t83-jason-stuff-back",
+   "title": "Get Jason's Stuff Back · After Chapter 1",
+   "label": "Get Jason's Stuff Back · After Chapter 1",
+   "where": "Hamlet · Key Lento · Port Gellhorn · Vice City",
+   "category": "cars",
+   "series": null,
+   "sha": "db98c363c4d5",
+   "added": "2026-12-07"
+  },
   {
    "id": "t82",
    "num": 82,
