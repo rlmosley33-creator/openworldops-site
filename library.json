@@ -1,6 +1,18 @@
 {
- "count": 67,
+ "count": 68,
  "sheets": [
+  {
+   "id": "t84",
+   "num": 84,
+   "slug": "t84-legendary-jewelry",
+   "title": "Legendary Jewelry Heist · Ocean Beach Mall",
+   "label": "Legendary Jewelry Heist · Ocean Beach Mall",
+   "where": "Legendary Custom Jewelry · Ocean Beach Mall",
+   "category": "safes",
+   "series": null,
+   "sha": "fab2fe29e215",
+   "added": "2026-12-08"
+  },
   {
    "id": "t83",
    "num": 83,
