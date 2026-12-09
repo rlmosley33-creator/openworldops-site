@@ -2,6 +2,16 @@
   "updated": "2026-12-09",
   "guides": [
     {
+      "slug": "t87-drone-van-god-mode",
+      "title": "DRONE VAN GOD MODE",
+      "pages": 8,
+      "cover": "assets/guides/t87-drone-van-god-mode-cover.webp",
+      "preview": "assets/guides/t87-drone-van-god-mode-inside.webp",
+      "storage_path": "t87-drone-van-god-mode.pdf",
+      "added": "2026-12-09",
+      "sort": -32
+    },
+    {
       "slug": "t86-scarface-little-friend",
       "title": "SCARFACE SECRET SMG",
       "pages": 8,
