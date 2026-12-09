@@ -1,6 +1,18 @@
 {
- "count": 70,
+ "count": 71,
  "sheets": [
+  {
+   "id": "t87",
+   "num": 87,
+   "slug": "t87-drone-van-god-mode",
+   "title": "Drone Van God Mode Glitch",
+   "label": "Drone Van God Mode Glitch",
+   "where": "Any Top Fun drone race van · Vice Beach shown",
+   "category": "quests",
+   "series": null,
+   "sha": "b2505c91c952",
+   "added": "2026-12-09"
+  },
   {
    "id": "t86",
    "num": 86,
