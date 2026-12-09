@@ -2,6 +2,16 @@
   "updated": "2026-12-08",
   "guides": [
     {
+      "slug": "t85-black-ops-outfit",
+      "title": "BLACK OPS OUTFIT",
+      "pages": 8,
+      "cover": "assets/guides/t85-black-ops-outfit-cover.webp",
+      "preview": "assets/guides/t85-black-ops-outfit-inside.webp",
+      "storage_path": "t85-black-ops-outfit.pdf",
+      "added": "2026-12-08",
+      "sort": -30
+    },
+    {
       "slug": "t84-legendary-jewelry",
       "title": "LEGENDARY JEWELRY HEIST",
       "pages": 8,
