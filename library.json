@@ -1,6 +1,18 @@
 {
- "count": 68,
+ "count": 69,
  "sheets": [
+  {
+   "id": "t85",
+   "num": 85,
+   "slug": "t85-black-ops-outfit",
+   "title": "Black Ops Outfit · 4 Stores",
+   "label": "Black Ops Outfit · 4 Stores",
+   "where": "Southside · Downtown · Stockyard",
+   "category": "quests",
+   "series": null,
+   "sha": "092c17ebb2f1",
+   "added": "2026-12-08"
+  },
   {
    "id": "t84",
    "num": 84,
