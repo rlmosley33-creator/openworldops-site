@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "guides": [
+    {
+      "slug": "t86-scarface-little-friend",
+      "title": "SCARFACE SECRET SMG",
+      "pages": 8,
+      "cover": "assets/guides/t86-scarface-little-friend-cover.webp",
+      "preview": "assets/guides/t86-scarface-little-friend-inside.webp",
+      "storage_path": "t86-scarface-little-friend.pdf",
+      "added": "2026-12-09",
+      "sort": -31
+    },
     {
       "slug": "t85-black-ops-outfit",
       "title": "BLACK OPS OUTFIT",
