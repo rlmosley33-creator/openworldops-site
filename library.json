@@ -1,6 +1,18 @@
 {
- "count": 69,
+ "count": 70,
  "sheets": [
+  {
+   "id": "t86",
+   "num": 86,
+   "slug": "t86-scarface-little-friend",
+   "title": "Scarface Secret SMG · Little Friend W-10",
+   "label": "Scarface Secret SMG · Little Friend W-10",
+   "where": "Sunlite Motel · Ocean Beach",
+   "category": "weapons",
+   "series": null,
+   "sha": "4e7393507ea1",
+   "added": "2026-12-09"
+  },
   {
    "id": "t85",
    "num": 85,
