@@ -2,6 +2,16 @@
   "updated": "2026-12-09",
   "guides": [
     {
+      "slug": "t89-drone-race-unlock",
+      "title": "UNLOCK DRONE RACES",
+      "pages": 8,
+      "cover": "assets/guides/t89-drone-race-unlock-cover.webp",
+      "preview": "assets/guides/t89-drone-race-unlock-inside.webp",
+      "storage_path": "t89-drone-race-unlock.pdf",
+      "added": "2026-12-09",
+      "sort": -34
+    },
+    {
       "slug": "t88-mill-station-radar-base",
       "title": "MILL STATION RADAR BASE",
       "pages": 8,
