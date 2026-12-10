@@ -1,6 +1,18 @@
 {
- "count": 71,
+ "count": 72,
  "sheets": [
+  {
+   "id": "t88",
+   "num": 88,
+   "slug": "t88-mill-station-radar-base",
+   "title": "Mill Station Radar Base · Free Shotgun + Max Health",
+   "label": "Mill Station Radar Base · Free Shotgun + Max Health",
+   "where": "Mill Station Radar Base · Grassrivers, north of Watson Bay",
+   "category": "weapons",
+   "series": null,
+   "sha": "d80e2b725070",
+   "added": "2026-12-09"
+  },
   {
    "id": "t87",
    "num": 87,
