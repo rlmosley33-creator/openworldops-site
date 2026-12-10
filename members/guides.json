@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "guides": [
+    {
+      "slug": "t90-backrooms-max-stamina",
+      "title": "THE SECRET BACKROOMS",
+      "pages": 9,
+      "cover": "assets/guides/t90-backrooms-max-stamina-cover.webp",
+      "preview": "assets/guides/t90-backrooms-max-stamina-inside.webp",
+      "storage_path": "t90-backrooms-max-stamina.pdf",
+      "added": "2026-12-10",
+      "sort": -35
+    },
     {
       "slug": "t89-drone-race-unlock",
       "title": "UNLOCK DRONE RACES",
