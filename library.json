@@ -1,6 +1,18 @@
 {
- "count": 72,
+ "count": 73,
  "sheets": [
+  {
+   "id": "t89",
+   "num": 89,
+   "slug": "t89-drone-race-unlock",
+   "title": "Unlock Drone Races (+ Race 3)",
+   "label": "Unlock Drone Races (+ Race 3)",
+   "where": "14 Top Fun drone spots · Balsero shown",
+   "category": "quests",
+   "series": null,
+   "sha": "185911c2945e",
+   "added": "2026-12-09"
+  },
   {
    "id": "t88",
    "num": 88,
