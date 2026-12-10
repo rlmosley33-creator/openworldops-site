@@ -1,6 +1,18 @@
 {
- "count": 73,
+ "count": 74,
  "sheets": [
+  {
+   "id": "t90",
+   "num": 90,
+   "slug": "t90-backrooms-max-stamina",
+   "title": "The Backrooms · Secret Maze + Max Stamina",
+   "label": "The Backrooms · Secret Maze + Max Stamina",
+   "where": "Dig site · east shore of Lake Tallaloko, north of Millport",
+   "category": "quests",
+   "series": null,
+   "sha": "f623da7cc3cb",
+   "added": "2026-12-10"
+  },
   {
    "id": "t89",
    "num": 89,
