@@ -2,6 +2,16 @@
   "updated": "2026-12-09",
   "guides": [
     {
+      "slug": "t88-mill-station-radar-base",
+      "title": "MILL STATION RADAR BASE",
+      "pages": 8,
+      "cover": "assets/guides/t88-mill-station-radar-base-cover.webp",
+      "preview": "assets/guides/t88-mill-station-radar-base-inside.webp",
+      "storage_path": "t88-mill-station-radar-base.pdf",
+      "added": "2026-12-09",
+      "sort": -33
+    },
+    {
       "slug": "t87-drone-van-god-mode",
       "title": "DRONE VAN GOD MODE",
       "pages": 8,
