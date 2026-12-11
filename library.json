@@ -1,6 +1,18 @@
 {
- "count": 74,
+ "count": 75,
  "sheets": [
+  {
+   "id": "t91",
+   "num": 91,
+   "slug": "t91-devils-rope-gauntlet",
+   "title": "Devil's Rope Gauntlet · Free Getaway Car",
+   "label": "Devil's Rope Gauntlet · Free Getaway Car",
+   "where": "Hog Stars Garage · Ambrosia, behind Big Joe's Car Wash",
+   "category": "cars",
+   "series": null,
+   "sha": "cdd264c439b3",
+   "added": "2026-12-10"
+  },
   {
    "id": "t90",
    "num": 90,
