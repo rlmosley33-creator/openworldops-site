@@ -2,6 +2,16 @@
   "updated": "2026-12-10",
   "guides": [
     {
+      "slug": "t91-devils-rope-gauntlet",
+      "title": "THE DEVIL'S ROPE GAUNTLET",
+      "pages": 7,
+      "cover": "assets/guides/t91-devils-rope-gauntlet-cover.webp",
+      "preview": "assets/guides/t91-devils-rope-gauntlet-inside.webp",
+      "storage_path": "t91-devils-rope-gauntlet.pdf",
+      "added": "2026-12-10",
+      "sort": -36
+    },
+    {
       "slug": "t90-backrooms-max-stamina",
       "title": "THE SECRET BACKROOMS",
       "pages": 9,
