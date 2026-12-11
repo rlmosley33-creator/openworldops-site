@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "guides": [
+    {
+      "slug": "t92-hung-carbon-rs",
+      "title": "THE HANGING SUPERBIKE",
+      "pages": 7,
+      "cover": "assets/guides/t92-hung-carbon-rs-cover.webp",
+      "preview": "assets/guides/t92-hung-carbon-rs-inside.webp",
+      "storage_path": "t92-hung-carbon-rs.pdf",
+      "added": "2026-12-11",
+      "sort": -37
+    },
     {
       "slug": "t91-devils-rope-gauntlet",
       "title": "THE DEVIL'S ROPE GAUNTLET",
