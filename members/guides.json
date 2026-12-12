@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "guides": [
+    {
+      "slug": "t93-cuban-hermes-container",
+      "title": "THE HIDDEN CUBAN HERMES",
+      "pages": 7,
+      "cover": "assets/guides/t93-cuban-hermes-container-cover.webp",
+      "preview": "assets/guides/t93-cuban-hermes-container-inside.webp",
+      "storage_path": "t93-cuban-hermes-container.pdf",
+      "added": "2026-12-12",
+      "sort": -38
+    },
     {
       "slug": "t92-hung-carbon-rs",
       "title": "THE HANGING SUPERBIKE",
