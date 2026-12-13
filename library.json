@@ -1,6 +1,18 @@
 {
- "count": 77,
+ "count": 78,
  "sheets": [
+  {
+   "id": "t95",
+   "num": 95,
+   "slug": "t95-red-hulk-kyle",
+   "title": "Kill or Spare the Red Hulk · Kyle's Strawberry Farm",
+   "label": "Kill or Spare the Red Hulk · Kyle's Strawberry Farm",
+   "where": "McKittrick Farm · Frogswater, Kelly County",
+   "category": "quests",
+   "series": null,
+   "sha": "bc2ce7dc20a6",
+   "added": "2026-12-13"
+  },
   {
    "id": "t93",
    "num": 93,
