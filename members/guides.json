@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "guides": [
+    {
+      "slug": "t95-red-hulk-kyle",
+      "title": "KILL OR SPARE THE RED HULK",
+      "pages": 7,
+      "cover": "assets/guides/t95-red-hulk-kyle-cover.webp",
+      "preview": "assets/guides/t95-red-hulk-kyle-inside.webp",
+      "storage_path": "t95-red-hulk-kyle.pdf",
+      "added": "2026-12-13",
+      "sort": -39
+    },
     {
       "slug": "t93-cuban-hermes-container",
       "title": "THE HIDDEN CUBAN HERMES",
