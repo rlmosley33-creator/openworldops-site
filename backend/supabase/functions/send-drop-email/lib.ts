@@ -16,7 +16,7 @@ export function buildDropEmail(s: DropSend, guide: { slug: string; title: string
   const subject = direct ? `New field guide just dropped: ${guide.title}` : `New field guide just dropped: ${guide.title} (make it your weekly pick)`;
   const intro = direct
     ? `a new in-depth field guide just dropped, and as a member it's yours now.`
-    : `a new in-depth field guide just dropped. Members can download it right away. On your free account you get one guide by email every Monday, and you can make this one next week's.`;
+    : `a new in-depth field guide just dropped. Members can download it right away. On your free account you can download 5 guides a week on the site, plus one bonus guide by email every Monday, and you can make this one next week's.`;
   const cta = direct ? "Download the PDF" : "Make it my weekly pick";
   const foot = direct
     ? "The link works for 7 days. You can also log in and download any guide from the members page, any time."

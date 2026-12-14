@@ -19,7 +19,7 @@ Static HTML/CSS/JS. Preview: `cd /workspace/owo-site && python3 -m http.server 8
 | | Cheat sheets | Field guide PDFs |
 |---|---|---|
 | Anyone | thumbnail + 540px preview | cover + sample page preview |
-| Free account | full-size download | **one guide emailed every Monday** (their pick, else newest they haven't had) |
+| Free account | full-size download | **5 guide downloads a week** (resets Monday), plus one guide emailed every Monday (their pick, else newest they haven't had) |
 | Member ($4.99/mo) | full-size download | unlimited downloads on the site |
 
 ## Next-game poll

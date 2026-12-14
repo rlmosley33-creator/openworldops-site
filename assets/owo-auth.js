@@ -1,5 +1,5 @@
 /* Open World Ops: shared account layer for members.html and cheatsheets.html.
-   Free account  -> full-size cheat sheet downloads + one field guide emailed each week.
+   Free account  -> full-size cheat sheet downloads + 5 field guide downloads a week.
    Member ($4.99/mo) -> unlimited field guide PDFs on the site.
    Needs member-config.js (+ vendor/supabase.js). Exposes window.OWOAuth. */
 (() => {
@@ -151,7 +151,7 @@
       if (t.matches("a")) e.preventDefault();
       if (A.pageActions[a]) return A.pageActions[a](t);
       if (!A.configured() && a !== "refresh") return;
-      if (a === "signup") { A.closeAll(); const w = $("#signup-why"); if (w && !t.closest("dialog")) w.textContent = "Free: full-size cheat sheets + one field guide emailed every week."; A.open("#dlg-signup"); }
+      if (a === "signup") { A.closeAll(); const w = $("#signup-why"); if (w && !t.closest("dialog")) w.textContent = "Free: full-size cheat sheets + 5 field guide downloads a week."; A.open("#dlg-signup"); }
       else if (a === "login") { A.closeAll(); A.open("#dlg-login"); }
       else if (a === "logout") { await A.sb.auth.signOut(); A.session = null; A.notice(""); A.refresh(); }
       else if (a === "refresh") A.refresh();

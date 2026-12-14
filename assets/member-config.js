@@ -7,6 +7,6 @@ window.OWO_MEMBERS = {
   unlimitedCheckout: true, // true = Become a member opens Stripe Checkout
   termsVersion: "2026-11-29.2",
   redirectUrl: "https://openworldops.com/members.html",
-  weeklyEmail: true,        // free members get 1 field guide PDF emailed each week (needs the Resend + sending-domain setup, see backend/README.md)
+  weeklyEmail: true,        // free members get 1 field guide PDF emailed each week (plus 5 guide downloads a week on the site) (needs the Resend + sending-domain setup, see backend/README.md)
   price: "$4.99/mo"
 };

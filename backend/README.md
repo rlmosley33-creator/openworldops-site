@@ -5,9 +5,9 @@ free account (first/last name, email, password, required Terms box, weekly-email
 stays signed in. Access model:
 - **Cheat sheets:** thumbnail + 540px preview are public; the **full-size** file needs a free, email-confirmed account
   (`get-cheatsheet-url`, private bucket `cheat-sheets-full`, 120 s signed URL, not guessable).
-- **Field guide PDFs on the site: members only** ($4.99/mo tax included, Stripe Checkout, Manage subscription via the Stripe portal,
+- **Field guide PDFs on the site: free accounts get 5 downloads a week (resets Monday 00:00 PT, enforced in `request_guide_download`); members unlimited** ($4.99/mo tax included, Stripe Checkout, Manage subscription via the Stripe portal,
   back to free on cancel, failed payment, refund or dispute). Unlimited downloads (`get-guide-url`).
-- **Free accounts get ONE guide PDF emailed each week** (`send-weekly-pdf`, Monday 08:00 Pacific). Which one: the member's pick
+- **Free accounts also get ONE bonus guide PDF emailed each week** (`send-weekly-pdf`, Monday 08:00 Pacific). Which one: the member's pick
   (`set_weekly_pick`, chosen on members.html), else the newest guide they haven't been sent. The email carries a link
   `members.html?pdf=<token>`; `redeem-weekly-pdf` turns it into a 120 s signed URL (link valid 7 days; PDFs are never attached or public).
   Every email has a one-click unsubscribe (`unsubscribe` function + `List-Unsubscribe` headers); the members page has a toggle too.

@@ -1,5 +1,5 @@
 /* Open World Ops members page: field guide library.
-   Paid members ($4.99/mo): unlimited PDF downloads here. Free account: ONE guide emailed each week (their pick,
+   Paid members ($4.99/mo): unlimited PDF downloads here. Free account: 5 guide downloads a week (resets Monday), plus ONE guide emailed each week (their pick,
    or the newest they haven't had) + full-size cheat sheets on /cheatsheets.html. Account basics live in owo-auth.js. */
 (() => {
   const A = window.OWOAuth, C = A.C, { $, $$, esc, notice, open } = A;
@@ -36,9 +36,8 @@
   // The label on each guide button depends on who is looking.
   function actionLabel() {
     if (!A.configured()) return "Coming soon";
-    if (isMember()) return "Download";
-    if (A.session) return "Email me this one";
-    return "Get it free by email";
+    if (!A.session) return "Get it free by email";
+    return "Download";
   }
 
   function renderStatus() {
@@ -51,7 +50,7 @@
     $("#mock-tools").hidden = !A.mock;
     if (!A.configured()) {
       el.hidden = false;
-      el.innerHTML = `<b>Accounts are coming soon.</b> Preview every guide below. Free accounts will get one guide by email each week, and members can download any guide.`;
+      el.innerHTML = `<b>Accounts are coming soon.</b> Preview every guide below. Free accounts will get 5 guide downloads a week, and members can download any guide.`;
       tierBtns.forEach((b) => { b.disabled = true; b.textContent = "Coming soon"; });
       return;
     }
@@ -59,7 +58,7 @@
     unlBtn.disabled = !C.unlimitedCheckout; unlBtn.textContent = C.unlimitedCheckout ? "Become a member" : "Members coming soon";
     $$(".guide").forEach((c) => c.querySelector(".guide__got").hidden = !(A.status?.ok && !isMember() && A.status.weekly_pick === c.dataset.slug));
     if (!A.session) {
-      el.hidden = false; el.innerHTML = `Sign up free to get <b>one field guide by email every week</b> and download the full-size cheat sheets. Already have an account? <a href="#" data-action="login">Log in</a>.`;
+      el.hidden = false; el.innerHTML = `Sign up free to download <b>5 field guides a week</b> and the full-size cheat sheets. Already have an account? <a href="#" data-action="login">Log in</a>.`;
       freeBtn.disabled = false; freeBtn.textContent = "Sign up free";
       return;
     }
@@ -81,23 +80,25 @@
       return;
     }
     const next = A.fmtWhen(s.next_weekly_at);
+    const lim = s.free_guide_limit ?? 5;
+    const left = s.free_guides_remaining ?? lim;
+    const resets = s.free_guides_reset_at ? A.fmtDate(s.free_guides_reset_at) : "Monday";
     const pick = s.weekly_pick ? `Your pick: <b>${esc(titleOf(s.weekly_pick))}</b> <a href="#" data-action="clear-pick">Use the newest instead</a>`
-                               : `No pick yet, so you'll get the <b>newest guide you haven't had</b>. Tap “Email me this one” on any guide to choose.`;
-    el.innerHTML = `<span class="tag">Free</span> ` + (s.weekly_email
-      ? `Your free weekly guide arrives by email <b>${esc(next)}</b>.<br>${pick}`
+                               : `No pick yet, so you'll get the <b>newest guide you haven't had</b>.`;
+    el.innerHTML = `<span class="tag">Free</span> <b>${left} of ${lim}</b> free guide downloads left this week · resets ${esc(resets)}.<br>` + (s.weekly_email
+      ? `Your free weekly guide arrives by email <b>${esc(next)}</b>. ${pick}`
       : `Weekly guide emails are <b>off</b>.`) +
       `<br><label class="check status__check"><input type="checkbox" id="weekly-toggle" ${s.newsletter_opt_in ? "checked" : ""}> Email me my free weekly guide + new PDF alerts</label>` +
       (s.last_weekly_slug ? `<span class="status__last">Last sent: ${esc(titleOf(s.last_weekly_slug))}</span>` : "") +
-      (C.unlimitedCheckout ? ` <a href="#" data-action="unlimited">Become a member to download any guide now</a>` : "") +
+      (C.unlimitedCheckout ? ` <a href="#" data-action="unlimited">Become a member to download any guide, any time</a>` : "") +
       (s.has_billing ? ` · <a href="#" data-action="manage">Manage subscription</a>` : "");
   }
 
   async function guideAction(slug) {
     if (!A.configured()) return;
-    if (!A.session) return A.requireAccount(`Create a free account and we'll email you one field guide every week, including “${titleOf(slug)}” if you pick it.`, () => guideAction(slug));
+    if (!A.session) return A.requireAccount(`Create a free account to download 5 field guides a week, including “${titleOf(slug)}”.`, () => guideAction(slug));
     if (!A.status?.ok) return notice("Please confirm your email first (check your inbox), then try again.", "err");
-    if (isMember()) return download(slug);
-    return pickWeekly(slug);
+    return download(slug);
   }
 
   async function pickWeekly(slug) {
@@ -113,8 +114,17 @@
     const btns = $$(`[data-dl="${slug}"]`); btns.forEach((b) => { b.disabled = true; b.textContent = "Getting it…"; });
     const r = await A.invoke("get-guide-url", { slug });
     btns.forEach((b) => { b.disabled = false; b.textContent = actionLabel(); });
-    if (r?.ok && r.url) { notice(`Downloading “${r.title}”.`, "ok"); location.href = r.url; return; }
-    if (r?.code === "members_only") { $("#members-pick").dataset.slug = slug; return open("#dlg-members"); }
+    if (r?.ok && r.url) {
+      notice(r.remaining == null ? `Downloading “${r.title}”.` : `Downloading “${r.title}”. ${r.remaining} of ${r.limit} free downloads left this week.`, "ok");
+      if (r.remaining != null) A.refresh();
+      location.href = r.url; return;
+    }
+    if (r?.code === "limit" || r?.code === "members_only") {
+      $("#members-pick").dataset.slug = slug;
+      $("#members-pick").hidden = !A.status?.weekly_email;
+      if (r.resets_at && $("#limit-reset")) $("#limit-reset").textContent = A.fmtDate(r.resets_at);
+      return open("#dlg-members");
+    }
     notice(r?.message || "Couldn't download that guide. Try again.", "err");
   }
 
@@ -152,7 +162,7 @@
   function newDrop(slug) {
     const g = guides.find((x) => x.slug === slug); if (!g) return;
     const card = document.getElementById("guide-" + slug); if (card) { card.classList.add("is-hit"); card.scrollIntoView({ block: "center" }); }
-    notice(isMember() ? `New guide: “${g.title}”. Tap Download.` : `New guide: “${g.title}”. Tap “Email me this one” to make it your Monday pick. Members can download it right now.`, "ok");
+    notice(isMember() ? `New guide: “${g.title}”. Tap Download.` : `New guide: “${g.title}”. Tap Download to grab it (free accounts get 5 downloads a week).`, "ok");
   }
 
   function peek(slug) {
