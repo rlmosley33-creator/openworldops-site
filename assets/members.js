@@ -58,7 +58,7 @@
     unlBtn.disabled = !C.unlimitedCheckout; unlBtn.textContent = C.unlimitedCheckout ? "Become a member" : "Members coming soon";
     $$(".guide").forEach((c) => c.querySelector(".guide__got").hidden = !(A.status?.ok && !isMember() && A.status.weekly_pick === c.dataset.slug));
     if (!A.session) {
-      el.hidden = false; el.innerHTML = `Sign up free to download <b>5 field guides a week</b> and the full-size cheat sheets. Already have an account? <a href="#" data-action="login">Log in</a>.`;
+      el.hidden = false; el.innerHTML = `Sign up free to download <b>5 field guides a week</b> and get a random guide emailed to you. Cheat sheets are free for everyone. Already have an account? <a href="#" data-action="login">Log in</a>.`;
       freeBtn.disabled = false; freeBtn.textContent = "Sign up free";
       return;
     }

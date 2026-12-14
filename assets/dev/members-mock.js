@@ -1,7 +1,8 @@
 // LOCAL PREVIEW ONLY (loaded only on localhost with ?mock=1). Fakes Supabase + Stripe in localStorage
 // with the same rules as the real backend, so the pages can be clicked through before the backend exists.
-// Rules mirrored: previews public; free account = full-size cheat sheets; paid = unlimited guide PDFs on the site;
-// free = ONE guide emailed each Monday (their pick, else newest not yet sent); unsubscribe = no email.
+// Rules mirrored (Dec 14 2026): cheat sheets = free, unlimited full-size downloads for everyone, no account;
+// free account = 5 guide PDF downloads a week on the site (resets Monday) + ONE random guide emailed at sign-up (not counted);
+// paid = unlimited guide PDFs on the site; free also = ONE guide emailed each Monday; unsubscribe = no email.
 (() => {
   const K = "owo-mock-db";
   const load = () => JSON.parse(localStorage.getItem(K) || '{"users":{},"dl":[],"sheetDl":[],"sends":[],"session":null}');
@@ -15,10 +16,14 @@
     const day = (p.getDay() + 6) % 7; const m = new Date(p); m.setHours(8, 0, 0, 0); m.setDate(p.getDate() - day);
     if (p >= m) m.setDate(m.getDate() + 7); return new Date(m.getTime() + off).toISOString();
   };
+  const weekStart = () => { const p = new Date(new Date().toLocaleString("en-US", { timeZone: "America/Los_Angeles" })); const day = (p.getDay() + 6) % 7; p.setHours(0, 0, 0, 0); p.setDate(p.getDate() - day); return p.getTime() - (new Date(new Date().toLocaleString("en-US", { timeZone: "America/Los_Angeles" })) - new Date()); };
+  const usedThisWeek = (d, u) => d.dl.filter((x) => x.u === u.id && (x.src || "site") === "site" && new Date(x.t).getTime() >= weekStart()).length;
   const status = (d, u) => {
-    const sent = d.sends.filter((x) => x.u === u.id).sort((a, b) => b.t.localeCompare(a.t))[0];
+    const sent = d.sends.filter((x) => x.u === u.id && !x.gift).sort((a, b) => b.t.localeCompare(a.t))[0];
     const paid = u.membership === "unlimited";
-    return { ok: true, first_name: u.meta.first_name, membership: u.membership, can_download_sheets: true, can_download_guides: paid,
+    const used = usedThisWeek(d, u);
+    return { ok: true, first_name: u.meta.first_name, membership: u.membership, can_download_sheets: true, can_download_guides: paid || used < 5,
+      free_guide_limit: 5, free_guides_used: paid ? null : used, free_guides_remaining: paid ? null : Math.max(5 - used, 0), free_guides_reset_at: new Date(weekStart() + 7 * 864e5).toISOString(),
       weekly_email: u.optIn !== false && !paid, weekly_pick: u.pick || null, next_weekly_at: nextMonday8(), last_weekly_slug: sent?.s || null,
       cancel_at_period_end: !!u.cancelAt, renews_or_ends_at: u.paidUntil || null, has_billing: !!u.cus, newsletter_opt_in: u.optIn !== false };
   };
@@ -30,7 +35,12 @@
       async signUp({ email, password, options }) {
         const d = load(); if (Object.values(d.users).some((u) => u.email === email)) return { error: { message: "User already registered" } };
         const id = crypto.randomUUID(); d.users[id] = { id, email, password, meta: options.data, membership: "free", optIn: !!options.data.newsletter_opt_in, confirmed: new Date().toISOString() };
-        d.session = id; save(d); return { data: { session: sess(d.users[id]) } };
+        d.session = id;
+        const guides = (await (await fetch("/members/guides.json")).json()).guides;   // sign-up gift: one random guide, emailed
+        const g = guides[Math.floor(Math.random() * guides.length)]; const token = crypto.randomUUID();
+        d.sends.push({ u: id, s: g.slug, token, t: new Date().toISOString(), gift: true });
+        d.giftLog = (d.giftLog || []).concat(`MOCK EMAIL to ${email}: "Your free Open World Ops guide: ${g.title}". Link: members.html?mock=1&pdf=${token}`);
+        save(d); return { data: { session: sess(d.users[id]) } };
       },
       async signInWithPassword({ email, password }) {
         const d = load(); const u = Object.values(d.users).find((x) => x.email === email && x.password === password);
@@ -73,7 +83,7 @@
       const d = load(); const u = me(d); if (!u) return "Log in first.";
       const st = status(d, u); if (!st.weekly_email) return u.membership === "unlimited" ? "Members aren't in the free weekly email." : "You're unsubscribed, so no email is sent.";
       const guides = (await (await fetch("/members/guides.json")).json()).guides;
-      const had = d.sends.filter((x) => x.u === u.id).map((x) => x.s);
+      const had = d.sends.filter((x) => x.u === u.id && !x.gift).map((x) => x.s);
       let slug = u.pick && guides.some((g) => g.slug === u.pick) && !had.includes(u.pick) ? u.pick : null;
       if (!slug) slug = guides.filter((g) => !had.includes(g.slug)).sort((a, b) => num(b.slug) - num(a.slug))[0]?.slug;
       if (!slug) return "Nothing left to send: you've had every guide.";
@@ -100,15 +110,16 @@
           const s = d.sends.find((x) => x.token === body.token);
           return { data: s ? { ok: true, title: s.s, url: "#mock-weekly-download-" + s.s } : { ok: false, message: "That link isn't valid." } };
         }
+        if (fn === "get-cheatsheet-url") {   // free and unlimited for everyone, signed in or not
+          d.sheetDl.push({ u: u ? u.id : null, s: body.slug, t: new Date().toISOString() }); save(d);
+          return { data: { ok: true, title: body.slug, url: "#mock-sheet-download-" + body.slug } };
+        }
         if (!u) return { data: { ok: false, code: "auth", message: "Please log in first." } };
         if (fn === "get-guide-url") {
-          if (u.membership !== "unlimited") return { data: { ok: false, code: "members_only", message: "Field guide PDFs on the site are for members. Free accounts get one guide by email every week." } };
-          d.dl.push({ u: u.id, s: body.slug, t: new Date().toISOString() }); save(d);
-          return { data: { ok: true, title: body.slug, url: "#mock-download-" + body.slug } };
-        }
-        if (fn === "get-cheatsheet-url") {
-          d.sheetDl.push({ u: u.id, s: body.slug, t: new Date().toISOString() }); save(d);
-          return { data: { ok: true, title: body.slug, url: "#mock-sheet-download-" + body.slug } };
+          const paid = u.membership === "unlimited"; const used = usedThisWeek(d, u);
+          if (!paid && used >= 5) return { data: { ok: false, code: "limit", used, remaining: 0, limit: 5, resets_at: new Date(weekStart() + 7 * 864e5).toISOString(), message: "You've used all 5 free guide downloads for this week. They reset Monday. Become a member for $4.99/mo to download any guide, any time." } };
+          d.dl.push({ u: u.id, s: body.slug, t: new Date().toISOString(), src: "site" }); save(d);
+          return { data: paid ? { ok: true, title: body.slug, url: "#mock-download-" + body.slug } : { ok: true, title: body.slug, url: "#mock-download-" + body.slug, used: used + 1, remaining: 4 - used, limit: 5 } };
         }
         if (fn === "create-checkout-session") {
           if (!confirm("MOCK Stripe Checkout (test mode): pay $4.99/mo with test card 4242 4242 4242 4242?")) return { data: { message: "Checkout canceled." } };

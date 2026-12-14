@@ -1,6 +1,7 @@
 /* Open World Ops cheat sheets: home tiles + map pins (body[data-sheets="home"]) and the full gallery
    (body[data-sheets="gallery"]). Data: /library.json (written by tools/add_cheatsheet.py).
-   Public: thumbnails + a 540px preview. Full-size download needs a free account (get-cheatsheet-url, private bucket). */
+   Public: thumbnails + a 540px preview. Full-size downloads are free and unlimited for everyone, no account needed
+   (get-cheatsheet-url signs a short-lived link to the private bucket). */
 (() => {
   const mode = document.body.dataset.sheets;
   const esc = (t) => String(t ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -20,10 +21,8 @@
   const lb = $("#lightbox");
   function saveState() {
     const dl = $("#lightbox-dl"), a = A();
-    if (!a) { dl.textContent = "Free download"; return; }       // home: sends to the gallery page, which handles the account
-    if (!a.configured()) { dl.disabled = true; dl.textContent = "Free accounts coming soon"; return; }
     dl.disabled = false;
-    dl.textContent = a.signedIn() ? "Download full size" : "Free download";
+    dl.textContent = "Free download";
   }
   function show(i) {
     if (!view.length) return;
@@ -51,18 +50,16 @@
     const slug = $("#lightbox-dl").dataset.slug, s = SHEETS.find((x) => x.slug === slug);
     const a = A();
     if (a?.init) await a.init();
-    if (!a) { location.href = `/cheatsheets.html?save=${encodeURIComponent(slug)}`; return; }
-    if (!a.configured()) return;
-    const go = async () => {
-      const btn = $("#lightbox-dl"); btn.disabled = true; btn.textContent = "Getting it…";
-      const r = await a.invoke("get-cheatsheet-url", { slug });
-      saveState();
-      if (r?.ok && r.url) { a.notice(`Downloading “${s.title}” (full size).`, "ok"); location.href = r.url; return; }
-      lb.close(); a.notice(r?.message || "Couldn't download that sheet. Try again.", "err");
-    };
-    if (!a.session) { lb.close(); a.requireAccount(`Create a free account to download the full-size “${s.title}” cheat sheet.`, () => { openSlug(slug); go(); }); return; }
-    if (!a.status?.ok) { lb.close(); a.notice("Please confirm your email first (check your inbox), then try again.", "err"); return; }
-    go();
+    if (!a?.sb) { noticeSheet("Downloads aren't available right now. Try again in a minute."); return; }
+    const btn = $("#lightbox-dl"); btn.disabled = true; btn.textContent = "Getting it…";
+    const r = await a.invoke("get-cheatsheet-url", { slug });
+    saveState();
+    if (r?.ok && r.url) { a.notice(`Downloading “${s.title}” (full size).`, "ok"); location.href = r.url; return; }
+    noticeSheet(r?.message || "Couldn't download that sheet. Try again.");
+  }
+  function noticeSheet(msg) {
+    const a = A();
+    if (a?.notice) { lb.close(); a.notice(msg, "err"); } else alert(msg);
   }
   $("#lightbox-dl").addEventListener("click", downloadFull);
   $(".lightbox__close").onclick = () => lb.close();

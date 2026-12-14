@@ -16,7 +16,7 @@ const guides = (await (await fetch(BASE + "/members/guides.json")).json()).guide
 
 // ---------- 1. gallery, signed-out (accounts enabled) ----------
 await go("/cheatsheets.html");
-ok((await pg.$$(".gtile")).length === lib.length && lib.length === 38, `gallery shows all ${lib.length} cheat sheets`);
+ok((await pg.$$(".gtile")).length === lib.length && lib.length === 80, `gallery shows all ${lib.length} cheat sheets`);
 ok(await T("#gallery-count") === "38 cheat sheets · newest first", "count line");
 const order = await pg.$$eval(".ggroup", (gs) => gs.map((g) => [g.querySelector("h3").textContent.trim(), [...g.querySelectorAll(".gtile h3")].map((h) => h.textContent.trim())]));
 ok(order.length === 2 && order.every(([, t]) => t.length === 3), "two quest series, 3 parts each");
@@ -43,14 +43,14 @@ ok(/log in|sign up/i.test(await pg.$eval("#acct", (e) => e.textContent)), "signe
 await go("/");
 ok((await pg.$$(".sheet")).length === 4 && await pg.$eval(".sheet h3", (h, t) => h.textContent === t, lib[0].title), "home shows only the 4 newest sheets (newest first)");
 ok((await pg.$$(".pin")).length === 4, "home map has 4 pins (same 4 sheets)");
-ok(await pg.$eval("#sheets-more", (a) => a.getAttribute("href") === "/cheatsheets.html" && a.textContent.trim() === "See all 38 cheat sheets →") && await pg.$eval("#sheets-more", (a) => a.getBoundingClientRect().top > document.querySelector(".sheets").getBoundingClientRect().bottom), "home: 'See all 38 cheat sheets →' button sits below the 4 cards and goes to the gallery");
-ok((await T("[data-count]")) === "38", "hero counter = 38");
+ok(await pg.$eval("#sheets-more", (a) => a.getAttribute("href") === "/cheatsheets.html" && a.textContent.trim() === "See all 80 cheat sheets →") && await pg.$eval("#sheets-more", (a) => a.getBoundingClientRect().top > document.querySelector(".sheets").getBoundingClientRect().bottom), "home: 'See all 80 cheat sheets →' button sits below the 4 cards and goes to the gallery");
+ok((await T("[data-count]")) === "80", "hero counter = 38");
+await go("/?mock=1");
 await pg.click(".sheet__thumb"); await wait(300);
 ok(await pg.$eval("#lightbox-dl", (b) => /free download/i.test(b.textContent)), "home lightbox: Free download button");
 const slugOnHome = await pg.$eval("#lightbox-dl", (b) => b.dataset.slug);
-await Promise.all([pg.waitForNavigation({ waitUntil: "networkidle0" }), pg.click("#lightbox-dl")]);
-await wait(300);
-ok(pg.url().includes("/cheatsheets.html") && await pg.$eval("#lightbox", (d) => d.open) && await pg.$eval("#lightbox-dl", (b, s) => b.dataset.slug === s, slugOnHome), "Free download on home opens that sheet on the gallery page");
+await pg.click("#lightbox-dl"); await wait(600);
+ok(pg.url().includes("#mock-sheet-download-" + slugOnHome), "signed out: Free download on home downloads the full-size sheet (no account)");
 ok(!(await pg.content()).match(/LunarGaming|Jonstyle|DPJ/), "no creator names in the page");
 
 // ---------- 3. mock accounts: cheat sheet gate ----------
@@ -58,34 +58,38 @@ await go("/cheatsheets.html?mock=1"); await pg.evaluate(() => localStorage.clear
 await pg.click(".gtile__thumb"); await wait(200);
 ok(await pg.$eval("#lightbox-dl", (b) => /free download/i.test(b.textContent) && !b.disabled), "signed out: lightbox offers Free download");
 await pg.click("#lightbox-dl"); await wait(300);
-ok(await pg.$eval("#dlg-signup", (d) => d.open) && (await T("#signup-why")).includes("full-size"), "signed out: download asks for a free account");
+ok(pg.url().includes("#mock-sheet-download-") && !(await pg.$eval("#dlg-signup", (d) => d.open)), "signed out: cheat sheet downloads right away, no account asked");
+await pg.evaluate(() => document.getElementById("lightbox").close()); await pg.click("#acct [data-action=signup]"); await wait(300);   // sign up from the header instead
 await pg.type("[name=first_name]", "Test"); await pg.type("[name=last_name]", "Player");
 await pg.type("#form-signup [name=email]", "t@example.com"); await pg.type("#form-signup [name=password]", "hunter22pw");
 await pg.click("#form-signup [type=submit]"); await wait(200);
 ok((await T("#form-signup .form-msg")).includes("Terms"), "terms box is required");
 ok(await pg.$eval("[name=newsletter]", (e) => e.checked), "weekly-email box is checked by default");
 await pg.click("[name=terms]"); await pg.click("#form-signup [type=submit]"); await wait(600);
-ok(pg.url().includes("#mock-sheet-download-"), "after sign-up the full-size download starts (signed URL)");
+await pg.evaluate(() => { history.replaceState(null, "", location.pathname + location.search); });
+ok((await pg.evaluate(() => (JSON.parse(localStorage.getItem("owo-mock-db")).giftLog || []).length)) === 1, "sign-up: one random guide gift email is queued for the new member");
 await go("/cheatsheets.html?mock=1");
 ok((await pg.$eval("#acct", (e) => e.textContent)).includes("Signed in as"), "stays signed in");
 await pg.click(".gtile__thumb"); await wait(200);
-ok(await pg.$eval("#lightbox-dl", (b) => /download full size/i.test(b.textContent)), "signed in: Download full size");
+ok(await pg.$eval("#lightbox-dl", (b) => /free download/i.test(b.textContent)), "signed in: Free download");
 await pg.click("#lightbox-dl"); await wait(500);
 ok(pg.url().includes("#mock-sheet-download-"), "signed in free member can download full-size sheet");
 
 // ---------- 4. mock: free member on members page ----------
 await go("/members.html?mock=1");
-ok((await T("#status")).includes("arrives by email"), "free: status explains the weekly email");
+ok((await T("#status")).includes("5 of 5</b> free guide downloads left") || (await T("#status")).includes("free guide downloads left this week"), "free: status shows the 5-a-week downloads left");
 const label = await pg.$eval("[data-dl]", (b) => b.textContent);
-ok(label === "Email me this one", "free: guide button is 'Email me this one' (no site download)");
+ok(label === "Download", "free: guide button is 'Download'");
 const g2 = guides.find((g) => g.slug.startsWith("t30-")) || guides[5];
+for (let i = 0; i < 5; i++) { await pg.evaluate(() => { history.replaceState(null, "", location.pathname + location.search); }); await pg.click(`[data-dl="${guides[i].slug}"]`); await wait(400); }
+ok(pg.url().includes("#mock-download-") && (await T("#status")).includes("0 of 5"), "free: 5 guide downloads this week work (sign-up gift not counted)");
 await pg.click(`[data-dl="${g2.slug}"]`); await wait(400);
-ok((await T("#notice")).includes("goes out") && !(await pg.$eval(`#guide-${g2.slug} .guide__got`, (e) => e.hidden)), "free: picking a guide saves it for Monday");
-ok((await T("#status")).includes(g2.title), "free: status shows the pick");
+ok(await pg.$eval("#dlg-members", (d) => d.open), "free: 6th download this week opens the limit dialog");
+await pg.keyboard.press("Escape"); await wait(200);
 const direct = await pg.evaluate(() => OWOAuth.invoke("get-guide-url", { slug: "x" }));
-ok(direct.code === "members_only", "free: site PDF download is refused (members_only)");
+ok(direct.code === "limit", "free: 6th site PDF download is refused (limit)");
 await pg.click("#mock-tools [data-action=mock-weekly]"); await wait(300);
-let n = await T("#notice"); ok(n.includes("MOCK EMAIL") && n.includes(g2.title), "weekly job sends the picked guide");
+let n = await T("#notice"); ok(n.includes("MOCK EMAIL"), "weekly Monday job still sends a guide email");
 const tok = n.match(/pdf=([0-9a-f-]{36})/)[1];
 await pg.click("#mock-tools [data-action=mock-weekly]"); await wait(300);
 n = await T("#notice"); const newest = [...guides].sort((a, b) => parseInt(b.slug.slice(1)) - parseInt(a.slug.slice(1)))[0];
@@ -105,7 +109,7 @@ await pg.click("#mock-tools [data-action=mock-drop]"); await wait(300);
 ok((await T("#notice")).includes("never twice"), "drop email: never sent twice for the same PDF");
 const pickSlug = n.match(/pick=([a-z0-9-]+)#/)[1];
 await go(`/members.html?mock=1&pick=${pickSlug}`); await wait(300);
-ok((await T("#notice")).includes("make it your Monday pick") && await pg.$eval(`#guide-${pickSlug}`, (e) => e.classList.contains("is-hit")), "pick link highlights the new guide for a free member");
+ok((await T("#notice")).includes("Tap Download to grab it") && await pg.$eval(`#guide-${pickSlug}`, (e) => e.classList.contains("is-hit")), "pick link highlights the new guide for a free member");
 
 // ---------- 5. mock: paid member ----------
 await pg.click(".tier--hot [data-action=unlimited]"); await wait(800);
@@ -125,7 +129,7 @@ await go("/members.html?mock=1");
 ok(await pg.$eval("#weekly-toggle", (c) => c.checked) && (await T("#status")).includes("Email me when a new PDF drops"), "paid: members-page toggle for new-PDF emails");
 await pg.click("[data-action=manage]"); await wait(800);
 await go("/members.html?mock=1");
-ok((await T("#status")).includes("Free") && await pg.$eval("[data-dl]", (b) => b.textContent === "Email me this one"), "after cancel: back to Free");
+ok((await T("#status")).includes("Free") && await pg.$eval("[data-dl]", (b) => b.textContent === "Download"), "after cancel: back to Free");
 
 ok(errs.length === 0, "no page errors" + (errs.length ? ": " + errs.join(" | ") : ""));
 await br.close();

@@ -18,9 +18,9 @@ Static HTML/CSS/JS. Preview: `cd /workspace/owo-site && python3 -m http.server 8
 ## Who gets what
 | | Cheat sheets | Field guide PDFs |
 |---|---|---|
-| Anyone | thumbnail + 540px preview | cover + sample page preview |
-| Free account | full-size download | **5 guide downloads a week** (resets Monday), plus one guide emailed every Monday (their pick, else newest they haven't had) |
-| Member ($4.99/mo) | full-size download | unlimited downloads on the site |
+| Anyone | thumbnail + 540px preview + **free, unlimited full-size downloads (no account)** | cover + sample page preview |
+| Free account | same | **5 guide downloads a week** (resets Monday) + one random guide emailed at sign-up, plus one guide emailed every Monday (their pick, else newest they haven't had) |
+| Member ($4.99/mo) | same | unlimited downloads on the site |
 
 ## Next-game poll
 Members (free or paid accounts) vote on which game is featured next on the channel. GTA 6 stays the current mission. Results are public on the home page (`/#next-game`) and the members page (`/members.html#next-game`); one vote per confirmed account, changeable while the poll is open. Schema + RPCs: `backend/supabase/migrations/003_next_game_poll.sql` (`get_next_game_poll`, `cast_next_game_vote`). There is no vote-count threshold.
