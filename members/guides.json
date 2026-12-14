@@ -2,6 +2,16 @@
   "updated": "2026-12-13",
   "guides": [
     {
+      "slug": "t96-ghostbusters-car",
+      "title": "FREE GHOSTBUSTERS CAR",
+      "pages": 7,
+      "cover": "assets/guides/t96-ghostbusters-car-cover.webp",
+      "preview": "assets/guides/t96-ghostbusters-car-inside.webp",
+      "storage_path": "t96-ghostbusters-car.pdf",
+      "added": "2026-12-13",
+      "sort": -40
+    },
+    {
       "slug": "t95-red-hulk-kyle",
       "title": "KILL OR SPARE THE RED HULK",
       "pages": 7,
