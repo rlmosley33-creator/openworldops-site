@@ -1,6 +1,18 @@
 {
- "count": 78,
+ "count": 79,
  "sheets": [
+  {
+   "id": "t96",
+   "num": 96,
+   "slug": "t96-ghostbusters-car",
+   "title": "Free Ghostbusters Car · Ghosts Exposed Parkland",
+   "label": "Free Ghostbusters Car · Ghosts Exposed Parkland",
+   "where": "Fortuna St + Viola St · Capri (SE), Mariana County",
+   "category": "cars",
+   "series": null,
+   "sha": "808f5a2ae1a9",
+   "added": "2026-12-13"
+  },
   {
    "id": "t95",
    "num": 95,
