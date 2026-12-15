@@ -1,6 +1,22 @@
 {
- "count": 80,
+ "count": 81,
  "sheets": [
+  {
+   "id": "t98",
+   "num": 98,
+   "slug": "t98-all-cheats-p2",
+   "title": "GTA 6 Cheats · Weapon + Vehicle Codes",
+   "label": "GTA 6 Cheats · Weapon + Vehicle Codes",
+   "where": "Anywhere · Story mode after the credits",
+   "category": "weapons",
+   "series": {
+    "name": "All Cheats",
+    "part": 2,
+    "of": 2
+   },
+   "sha": "fa1474354bef",
+   "added": "2026-12-14"
+  },
   {
    "id": "t97",
    "num": 97,
