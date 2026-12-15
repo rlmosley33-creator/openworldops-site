@@ -1,6 +1,18 @@
 {
- "count": 81,
+ "count": 82,
  "sheets": [
+  {
+   "id": "t100",
+   "num": 100,
+   "slug": "t100-furry-no-paws-clause",
+   "title": "Secret Furry Mission · No Paws Clause",
+   "label": "Secret Furry Mission · No Paws Clause",
+   "where": "Miramar Dr, Crosstown · Chapter 3+, 9 PM-4 AM",
+   "category": "quests",
+   "series": null,
+   "sha": "063eaa27c256",
+   "added": "2026-12-15"
+  },
   {
    "id": "t98",
    "num": 98,
