@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "guides": [
+    {
+      "slug": "t100-furry-no-paws-clause",
+      "title": "THE SECRET FURRY MISSION NO PAWS CLAUSE",
+      "pages": 7,
+      "cover": "assets/guides/t100-furry-no-paws-clause-cover.webp",
+      "preview": "assets/guides/t100-furry-no-paws-clause-inside.webp",
+      "storage_path": "t100-furry-no-paws-clause.pdf",
+      "added": "2026-12-15",
+      "sort": -43
+    },
     {
       "slug": "t98-all-cheats-p2",
       "title": "GTA 6 CHEATS WEAPON + VEHICLE CODES",
