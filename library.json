@@ -1,5 +1,5 @@
 {
- "count": 82,
+ "count": 83,
  "sheets": [
   {
    "id": "t100",
@@ -11,6 +11,18 @@
    "category": "quests",
    "series": null,
    "sha": "063eaa27c256",
+   "added": "2026-12-15"
+  },
+  {
+   "id": "t99",
+   "num": 99,
+   "slug": "t99-jet-ski-dog",
+   "title": "Jet Ski Dog · Dog Island $1,218",
+   "label": "Jet Ski Dog · Dog Island $1,218",
+   "where": "Gambit Bay · W of Key Lento, Leonida Keys",
+   "category": "money",
+   "series": null,
+   "sha": "9e6ecd4f9270",
    "added": "2026-12-15"
   },
   {
