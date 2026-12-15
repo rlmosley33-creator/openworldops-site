@@ -2,6 +2,16 @@
   "updated": "2026-12-15",
   "guides": [
     {
+      "slug": "t99-jet-ski-dog",
+      "title": "THE JET SKI DOG FREE $1,218",
+      "pages": 7,
+      "cover": "assets/guides/t99-jet-ski-dog-cover.webp",
+      "preview": "assets/guides/t99-jet-ski-dog-inside.webp",
+      "storage_path": "t99-jet-ski-dog.pdf",
+      "added": "2026-12-15",
+      "sort": -44
+    },
+    {
       "slug": "t100-furry-no-paws-clause",
       "title": "THE SECRET FURRY MISSION NO PAWS CLAUSE",
       "pages": 7,
