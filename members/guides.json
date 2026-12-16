@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "guides": [
+    {
+      "slug": "t102-rare-donks",
+      "title": "4 RARE DONKS WHERE EACH ONE SITS",
+      "pages": 7,
+      "cover": "assets/guides/t102-rare-donks-cover.webp",
+      "preview": "assets/guides/t102-rare-donks-inside.webp",
+      "storage_path": "t102-rare-donks.pdf",
+      "added": "2026-12-16",
+      "sort": -46
+    },
     {
       "slug": "t101-rare-choppers",
       "title": "6 RARE CHOPPERS WHERE EACH ONE HIDES",
