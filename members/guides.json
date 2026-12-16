@@ -2,6 +2,16 @@
   "updated": "2026-12-15",
   "guides": [
     {
+      "slug": "t101-rare-choppers",
+      "title": "6 RARE CHOPPERS WHERE EACH ONE HIDES",
+      "pages": 7,
+      "cover": "assets/guides/t101-rare-choppers-cover.webp",
+      "preview": "assets/guides/t101-rare-choppers-inside.webp",
+      "storage_path": "t101-rare-choppers.pdf",
+      "added": "2026-12-15",
+      "sort": -45
+    },
+    {
       "slug": "t99-jet-ski-dog",
       "title": "THE JET SKI DOG FREE $1,218",
       "pages": 7,
