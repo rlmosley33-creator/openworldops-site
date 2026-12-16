@@ -1,6 +1,18 @@
 {
- "count": 83,
+ "count": 84,
  "sheets": [
+  {
+   "id": "t101",
+   "num": 101,
+   "slug": "t101-rare-choppers",
+   "title": "6 Rare Choppers · Where Each One Hides",
+   "label": "6 Rare Choppers · Where Each One Hides",
+   "where": "Hamlet · Thirsty Wolf · Salton · Grayson · Millport · Ambrosia",
+   "category": "cars",
+   "series": null,
+   "sha": "e6390c8d1723",
+   "added": "2026-12-15"
+  },
   {
    "id": "t100",
    "num": 100,
