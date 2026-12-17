@@ -2,6 +2,16 @@
   "updated": "2026-12-16",
   "guides": [
     {
+      "slug": "t103-rare-toppers",
+      "title": "6 RARE TOPPERS WHERE EACH ONE SITS",
+      "pages": 8,
+      "cover": "assets/guides/t103-rare-toppers-cover.webp",
+      "preview": "assets/guides/t103-rare-toppers-inside.webp",
+      "storage_path": "t103-rare-toppers.pdf",
+      "added": "2026-12-16",
+      "sort": -47
+    },
+    {
       "slug": "t102-rare-donks",
       "title": "4 RARE DONKS WHERE EACH ONE SITS",
       "pages": 7,
