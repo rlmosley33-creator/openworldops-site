@@ -1,6 +1,18 @@
 {
- "count": 85,
+ "count": 86,
  "sheets": [
+  {
+   "id": "t103",
+   "num": 103,
+   "slug": "t103-rare-toppers",
+   "title": "6 Rare Toppers · Where Each One Sits",
+   "label": "6 Rare Toppers · Where Each One Sits",
+   "where": "Key Lento · Grassrivers · South Kelly County · Port Gellhorn · Manifest Canyon",
+   "category": "cars",
+   "series": null,
+   "sha": "5ef08a189a69",
+   "added": "2026-12-16"
+  },
   {
    "id": "t102",
    "num": 102,
