@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "guides": [
+    {
+      "slug": "t104-rare-hot-rods",
+      "title": "8 RARE HOT RODS WHERE EACH ONE SITS",
+      "pages": 8,
+      "cover": "assets/guides/t104-rare-hot-rods-cover.webp",
+      "preview": "assets/guides/t104-rare-hot-rods-inside.webp",
+      "storage_path": "t104-rare-hot-rods.pdf",
+      "added": "2026-12-17",
+      "sort": -48
+    },
     {
       "slug": "t103-rare-toppers",
       "title": "6 RARE TOPPERS WHERE EACH ONE SITS",
