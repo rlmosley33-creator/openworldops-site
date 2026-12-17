@@ -1,6 +1,18 @@
 {
- "count": 86,
+ "count": 87,
  "sheets": [
+  {
+   "id": "t104",
+   "num": 104,
+   "slug": "t104-rare-hot-rods",
+   "title": "8 Rare Hot Rods · Where Each One Sits",
+   "label": "8 Rare Hot Rods · Where Each One Sits",
+   "where": "Bobcat Key · Watson Bay · Capri · Leaf Links · La Perle · Washington Beach · Waning Sands · N. Leonard County",
+   "category": "cars",
+   "series": null,
+   "sha": "eb69b813da39",
+   "added": "2026-12-17"
+  },
   {
    "id": "t103",
    "num": 103,
