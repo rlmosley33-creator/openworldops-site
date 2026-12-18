@@ -1,6 +1,18 @@
 {
- "count": 87,
+ "count": 88,
  "sheets": [
+  {
+   "id": "t105",
+   "num": 105,
+   "slug": "t105-emancipator-stallion",
+   "title": "Bulletproof Stallion · Secret Garage Code 120113",
+   "label": "Bulletproof Stallion · Secret Garage Code 120113",
+   "where": "Frogswater · loop road just west of Ambrosia",
+   "category": "cars",
+   "series": null,
+   "sha": "33b756994d9b",
+   "added": "2026-12-17"
+  },
   {
    "id": "t104",
    "num": 104,
