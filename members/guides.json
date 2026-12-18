@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "guides": [
+    {
+      "slug": "t106-belpoint-yacht-safe",
+      "title": "SECRET YACHT SAFE BELPOINT ISLAND \u00b7 CODE 731997",
+      "pages": 8,
+      "cover": "assets/guides/t106-belpoint-yacht-safe-cover.webp",
+      "preview": "assets/guides/t106-belpoint-yacht-safe-inside.webp",
+      "storage_path": "t106-belpoint-yacht-safe.pdf",
+      "added": "2026-12-18",
+      "sort": -50
+    },
     {
       "slug": "t105-emancipator-stallion",
       "title": "BULLETPROOF STALLION SECRET GARAGE \u00b7 CODE 120113",
