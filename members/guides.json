@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "guides": [
+    {
+      "slug": "t108-ghost-girl-haunted-car",
+      "title": "SAVE THE GHOST GIRL HAUNTED CAR \u00b7 FREE FOCUS BOOST",
+      "pages": 8,
+      "cover": "assets/guides/t108-ghost-girl-haunted-car-cover.webp",
+      "preview": "assets/guides/t108-ghost-girl-haunted-car-inside.webp",
+      "storage_path": "t108-ghost-girl-haunted-car.pdf",
+      "added": "2026-12-19",
+      "sort": -52
+    },
     {
       "slug": "t107-dawson-dam-reservoir",
       "title": "DRAIN KALAGA RESERVOIR DAWSON DAM \u00b7 SECRET PISTOL",
