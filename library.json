@@ -1,6 +1,18 @@
 {
- "count": 89,
+ "count": 90,
  "sheets": [
+  {
+   "id": "t107",
+   "num": 107,
+   "slug": "t107-dawson-dam-reservoir",
+   "title": "Drain Kalaga Reservoir · Dawson Dam",
+   "label": "Drain Kalaga Reservoir · Dawson Dam",
+   "where": "Dawson Dam · north end of Kalaga Reservoir, Lummox County",
+   "category": "weapons",
+   "series": null,
+   "sha": "e5d1e2a9c898",
+   "added": "2026-12-18"
+  },
   {
    "id": "t106",
    "num": 106,
