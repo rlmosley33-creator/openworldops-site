@@ -1,6 +1,18 @@
 {
- "count": 90,
+ "count": 91,
  "sheets": [
+  {
+   "id": "t108",
+   "num": 108,
+   "slug": "t108-ghost-girl-haunted-car",
+   "title": "Save the Ghost Girl · Haunted Car",
+   "label": "Save the Ghost Girl · Haunted Car",
+   "where": "Rockledge Rd (Lummox County) & Rita the Psychic (Grayson)",
+   "category": "quests",
+   "series": null,
+   "sha": "5f3947f14a97",
+   "added": "2026-12-19"
+  },
   {
    "id": "t107",
    "num": 107,
