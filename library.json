@@ -1,6 +1,18 @@
 {
- "count": 91,
+ "count": 92,
  "sheets": [
+  {
+   "id": "t109",
+   "num": 109,
+   "slug": "t109-nancy-crawler",
+   "title": "Free Nancy's Crawler · Spy Mystery",
+   "label": "Free Nancy's Crawler · Spy Mystery",
+   "where": "Cell Tower Hut (Manifest Canyon) & Nancy's Garage (shore NE of Grayson, Moreau coast)",
+   "category": "quests",
+   "series": null,
+   "sha": "470b0ac2e5d0",
+   "added": "2026-12-19"
+  },
   {
    "id": "t108",
    "num": 108,
