@@ -2,6 +2,16 @@
   "updated": "2026-12-18",
   "guides": [
     {
+      "slug": "t107-dawson-dam-reservoir",
+      "title": "DRAIN KALAGA RESERVOIR DAWSON DAM \u00b7 SECRET PISTOL",
+      "pages": 9,
+      "cover": "assets/guides/t107-dawson-dam-reservoir-cover.webp",
+      "preview": "assets/guides/t107-dawson-dam-reservoir-inside.webp",
+      "storage_path": "t107-dawson-dam-reservoir.pdf",
+      "added": "2026-12-18",
+      "sort": -51
+    },
+    {
       "slug": "t106-belpoint-yacht-safe",
       "title": "SECRET YACHT SAFE BELPOINT ISLAND \u00b7 CODE 731997",
       "pages": 8,
