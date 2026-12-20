@@ -1,6 +1,18 @@
 {
- "count": 94,
+ "count": 95,
  "sheets": [
+  {
+   "id": "t112",
+   "num": 112,
+   "slug": "t112-fathom-fr36-fastest-car",
+   "title": "Fathom FR36 · Fastest Car in GTA 6 (9.9 Max Speed)",
+   "label": "Fathom FR36 · Fastest Car in GTA 6 (9.9 Max Speed)",
+   "where": "Gellhorn Raceway drag strip (south of Port Gellhorn, Noon+) -> Stockyard Speedshop (Vice City)",
+   "category": "cars",
+   "series": null,
+   "sha": "7334b233da47",
+   "added": "2026-12-20"
+  },
   {
    "id": "t111",
    "num": 111,
