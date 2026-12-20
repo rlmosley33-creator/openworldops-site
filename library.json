@@ -1,6 +1,18 @@
 {
- "count": 93,
+ "count": 94,
  "sheets": [
+  {
+   "id": "t111",
+   "num": 111,
+   "slug": "t111-silent-hill-hotel",
+   "title": "Silent Hill Hotel · Safe Code 955214",
+   "label": "Silent Hill Hotel · Safe Code 955214",
+   "where": "Marbelle Hotel · NW 8th St, Crosstown (Vice City)",
+   "category": "quests",
+   "series": null,
+   "sha": "34e054cd7a87",
+   "added": "2026-12-20"
+  },
   {
    "id": "t110",
    "num": 110,
