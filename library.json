@@ -1,6 +1,18 @@
 {
- "count": 95,
+ "count": 96,
  "sheets": [
+  {
+   "id": "t113",
+   "num": 113,
+   "slug": "t113-manure-spreader-zero-cop-robbery",
+   "title": "Manure Spreader · Rob Stores Without Police in GTA 6",
+   "label": "Manure Spreader · Rob Stores Without Police in GTA 6",
+   "where": "Farms north of Belville (Leonard County) / Tractor Revenge encounter -> Street-facing Jewelry & Loan Stores",
+   "category": "money",
+   "series": null,
+   "sha": "74c9bbf32b00",
+   "added": "2026-12-21"
+  },
   {
    "id": "t112",
    "num": 112,
