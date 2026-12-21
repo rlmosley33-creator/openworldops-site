@@ -1,6 +1,18 @@
 {
- "count": 96,
+ "count": 97,
  "sheets": [
+  {
+   "id": "t114",
+   "num": 114,
+   "slug": "t114-capri-cops-by-invitation-only",
+   "title": "Capri Cops (By Invitation Only) · Secret Mission & CPD Moreland 850",
+   "label": "Capri Cops (By Invitation Only) · Secret Mission & CPD Moreland 850",
+   "where": "Beacon Circle pavilion in central Capri (Chapter 3+, outside Bean Machine)",
+   "category": "quests",
+   "series": null,
+   "sha": "5f9bfa2f3a7f",
+   "added": "2026-12-21"
+  },
   {
    "id": "t113",
    "num": 113,
