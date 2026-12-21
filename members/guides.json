@@ -2,6 +2,16 @@
   "updated": "2026-12-21",
   "guides": [
     {
+      "slug": "t114-capri-cops",
+      "title": "CAPRI COPS MISSION: BY INVITATION ONLY",
+      "pages": 7,
+      "cover": "assets/guides/t114-capri-cops-cover.webp",
+      "preview": "assets/guides/t114-capri-cops-inside.webp",
+      "storage_path": "t114-capri-cops.pdf",
+      "added": "2026-12-21",
+      "sort": -58
+    },
+    {
       "slug": "t113-manure-spreader",
       "title": "MANURE SPREADER ZERO-COP ROBBERIES",
       "pages": 8,
