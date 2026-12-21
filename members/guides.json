@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "guides": [
+    {
+      "slug": "t113-manure-spreader",
+      "title": "MANURE SPREADER ZERO-COP ROBBERIES",
+      "pages": 8,
+      "cover": "assets/guides/t113-manure-spreader-cover.webp",
+      "preview": "assets/guides/t113-manure-spreader-inside.webp",
+      "storage_path": "t113-manure-spreader.pdf",
+      "added": "2026-12-21",
+      "sort": -57
+    },
     {
       "slug": "t112-fathom-fr36",
       "title": "FASTEST CAR IN GTA 6 FATHOM FR36 \u00b7 9.9 MAX SPEED",
