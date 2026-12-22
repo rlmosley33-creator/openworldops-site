@@ -2,6 +2,16 @@
   "updated": "2026-12-22",
   "guides": [
     {
+      "slug": "t116-four-horsemen-p2",
+      "title": "FOUR HORSEMEN MYSTERY: EVERGREEN CABIN &amp; CODE 7304",
+      "pages": 8,
+      "cover": "assets/guides/t116-four-horsemen-p2-cover.webp",
+      "preview": "assets/guides/t116-four-horsemen-p2-inside.webp",
+      "storage_path": "t116-four-horsemen-p2.pdf",
+      "added": "2026-12-22",
+      "sort": -60
+    },
+    {
       "slug": "t115-four-horsemen-p1",
       "title": "FOUR HORSEMEN MYSTERY: BOTH SECRET EMAILS",
       "pages": 8,
