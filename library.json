@@ -1,6 +1,22 @@
 {
- "count": 97,
+ "count": 98,
  "sheets": [
+  {
+   "id": "t115",
+   "num": 115,
+   "slug": "t115-four-horsemen-mystery-part-1-both-secret-emails",
+   "title": "Four Horsemen Mystery (Part 1/2) · Both Secret Emails",
+   "label": "Four Horsemen Mystery (Part 1/2) · Both Secret Emails",
+   "where": "Underwater BURG Facility (W of Mile Zero) + Poppers Convenience (Watson Bay) · After Ch. 2",
+   "category": "quests",
+   "series": {
+    "name": "Four Horsemen Mystery",
+    "part": 1,
+    "of": 2
+   },
+   "sha": "835489fffe85",
+   "added": "2026-12-22"
+  },
   {
    "id": "t114",
    "num": 114,
