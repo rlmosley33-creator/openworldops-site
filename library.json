@@ -1,6 +1,18 @@
 {
- "count": 99,
+ "count": 100,
  "sheets": [
+  {
+   "id": "t117",
+   "num": 117,
+   "slug": "t117-the-final-flush-permanent-max-stamina",
+   "title": "The Final Flush · Free Permanent Max Stamina + Gate Bug Fix",
+   "label": "The Final Flush · Free Permanent Max Stamina + Gate Bug Fix",
+   "where": "Public Restroom QR (WAiNK) → Frank's Waffles (Tequesta, Night) · Ch. 1+",
+   "category": "quests",
+   "series": null,
+   "sha": "5f95d72096c1",
+   "added": "2026-12-23"
+  },
   {
    "id": "t116",
    "num": 116,
