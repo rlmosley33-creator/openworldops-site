@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "guides": [
+    {
+      "slug": "t117-final-flush",
+      "title": "THE FINAL FLUSH: FREE PERMANENT MAX STAMINA",
+      "pages": 8,
+      "cover": "assets/guides/t117-final-flush-cover.webp",
+      "preview": "assets/guides/t117-final-flush-inside.webp",
+      "storage_path": "t117-final-flush.pdf",
+      "added": "2026-12-23",
+      "sort": -61
+    },
     {
       "slug": "t116-four-horsemen-p2",
       "title": "FOUR HORSEMEN MYSTERY: EVERGREEN CABIN &amp; CODE 7304",
