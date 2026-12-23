@@ -2,6 +2,16 @@
   "updated": "2026-12-23",
   "guides": [
     {
+      "slug": "t118-pet-cemetery",
+      "title": "PET CEMETERY: THE GHOST BLACK CAT OF GRAYSON",
+      "pages": 7,
+      "cover": "assets/guides/t118-pet-cemetery-cover.webp",
+      "preview": "assets/guides/t118-pet-cemetery-inside.webp",
+      "storage_path": "t118-pet-cemetery.pdf",
+      "added": "2026-12-23",
+      "sort": -62
+    },
+    {
       "slug": "t117-final-flush",
       "title": "THE FINAL FLUSH: FREE PERMANENT MAX STAMINA",
       "pages": 8,
