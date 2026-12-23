@@ -1,6 +1,18 @@
 {
- "count": 100,
+ "count": 101,
  "sheets": [
+  {
+   "id": "t118",
+   "num": 118,
+   "slug": "t118-pet-cemetery-ghost-black-cat",
+   "title": "Pet Cemetery · Ghost Black Cat Easter Egg",
+   "label": "Pet Cemetery · Ghost Black Cat Easter Egg",
+   "where": "Grayson (Lummox County) · Benson Rentals office · Pet Cemetery · After 9 PM",
+   "category": "quests",
+   "series": null,
+   "sha": "9abd7eb13092",
+   "added": "2026-12-23"
+  },
   {
    "id": "t117",
    "num": 117,
