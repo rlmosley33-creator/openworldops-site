@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "guides": [
+    {
+      "slug": "t119-shark-knife",
+      "title": "LEGENDARY SHARK KNIFE: SAINT ATTAWAY UNDERWATER TRENCH",
+      "pages": 7,
+      "cover": "assets/guides/t119-shark-knife-cover.webp",
+      "preview": "assets/guides/t119-shark-knife-inside.webp",
+      "storage_path": "t119-shark-knife.pdf",
+      "added": "2026-12-24",
+      "sort": -63
+    },
     {
       "slug": "t118-pet-cemetery",
       "title": "PET CEMETERY: THE GHOST BLACK CAT OF GRAYSON",
