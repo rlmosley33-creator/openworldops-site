@@ -1,6 +1,18 @@
 {
- "count": 102,
+ "count": 103,
  "sheets": [
+  {
+   "id": "t120",
+   "num": 120,
+   "slug": "t120-freddie-gibbs-bunker-hurricanes",
+   "title": "Freddie Gibbs Bunker · Unlock Hurricanes",
+   "label": "Freddie Gibbs Bunker · Unlock Hurricanes",
+   "where": "North Shore of Lake Leonida · North Leonard County",
+   "category": "quests",
+   "series": null,
+   "sha": "f3148bc99d41",
+   "added": "2026-12-24"
+  },
   {
    "id": "t119",
    "num": 119,
