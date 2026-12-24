@@ -1,6 +1,18 @@
 {
- "count": 101,
+ "count": 102,
  "sheets": [
+  {
+   "id": "t119",
+   "num": 119,
+   "slug": "t119-legendary-shark-knife-underwater-trench",
+   "title": "Legendary Shark Knife · Underwater Shark Cage & Bonus Meteorite",
+   "label": "Legendary Shark Knife · Underwater Shark Cage & Bonus Meteorite",
+   "where": "North of Saint Attaway Islands (East Lummox County) · Deep Underwater Trench · Scuba Gear",
+   "category": "weapons",
+   "series": null,
+   "sha": "8d54cd064801",
+   "added": "2026-12-24"
+  },
   {
    "id": "t118",
    "num": 118,
