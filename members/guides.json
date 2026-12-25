@@ -2,6 +2,16 @@
   "updated": "2026-12-25",
   "guides": [
     {
+      "slug": "t122-swamp-secrets",
+      "title": "SWAMP PYTHON AND THE PILOT'S NOTE: PHONE, PLANE, AND HOUSES",
+      "pages": 7,
+      "cover": "assets/guides/t122-swamp-secrets-cover.webp",
+      "preview": "assets/guides/t122-swamp-secrets-inside.webp",
+      "storage_path": "t122-swamp-secrets.pdf",
+      "added": "2026-12-25",
+      "sort": -66
+    },
+    {
       "slug": "t121-missable-missions",
       "title": "THE 6 MISSABLE MISSIONS: AND EXACTLY WHEN THEY EXPIRE",
       "pages": 7,
