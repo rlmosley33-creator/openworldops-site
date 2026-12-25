@@ -1,6 +1,18 @@
 {
- "count": 104,
+ "count": 105,
  "sheets": [
+  {
+   "id": "t122",
+   "num": 122,
+   "slug": "t122-swamp-secrets",
+   "title": "GTA 6 Swamp Secrets · Python, Crashed Plane, Pilot's Note",
+   "label": "GTA 6 Swamp Secrets · Python, Crashed Plane, Pilot's Note",
+   "where": "Grassrivers Swamp · Free Roam",
+   "category": "quests",
+   "series": null,
+   "sha": "561562d1f56c",
+   "added": "2026-12-25"
+  },
   {
    "id": "t121",
    "num": 121,
