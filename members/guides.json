@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "guides": [
+    {
+      "slug": "t121-missable-missions",
+      "title": "THE 6 MISSABLE MISSIONS: AND EXACTLY WHEN THEY EXPIRE",
+      "pages": 7,
+      "cover": "assets/guides/t121-missable-missions-cover.webp",
+      "preview": "assets/guides/t121-missable-missions-inside.webp",
+      "storage_path": "t121-missable-missions.pdf",
+      "added": "2026-12-25",
+      "sort": -65
+    },
     {
       "slug": "t120-freddie-bunker",
       "title": "FREDDIE GIBBS BUNKER: HOW TO UNLOCK GTA 6 HURRICANES",
