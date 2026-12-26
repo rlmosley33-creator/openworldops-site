@@ -1,6 +1,22 @@
 {
- "count": 105,
+ "count": 106,
  "sheets": [
+  {
+   "id": "t123",
+   "num": 123,
+   "slug": "t123-tenebrae-lux-p1",
+   "title": "Tenebrae Lux · Sliding Boards & 9 Notes",
+   "label": "Tenebrae Lux · Sliding Boards & 9 Notes",
+   "where": "Jason's JoySystem · Key Lento",
+   "category": "quests",
+   "series": {
+    "name": "Tenebrae Lux",
+    "part": 1,
+    "of": 2
+   },
+   "sha": "aa268b51936b",
+   "added": "2026-12-26"
+  },
   {
    "id": "t122",
    "num": 122,
