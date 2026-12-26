@@ -1,6 +1,22 @@
 {
- "count": 106,
+ "count": 107,
  "sheets": [
+  {
+   "id": "t124",
+   "num": 124,
+   "slug": "t124-tenebrae-lux-p2",
+   "title": "Tenebrae Lux (Part 2/2) · Bunker Code, Bridge & Lighthouse",
+   "label": "Tenebrae Lux (Part 2/2) · Bunker Code, Bridge & Lighthouse",
+   "where": "Key Lento · Tenebrae Lux",
+   "category": "quests",
+   "series": {
+    "name": "Tenebrae Lux",
+    "part": 2,
+    "of": 2
+   },
+   "sha": "508ba768acf5",
+   "added": "2026-12-26"
+  },
   {
    "id": "t123",
    "num": 123,
