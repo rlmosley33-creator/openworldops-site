@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "guides": [
+    {
+      "slug": "t123-tenebrae-lux-p1",
+      "title": "TENEBRAE LUX (PART 1/2): SLIDING BOARD PUZZLES &amp; THE 9 HIDDEN NOTES",
+      "pages": 7,
+      "cover": "assets/guides/t123-tenebrae-lux-p1-cover.webp",
+      "preview": "assets/guides/t123-tenebrae-lux-p1-inside.webp",
+      "storage_path": "t123-tenebrae-lux-p1.pdf",
+      "added": "2026-12-26",
+      "sort": -67
+    },
     {
       "slug": "t122-swamp-secrets",
       "title": "SWAMP PYTHON AND THE PILOT'S NOTE: PHONE, PLANE, AND HOUSES",
