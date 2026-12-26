@@ -314,3 +314,15 @@ a.mission:hover{border-color:var(--orange);opacity:1;box-shadow:0 0 24px rgba(25
   .scan-sweep{display:none}
   html{scroll-behavior:auto}
 }
+
+/* PDF Library callout (home + cheat sheets) and library search, added 2026-12-26 */
+.pdfcallout{margin:26px 0 0;padding:20px;display:grid;gap:14px;align-items:center;border-color:var(--line)}
+.pdfcallout h3{font-size:1.25rem;margin:4px 0 8px}
+.pdfcallout p{margin:0;color:var(--muted)}
+.pdfcallout .kicker{color:var(--amber)}
+.pdfcallout .btn{justify-self:start;white-space:nowrap}
+@media (min-width:760px){.pdfcallout{grid-template-columns:1fr auto;padding:24px 28px}}
+.library__search{display:block;max-width:520px;margin:14px auto 0}
+.library__search input{width:100%;box-sizing:border-box;min-height:44px;font:600 1rem var(--body);padding:10px 14px;border-radius:10px;border:1px solid var(--line);background:rgba(0,0,0,.5);color:var(--text)}
+.guide__where{margin:0;font-size:.85rem;color:var(--muted)}
+.guide[hidden]{display:none}

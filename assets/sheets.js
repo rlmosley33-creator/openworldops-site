@@ -35,7 +35,7 @@
     $("#lightbox-where").textContent = "📍 " + s.where;
     $("#lightbox-dl").dataset.slug = s.slug;
     const g = guideFor(s), gl = $("#lightbox-guide");
-    gl.hidden = !g; if (g) gl.href = `/members.html#guide-${g.slug}`;
+    gl.hidden = !g; if (g) gl.href = `/library.html#guide-${g.slug}`;
     $$(".lightbox__nav").forEach((b) => b.hidden = view.length < 2);
     saveState();
     if (!lb.open) lb.showModal ? lb.showModal() : lb.setAttribute("open", "");

@@ -6,7 +6,9 @@ Repo: https://github.com/rlmosley33-creator/openworldops-site
 Static HTML/CSS/JS. Preview: `cd /workspace/owo-site && python3 -m http.server 8765` then open http://127.0.0.1:8765/
 
 ## Files
-- index.html (home), cheatsheets.html (gallery of every cheat sheet), members.html (field guides + accounts), terms.html, privacy.html,
+- index.html (home), cheatsheets.html (gallery of every cheat sheet), library.html (PDF Library: every full in-depth PDF guide,
+  rendered by assets/members.js from members/guides.json so new guides added by tools/add_member_pdf.py appear automatically;
+  assets/library.js adds search + the matching cheat sheet location), members.html (field guides + accounts), terms.html, privacy.html,
   styles.css, app.js (forms), robots.txt, sitemap.xml
 - assets/ (WebP art at several widths, favicons, og-image.jpg, self-hosted fonts in assets/fonts, nav.js = mobile menu,
   vendor/supabase.js = self-hosted supabase-js, owo-auth.js = shared sign-up/log-in layer, sheets.js = cheat sheet tiles/gallery/lightbox,
@@ -70,6 +72,6 @@ Read the numbers: `python3 tools/traffic_report.py [--days 7]` (needs `SUPABASE_
   (`DROP_EMAILS_ENABLED=true`). The leftover local `cheatsheets` branch is stale (it still has full-size JPGs in history); leave it, do not push or delete it.
   Local click-through with a fake backend: http://127.0.0.1:8765/cheatsheets.html?mock=1 and /members.html?mock=1
   (members page shows a "Simulate Monday 8 AM email job" button in mock mode).
-- Social: tiktok.com/@openworldops, instagram.com/openworldops/, youtube.com/@OpenWorldOps
+- Social: tiktok.com/@openworldops, youtube.com/@OpenWorldOps
 - Map pins are stylized (not real map coordinates). Cheat sheet images are the delivered PNGs (they carry their own CC BY line; creator names are not repeated anywhere else on the site).
 - Fonts are self-hosted (assets/fonts). Absolute asset paths mean the site expects to be served from the domain root.
