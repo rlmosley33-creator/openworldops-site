@@ -1,6 +1,18 @@
 {
- "count": 107,
+ "count": 108,
  "sheets": [
+  {
+   "id": "t125",
+   "num": 125,
+   "slug": "t125-carjacker-warehouse",
+   "title": "Carjacker Warehouse Loot · Play Along, Then Turn On Him",
+   "label": "Carjacker Warehouse Loot · Play Along, Then Turn On Him",
+   "where": "Park in the lot behind Yasmani's shop in Little Cuba as Jason, stay…",
+   "category": "safes",
+   "series": null,
+   "sha": "32dc255c39fb",
+   "added": "2026-12-27"
+  },
   {
    "id": "t124",
    "num": 124,
