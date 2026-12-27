@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "guides": [
+    {
+      "slug": "t125-carjacker-warehouse",
+      "title": "CARJACKER WAREHOUSE LOOT: PLAY ALONG, THEN TURN ON HIM",
+      "pages": 8,
+      "cover": "assets/guides/t125-carjacker-warehouse-cover.webp",
+      "preview": "assets/guides/t125-carjacker-warehouse-inside.webp",
+      "storage_path": "t125-carjacker-warehouse.pdf",
+      "added": "2026-12-27",
+      "sort": -69
+    },
     {
       "slug": "t124-tenebrae-lux-p2",
       "title": "TENEBRAE LUX (PART 2/2): BUNKER PHONE CODE, SYMBOL BRIDGE &amp; LIGHTHOUSE",
