@@ -1,6 +1,18 @@
 {
- "count": 108,
+ "count": 109,
  "sheets": [
+  {
+   "id": "t126",
+   "num": 126,
+   "slug": "t126-donnie-stashes",
+   "title": "Donnie's Two Stashes · Sunken Boat + Hangar Loft",
+   "label": "Donnie's Two Stashes · Sunken Boat + Hangar Loft",
+   "where": "",
+   "category": "quests",
+   "series": null,
+   "sha": "cea3c23e5bf0",
+   "added": "2026-12-27"
+  },
   {
    "id": "t125",
    "num": 125,
