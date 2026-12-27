@@ -2,6 +2,16 @@
   "updated": "2026-12-27",
   "guides": [
     {
+      "slug": "t126-donnie-stashes",
+      "title": "DONNIE'S TWO STASHES: SUNKEN BOAT + HANGAR LOFT",
+      "pages": 8,
+      "cover": "assets/guides/t126-donnie-stashes-cover.webp",
+      "preview": "assets/guides/t126-donnie-stashes-inside.webp",
+      "storage_path": "t126-donnie-stashes.pdf",
+      "added": "2026-12-27",
+      "sort": -70
+    },
+    {
       "slug": "t125-carjacker-warehouse",
       "title": "CARJACKER WAREHOUSE LOOT: PLAY ALONG, THEN TURN ON HIM",
       "pages": 8,
