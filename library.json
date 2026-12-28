@@ -1,6 +1,18 @@
 {
- "count": 110,
+ "count": 111,
  "sheets": [
+  {
+   "id": "t129",
+   "num": 129,
+   "slug": "t129-mount-kalaga-fireworks",
+   "title": "Mount Kalaga Secret Fireworks · Flag Hiker · Eagle's Nest",
+   "label": "Mount Kalaga Secret Fireworks · Flag Hiker · Eagle's Nest",
+   "where": "Mount Kalaga · Eagle's Nest summit",
+   "category": "quests",
+   "series": null,
+   "sha": "2efdbec6ef93",
+   "added": "2026-12-28"
+  },
   {
    "id": "t127",
    "num": 127,
