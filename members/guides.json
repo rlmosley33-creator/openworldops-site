@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "guides": [
+    {
+      "slug": "t127-drequan-dubsta",
+      "title": "DRE'QUAN'S WIDEBODY DUBSTA: MISSABLE G-WAGON \u00b7 ONE MISSION ONLY",
+      "pages": 8,
+      "cover": "assets/guides/t127-drequan-dubsta-cover.webp",
+      "preview": "assets/guides/t127-drequan-dubsta-inside.webp",
+      "storage_path": "t127-drequan-dubsta.pdf",
+      "added": "2026-12-28",
+      "sort": -71
+    },
     {
       "slug": "t126-donnie-stashes",
       "title": "DONNIE'S TWO STASHES: SUNKEN BOAT + HANGAR LOFT",
