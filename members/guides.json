@@ -2,6 +2,16 @@
   "updated": "2026-12-28",
   "guides": [
     {
+      "slug": "t129-mount-kalaga-fireworks",
+      "title": "MOUNT KALAGA SECRET FIREWORKS: FLAG HIKER \u00b7 EAGLE'S NEST",
+      "pages": 8,
+      "cover": "assets/guides/t129-mount-kalaga-fireworks-cover.webp",
+      "preview": "assets/guides/t129-mount-kalaga-fireworks-inside.webp",
+      "storage_path": "t129-mount-kalaga-fireworks.pdf",
+      "added": "2026-12-28",
+      "sort": -72
+    },
+    {
       "slug": "t127-drequan-dubsta",
       "title": "DRE'QUAN'S WIDEBODY DUBSTA: MISSABLE G-WAGON \u00b7 ONE MISSION ONLY",
       "pages": 8,
