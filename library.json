@@ -1,5 +1,5 @@
 {
- "count": 111,
+ "count": 112,
  "sheets": [
   {
    "id": "t129",
@@ -12,6 +12,18 @@
    "series": null,
    "sha": "2efdbec6ef93",
    "added": "2026-12-28"
+  },
+  {
+   "id": "t128",
+   "num": 128,
+   "slug": "t128-gentrifier-comet",
+   "title": "Pfister Gentrifier Comet · Rare Yellow Comet S2",
+   "label": "Pfister Gentrifier Comet · Rare Yellow Comet S2",
+   "where": "Bluegrass Radio Tower · South Salton",
+   "category": "cars",
+   "series": null,
+   "sha": "71465cac6365",
+   "added": "2026-12-29"
   },
   {
    "id": "t127",
