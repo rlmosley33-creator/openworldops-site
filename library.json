@@ -1,6 +1,18 @@
 {
- "count": 112,
+ "count": 113,
  "sheets": [
+  {
+   "id": "t130",
+   "num": 130,
+   "slug": "t130-tootsie-cow",
+   "title": "Tootsie the Talking Cow · Free Her · Secret Kyle Ending",
+   "label": "Tootsie the Talking Cow · Free Her · Secret Kyle Ending",
+   "where": "Howe Dairy · West of Ambrosia",
+   "category": "quests",
+   "series": null,
+   "sha": "8687a4c21ae9",
+   "added": "2026-12-29"
+  },
   {
    "id": "t129",
    "num": 129,
