@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "guides": [
+    {
+      "slug": "t128-gentrifier-comet",
+      "title": "PFISTER GENTRIFIER COMET: RARE YELLOW COMET S2 \u00b7 EASTER EGG",
+      "pages": 8,
+      "cover": "assets/guides/t128-gentrifier-comet-cover.webp",
+      "preview": "assets/guides/t128-gentrifier-comet-inside.webp",
+      "storage_path": "t128-gentrifier-comet.pdf",
+      "added": "2026-12-29",
+      "sort": -73
+    },
     {
       "slug": "t129-mount-kalaga-fireworks",
       "title": "MOUNT KALAGA SECRET FIREWORKS: FLAG HIKER \u00b7 EAGLE'S NEST",
