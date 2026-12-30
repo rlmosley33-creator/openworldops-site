@@ -1,6 +1,22 @@
 {
- "count": 114,
+ "count": 115,
  "sheets": [
+  {
+   "id": "t132",
+   "num": 132,
+   "slug": "t132-1010-murals-p2",
+   "title": "1010 Murals · Part 2/2 · Cheetah + Garage",
+   "label": "1010 Murals · Part 2/2 · Cheetah + Garage",
+   "where": "Southside Storage · Salton, Vice City",
+   "category": "cars",
+   "series": {
+    "name": "1010 Murals",
+    "part": 2,
+    "of": 2
+   },
+   "sha": "8ebfc134775d",
+   "added": "2026-12-30"
+  },
   {
    "id": "t131",
    "num": 131,
