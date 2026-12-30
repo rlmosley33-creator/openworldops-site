@@ -2,6 +2,16 @@
   "updated": "2026-12-30",
   "guides": [
     {
+      "slug": "t132-1010-murals-p2",
+      "title": "1010 MURALS 2/2 : CHEETAH + GARAGE",
+      "pages": 9,
+      "cover": "assets/guides/t132-1010-murals-p2-cover.webp",
+      "preview": "assets/guides/t132-1010-murals-p2-inside.webp",
+      "storage_path": "t132-1010-murals-p2.pdf",
+      "added": "2026-12-30",
+      "sort": -76
+    },
+    {
       "slug": "t131-1010-murals-p1",
       "title": "1010 MURALS 1/2 : 3 ROOFTOP PHOTOS",
       "pages": 8,
