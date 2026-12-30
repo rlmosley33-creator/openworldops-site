@@ -1,6 +1,22 @@
 {
- "count": 113,
+ "count": 114,
  "sheets": [
+  {
+   "id": "t131",
+   "num": 131,
+   "slug": "t131-1010-murals-p1",
+   "title": "1010 Murals · Part 1/2 · Three Rooftop Photos",
+   "label": "1010 Murals · Part 1/2 · Three Rooftop Photos",
+   "where": "Rockridge · Downtown",
+   "category": "quests",
+   "series": {
+    "name": "1010 Murals",
+    "part": 1,
+    "of": 2
+   },
+   "sha": "8afc860a9a51",
+   "added": "2026-12-30"
+  },
   {
    "id": "t130",
    "num": 130,
