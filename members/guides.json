@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "guides": [
+    {
+      "slug": "t131-1010-murals-p1",
+      "title": "1010 MURALS 1/2 : 3 ROOFTOP PHOTOS",
+      "pages": 8,
+      "cover": "assets/guides/t131-1010-murals-p1-cover.webp",
+      "preview": "assets/guides/t131-1010-murals-p1-inside.webp",
+      "storage_path": "t131-1010-murals-p1.pdf",
+      "added": "2026-12-30",
+      "sort": -75
+    },
     {
       "slug": "t130-tootsie-cow",
       "title": "TOOTSIE THE TALKING COW: FREE HER \u00b7 SECRET KYLE ENDING",
