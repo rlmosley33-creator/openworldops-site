@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "guides": [
+    {
+      "slug": "t133-biker-hideout-cops",
+      "title": "BIKER HIDEOUT: LET THE COPS DO IT",
+      "pages": 9,
+      "cover": "assets/guides/t133-biker-hideout-cops-cover.webp",
+      "preview": "assets/guides/t133-biker-hideout-cops-inside.webp",
+      "storage_path": "t133-biker-hideout-cops.pdf",
+      "added": "2026-12-31",
+      "sort": -77
+    },
     {
       "slug": "t132-1010-murals-p2",
       "title": "1010 MURALS 2/2 : CHEETAH + GARAGE",
