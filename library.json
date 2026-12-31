@@ -1,6 +1,18 @@
 {
- "count": 115,
+ "count": 116,
  "sheets": [
+  {
+   "id": "t133",
+   "num": 133,
+   "slug": "t133-biker-hideout-cops",
+   "title": "Biker Hideout · Let the Cops Do It",
+   "label": "Biker Hideout · Let the Cops Do It",
+   "where": "The Thirsty Wolf · NW Belville, Leonard County",
+   "category": "safes",
+   "series": null,
+   "sha": "147bc16ffa54",
+   "added": "2026-12-31"
+  },
   {
    "id": "t132",
    "num": 132,
