@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "guides": [
+    {
+      "slug": "t134-palmer-warehouse",
+      "title": "FISHING WAREHOUSE: STEALTH ROBBERY",
+      "pages": 9,
+      "cover": "assets/guides/t134-palmer-warehouse-cover.webp",
+      "preview": "assets/guides/t134-palmer-warehouse-inside.webp",
+      "storage_path": "t134-palmer-warehouse.pdf",
+      "added": "2027-01-01",
+      "sort": -78
+    },
     {
       "slug": "t133-biker-hideout-cops",
       "title": "BIKER HIDEOUT: LET THE COPS DO IT",
