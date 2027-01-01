@@ -2,6 +2,16 @@
   "updated": "2027-01-01",
   "guides": [
     {
+      "slug": "t135-bluegrass-warehouse",
+      "title": "BLUEGRASS WAREHOUSE: 11 FREE GUNS",
+      "pages": 8,
+      "cover": "assets/guides/t135-bluegrass-warehouse-cover.webp",
+      "preview": "assets/guides/t135-bluegrass-warehouse-inside.webp",
+      "storage_path": "t135-bluegrass-warehouse.pdf",
+      "added": "2027-01-01",
+      "sort": -79
+    },
+    {
       "slug": "t134-palmer-warehouse",
       "title": "FISHING WAREHOUSE: STEALTH ROBBERY",
       "pages": 9,
