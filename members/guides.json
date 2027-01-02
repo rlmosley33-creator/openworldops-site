@@ -1,6 +1,16 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "guides": [
+    {
+      "slug": "t136-tempesta-no-drive",
+      "title": "PEGASSI TEMPESTA: THE NO-DRIVE DELIVERY",
+      "pages": 8,
+      "cover": "assets/guides/t136-tempesta-no-drive-cover.webp",
+      "preview": "assets/guides/t136-tempesta-no-drive-inside.webp",
+      "storage_path": "t136-tempesta-no-drive.pdf",
+      "added": "2027-01-02",
+      "sort": -80
+    },
     {
       "slug": "t135-bluegrass-warehouse",
       "title": "BLUEGRASS WAREHOUSE: 11 FREE GUNS",
